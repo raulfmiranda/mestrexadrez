@@ -1,8 +1,8 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import type { AberturaId, Exercicio } from '../lib/tipos';
 import { ABERTURAS, decisoes, exercicios, nomeVariante, taticas, variantes } from '../lib/dados';
 import { href, navegar, type Rota } from '../lib/rotas';
-import { precisaRevisar, redefinirProgresso, useProgresso } from '../lib/progresso';
+import { exportarProgresso, importarProgresso, precisaRevisar, redefinirProgresso, useProgresso } from '../lib/progresso';
 import { Treinador } from '../components/Treinador';
 import { ReprodutorPgn } from '../components/ReprodutorPgn';
 
@@ -53,7 +53,7 @@ export function Inicio() {
           <strong>
             {feitos} / {exercicios.length}
           </strong>
-          <span>exercícios já tentados (salvo neste navegador)</span>
+          <span>exercícios já tentados (salvo neste aparelho)</span>
         </a>
       </div>
     </div>
@@ -336,9 +336,10 @@ export function Progresso() {
           })}
         </tbody>
       </table>
+      <CopiaDeSeguranca />
       <section className="perigo">
         <h2>Redefinir progresso</h2>
-        <p>O progresso fica salvo apenas neste navegador (localStorage).</p>
+        <p>O progresso fica salvo neste aparelho, no navegador ou no app instalado (localStorage).</p>
         {!confirmando ? (
           <button type="button" onClick={() => setConfirmando(true)}>
             Redefinir progresso…
@@ -365,6 +366,62 @@ export function Progresso() {
         )}
       </section>
     </div>
+  );
+}
+
+function CopiaDeSeguranca() {
+  const [aviso, setAviso] = useState('');
+  const entrada = useRef<HTMLInputElement>(null);
+
+  function baixar() {
+    const blob = new Blob([exportarProgresso()], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `mestrexadrez-progresso-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+    setAviso('Cópia baixada. Guarde o arquivo para restaurar o progresso em outro aparelho ou navegador.');
+  }
+
+  async function restaurar(arquivo?: File) {
+    if (!arquivo) return;
+    try {
+      importarProgresso(await arquivo.text());
+      setAviso('Progresso restaurado.');
+    } catch {
+      setAviso('Não foi possível ler esse arquivo. Escolha uma cópia baixada por este app.');
+    }
+  }
+
+  return (
+    <section className="perigo">
+      <h2>Cópia de segurança</h2>
+      <p>
+        Limpar os dados do navegador ou desinstalar o app apaga o progresso. Baixe uma cópia para guardar ou levar para outro
+        aparelho. Restaurar substitui o progresso atual.
+      </p>
+      <div className="confirmacao">
+        <button type="button" onClick={baixar}>
+          Baixar cópia
+        </button>
+        <button type="button" onClick={() => entrada.current?.click()}>
+          Restaurar cópia…
+        </button>
+        <input
+          ref={entrada}
+          type="file"
+          accept="application/json,.json"
+          hidden
+          aria-hidden="true"
+          tabIndex={-1}
+          onChange={(e) => {
+            restaurar(e.target.files?.[0]);
+            e.target.value = '';
+          }}
+        />
+      </div>
+      <p role="status">{aviso}</p>
+    </section>
   );
 }
 

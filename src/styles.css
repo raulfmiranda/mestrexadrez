@@ -979,3 +979,27 @@ select {
     animation: none !important;
   }
 }
+
+/* ---------- instalação (PWA) ---------- */
+.instalar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin: 12px clamp(16px, 4vw, 48px) 0;
+  padding: 12px 16px;
+  border: 2px solid var(--roxo);
+  border-radius: 14px;
+  background: var(--tinta-2);
+}
+
+/* margens seguras em celulares com entalhe quando aberto como app */
+@media (display-mode: standalone) {
+  .topo {
+    padding-top: max(14px, env(safe-area-inset-top));
+  }
+  .rodape {
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+  }
+}

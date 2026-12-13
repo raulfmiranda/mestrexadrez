@@ -70,6 +70,20 @@ export function redefinirProgresso() {
   salvar(vazio());
 }
 
+/** Texto JSON com todo o progresso, para guardar como cópia de segurança. */
+export function exportarProgresso(): string {
+  return JSON.stringify(estado, null, 2);
+}
+
+/** Substitui o progresso pelo de uma cópia de segurança. Lança erro se o arquivo não for válido. */
+export function importarProgresso(texto: string) {
+  const p = JSON.parse(texto) as Progresso;
+  if (!p || p.versao !== 1 || typeof p.exercicios !== 'object' || p.exercicios === null) {
+    throw new Error('Arquivo não é uma cópia de progresso do Mestre Xadrez.');
+  }
+  salvar({ versao: 1, exercicios: p.exercicios });
+}
+
 export function useProgresso(): Progresso {
   return useSyncExternalStore(
     (f) => {

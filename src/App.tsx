@@ -1,4 +1,5 @@
 import { href, useRota } from './lib/rotas';
+import { instalar, usePodeInstalar } from './lib/pwa';
 import { Inicio, NaoEncontrado, Progresso, Revisao, Sobre, Taticas, Treino, Trilhas } from './pages/Paginas';
 
 const NAV = [
@@ -11,6 +12,7 @@ const NAV = [
 
 export default function App() {
   const rota = useRota();
+  const podeInstalar = usePodeInstalar();
   const secao = rota.caminho[0] ?? '';
   let pagina;
   switch (secao) {
@@ -66,11 +68,19 @@ export default function App() {
           </ul>
         </nav>
       </header>
+      {podeInstalar && (
+        <div className="instalar" role="region" aria-label="Instalar aplicativo">
+          <span>Instale o Mestre Xadrez na tela inicial e treine até sem internet.</span>
+          <button type="button" onClick={instalar}>
+            Instalar app
+          </button>
+        </div>
+      )}
       <main id="conteudo" tabIndex={-1}>
         {pagina}
       </main>
       <footer className="rodape">
-        <a href={href('sobre')}>Fontes e créditos</a> · Progresso salvo apenas neste navegador.
+        <a href={href('sobre')}>Fontes e créditos</a> · Progresso salvo neste aparelho.
       </footer>
     </>
   );

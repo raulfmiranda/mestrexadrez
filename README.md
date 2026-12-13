@@ -2,6 +2,19 @@
 
 Aplicação web (React + Vite + TypeScript) para estudar o **Gambito da Dama** (foco com as brancas) e a **Defesa Caro-Kann** (foco com as pretas) tomando decisões em posições reais. Tudo roda no navegador: sem servidor, sem login, sem chamadas externas durante o treino. O progresso fica no `localStorage`.
 
+## 🔗 Acesse
+
+**https://raulfmiranda.github.io/mestrexadrez/**
+
+## Instalar no celular
+
+O Mestre Xadrez é um app web instalável (PWA): depois de instalado, abre em tela cheia pelo ícone na tela inicial e funciona sem internet.
+
+- **Android (Chrome):** abra o link acima e toque em **Instalar app** no aviso que aparece no topo, ou no menu **⋮ → Instalar app** (em algumas versões, **Adicionar à tela inicial**).
+- **iPhone (Safari):** toque em **Compartilhar → Adicionar à Tela de Início**.
+
+O progresso fica salvo no próprio aparelho e o app pede ao navegador armazenamento persistente para que ele não seja apagado automaticamente. Ele só se perde se você limpar os dados do site ou desinstalar o app; para se proteger disso (ou levar o progresso para outro aparelho), use **Progresso → Cópia de segurança → Baixar cópia** e, depois, **Restaurar cópia…**.
+
 ## Como rodar
 
 ```bash
@@ -17,6 +30,7 @@ Outros scripts:
 | --- | --- |
 | `npm run validate` | Valida todos os exercícios com chess.js (adicione `-- --verbose` para ver as linhas em SAN). Também roda dentro de `npm run build`. |
 | `npm run fill-fen` | Recalcula `fen` e `ladoAMover` das decisões a partir do PGN. |
+| `npm run icons` | Regera os ícones PNG do app instalável (`public/icons/`) a partir do desenho do favicon. |
 | `npm run import-puzzles` | Regera `src/data/taticas.json` a partir de `fontes/raw/` + `fontes/taticas-selecao.json`. |
 
 ## Publicar no GitHub Pages
@@ -24,7 +38,7 @@ Outros scripts:
 1. Crie um repositório no GitHub e envie este projeto para a branch `main`.
 2. No repositório: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. A cada push em `main`, o workflow `.github/workflows/deploy.yml` roda `npm ci`, `npm run build` (com a validação dos dados) e publica `dist/`.
-4. O site fica em `https://<usuario>.github.io/<repositorio>/`.
+4. O site fica em `https://<usuario>.github.io/<repositorio>/` — este está em https://raulfmiranda.github.io/mestrexadrez/.
 
 O `base` do Vite vem da variável `BASE_PATH`, que o workflow define como `/<nome-do-repositório>/`. Localmente o padrão é `/mestrexadrez/`. As rotas usam hash (`#/treino`, `#/taticas`…), então recarregar qualquer página funciona em hospedagem estática.
 
@@ -39,6 +53,17 @@ O `base` do Vite vem da variável `BASE_PATH`, que o workflow define como `/<nom
 Lances: clique/toque na peça e no destino, arraste, ou digite (SAN inglês `Nf3`, português `Cf3` ou UCI `g1f3`). Lances ilegais apenas geram aviso e **não contam como tentativa**. A promoção abre um seletor de peça.
 
 Tipos de retorno após um lance legal: *resposta esperada*, *alternativa igualmente válida*, *erro tático*, *jogável mas não cumpre o objetivo* e *lance sem comentário específico* (o app diz que não avaliou o lance e oferece a linha comentada). Cada tipo tem ícone e rótulo de texto, não só cor.
+
+## App instalável (PWA)
+
+| Arquivo | Papel |
+| --- | --- |
+| `public/manifest.webmanifest` | nome, cores, ícones e modo tela cheia (`standalone`) |
+| `public/sw.js` | service worker: guarda os arquivos do site para uso offline (páginas: rede primeiro; demais arquivos: cache primeiro) |
+| `public/icons/` | ícones PNG normais e *maskable* (gerados por `npm run icons`) |
+| `src/lib/pwa.ts` | registra o service worker no build publicado, pede armazenamento persistente e controla o botão **Instalar app** |
+
+Ao mudar `public/sw.js`, troque o nome do cache (`mestrexadrez-vN`) para descartar a versão antiga nos aparelhos.
 
 ## Estrutura dos dados
 

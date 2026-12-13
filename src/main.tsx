@@ -8,6 +8,9 @@ import '@fontsource/space-grotesk/500.css';
 import '@fontsource/space-grotesk/700.css';
 import './styles.css';
 import App from './App';
+import { iniciarPwa } from './lib/pwa';
+
+iniciarPwa();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
