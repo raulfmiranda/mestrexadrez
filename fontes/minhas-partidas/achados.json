@@ -1,0 +1,108 @@
+{
+ "descricao": "Analisei as suas partidas de Gambito da Dama, Caro-Kann e Eslava no Lichess e no Chess.com. Para cada uma, verifiquei onde você ou o adversário saíram da teoria das trilhas e o resultado. Com o Stockfish 17.1, encontrei os momentos em que alguém errou e havia um único lance que punia o erro. Os exercícios abaixo são essas posições, com explicações. Os números são das suas próprias partidas, não de estatísticas gerais.",
+ "analisadas": [
+  {
+   "plataforma": "Chess.com",
+   "total": 541,
+   "doRepertorio": 103
+  },
+  {
+   "plataforma": "Lichess",
+   "total": 282,
+   "doRepertorio": 114
+  }
+ ],
+ "achados": [
+  {
+   "abertura": "caro-kann",
+   "titulo": "Caro-Kann: o adversário quase sempre foge para 2.Nf3",
+   "placar": "29 partidas · 14 vitórias, 1 empate, 14 derrotas",
+   "texto": "É a jogada que você mais enfrenta, e o resultado fica no empate. Os erros que custaram partidas vieram depois, com o bispo de g4 solto (xeque de dama em a4) e o rei sem casa de fuga. Contra 3.e5, crave o cavalo de f3 com ...Bg4. Contra 3.Nc3, troque em e4. Se virar uma Variante das Trocas, pressione d4.",
+   "exercicios": [
+    "mp-ck-nf3-01",
+    "mp-ck-nf3-02",
+    "mp-ck-nf3-03",
+    "mp-tat-02",
+    "mp-tat-08",
+    "mp-tat-17",
+    "mp-tat-19",
+    "mp-tat-22"
+   ]
+  },
+  {
+   "abertura": "caro-kann",
+   "titulo": "Clássica com 4...Nf6 5.Ng5: o sacrifício em f7",
+   "placar": "3 partidas · 0 vitórias, 3 derrotas",
+   "texto": "Nas três partidas o cavalo de g5 terminou em f7. Duas vezes você ficou com a peça a mais e perdeu por causa do rei exposto. Expulse o cavalo com ...h6 antes que ele tenha apoio, e depois do sacrifício feche as linhas com ...e6.",
+   "exercicios": [
+    "mp-ck-ng5-01",
+    "mp-ck-ng5-02"
+   ]
+  },
+  {
+   "abertura": "caro-kann",
+   "titulo": "2.Bc4: jogo aberto e peças soltas",
+   "placar": "9 partidas · 4 vitórias, 1 empate, 4 derrotas",
+   "texto": "Contra 2.Bc4 você responde quase sempre com 4...e5, que abre o jogo com o rei ainda no centro. Nessas partidas, peças ficaram sem defesa dos dois lados, inclusive um bispo que você não capturou. Desenvolver com ...Nf6 e ...Nc6 primeiro deixa a partida mais calma.",
+   "exercicios": [
+    "mp-ck-bc4-01",
+    "mp-tat-03",
+    "mp-tat-04",
+    "mp-tat-06",
+    "mp-tat-07"
+   ]
+  },
+  {
+   "abertura": "caro-kann",
+   "titulo": "Avanço e Fantasia: o bispo de c8 e as peças agrupadas",
+   "placar": "Avanço com 3...c5: 6 partidas · 3 vitórias, 1 empate, 2 derrotas",
+   "texto": "Na Fantasia (3.f3), ...Bg4 perde o bispo porque o peão de f3 já saiu de lá. No Avanço com 3...c5, a dama em b6 e o bispo em c5 lado a lado são o alvo de um garfo de cavalo.",
+   "exercicios": [
+    "mp-tat-01",
+    "mp-tat-05"
+   ]
+  },
+  {
+   "abertura": "gambito-da-dama",
+   "titulo": "De pretas: 3...a6 e ...dxc4 deixam o rei para trás",
+   "placar": "3...a6: 9 partidas · 3 vitórias, 6 derrotas  |  3...Be7: 13 partidas · 10 vitórias, 3 derrotas",
+   "texto": "O motor aprova os lances de abertura da linha com ...a6, ...dxc4 e ...b5. As derrotas vieram depois: o rei ficou em e8, a casa c6 enfraqueceu e f7 virou alvo (Qxf7+ e Nxe6+). Com 3...Be7 e roque rápido, os seus resultados são bem melhores. Se for jogar ...a6, termine o desenvolvimento antes de ir atrás de peões.",
+   "exercicios": [
+    "mp-gdr-01",
+    "mp-gdr-02",
+    "mp-tat-09",
+    "mp-tat-10",
+    "mp-tat-18",
+    "mp-tat-13",
+    "mp-tat-16",
+    "mp-tat-20"
+   ]
+  },
+  {
+   "abertura": "gambito-da-dama",
+   "titulo": "De brancas: 2...Nf6 (Defesa Marshall) é o seu ponto fraco",
+   "placar": "9 partidas · 1 vitória, 1 empate, 7 derrotas",
+   "texto": "2...Nf6 não defende d5, e 3.cxd5 é o lance que pune isso. Você jogou 3.Nf3 ou 3.Nc3 e deixou as pretas transporem com conforto. Nas outras linhas do Gambito, o problema foram peças e damas sem defesa em posições abertas.",
+   "exercicios": [
+    "mp-gd-01",
+    "mp-gd-02",
+    "mp-gd-03",
+    "mp-tat-11",
+    "mp-tat-12",
+    "mp-tat-23"
+   ]
+  },
+  {
+   "abertura": "eslava-pretas",
+   "titulo": "Estruturas eslavas: mais difíceis para você de brancas",
+   "placar": "De brancas: 26 partidas · 9 vitórias, 2 empates, 15 derrotas  |  De pretas: 11 partidas · 7 vitórias, 4 derrotas",
+   "texto": "Com as pretas a Eslava vai bem. Com as brancas, contra ...c6 e ...d5, você perde mais do que ganha. Dois padrões apareceram: a dama em d3 na mesma coluna da dama preta e a bateria Qc7 + Bb8 contra h2. Do outro lado, ao comer material longe do rei, as pretas deixaram h7 sem defensores.",
+   "exercicios": [
+    "mp-tat-15",
+    "mp-tat-21",
+    "mp-tat-24",
+    "mp-tat-14"
+   ]
+  }
+ ]
+}

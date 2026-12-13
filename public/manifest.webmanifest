@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Mestre Xadrez — Gambito da Dama e Caro-Kann",
+  "name": "Mestre Xadrez — treino de aberturas",
   "short_name": "Mestre Xadrez",
-  "description": "Treinador de decisões no Gambito da Dama e na Defesa Caro-Kann.",
+  "description": "Treino de aberturas: Gambito da Dama, Caro-Kann, Eslava e Semi-Eslava, e Sistema London contra a Índia do Rei.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",

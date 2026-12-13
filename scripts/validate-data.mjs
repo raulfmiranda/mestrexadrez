@@ -12,13 +12,28 @@ const ler = (nome) => JSON.parse(fs.readFileSync(new URL(`../src/data/${nome}`, 
 const variantes = ler('variantes.json');
 const decisoes = ler('decisoes.json');
 const taticas = ler('taticas.json');
+// exercícios tirados das partidas do próprio usuário: mesmas regras das decisões e táticas
+const minhas = ler('minhas-partidas.json');
+decisoes.push(...minhas.decisoes);
+taticas.push(...minhas.taticas);
 const verbose = process.argv.includes('--verbose');
 
 const erros = [];
 const avisos = [];
 const falha = (id, msg) => erros.push(`[${id}] ${msg}`);
 
-const VARIANTES_EXTRAS = { 'ck-outras': 'caro-kann' };
+const VARIANTES_EXTRAS = {
+  'ck-outras': 'caro-kann',
+  'semi-outras': 'eslava-pretas',
+  'lk-outras': 'london-kid',
+  // grupos usados pelos exercícios tirados das partidas do usuário (src/data/minhas-partidas.json)
+  'ck-desvios': 'caro-kann',
+  'gdr-pretas': 'gambito-da-dama',
+  'gd-outras': 'gambito-da-dama',
+  'esl-desvios': 'eslava-pretas',
+};
+const ABERTURAS = ['gambito-da-dama', 'caro-kann', 'eslava-pretas', 'london-kid'];
+const comparacoes = ler('comparacoes.json');
 const aberturaDaVariante = Object.fromEntries(variantes.map((v) => [v.id, v.abertura]));
 Object.assign(aberturaDaVariante, VARIANTES_EXTRAS);
 
@@ -66,7 +81,11 @@ const idsVar = new Set();
 for (const v of variantes) {
   if (idsVar.has(v.id)) falha(v.id, 'ID de variante duplicado');
   idsVar.add(v.id);
+  if (!ABERTURAS.includes(v.abertura)) falha(v.id, `abertura desconhecida: ${v.abertura}`);
   const base = jogoDoPgn(v.pgn, v.id);
+  if (base && base.history().length !== (v.porques ?? []).length) {
+    falha(v.id, `porques tem ${(v.porques ?? []).length} explicações, mas a sequência tem ${base.history().length} meio-lances`);
+  }
   for (const [rotulo, pgn] of [['exemplo', v.exemplo.pgn], ['erroTipico', v.erroTipico.pgn]]) {
     const j = jogoDoPgn(pgn, `${v.id}/${rotulo}`);
     if (j && base) {
@@ -98,7 +117,10 @@ for (const ex of decisoes) {
     const pref = new Chess();
     pref.loadPgn(v.pgn);
     const h = jogo.history();
-    if (pref.history().some((s, i) => h[i] !== s)) falha(id, `o histórico não passa pela sequência da variante ${v.id}`);
+    const p = pref.history();
+    // a decisão pode estar depois da sequência da variante ou num ponto dela (ex.: no 3º lance de uma linha de 6)
+    const n = Math.min(h.length, p.length);
+    if (h.slice(0, n).some((s, i) => p[i] !== s)) falha(id, `o histórico não segue a sequência da variante ${v.id}`);
   }
   if (!ex.respostas?.length) falha(id, 'sem respostas aceitas');
   const aceitas = new Set();
@@ -129,15 +151,24 @@ for (const t of taticas) {
   if (!jogo) continue;
   if (semRelogios(jogo.fen()) !== semRelogios(t.fen)) falha(id, 'o histórico da partida não termina no FEN exibido');
   if (new Chess(t.fen).turn() !== t.ladoAMover) falha(id, 'lado a mover não bate com o FEN');
-  const primeiro = jogo.history()[0];
+  const hist = jogo.history();
+  const primeiro = hist[0];
+  const brancas = hist.filter((_, i) => i % 2 === 0);
+  const pretas = hist.filter((_, i) => i % 2 === 1);
   const ok =
-    (t.abertura === 'gambito-da-dama' && /^(d4|Nf3)$/.test(primeiro) && jogo.history().includes('c4')) ||
-    (t.abertura === 'caro-kann' && primeiro === 'e4' && jogo.history()[1] === 'c6');
+    (t.abertura === 'gambito-da-dama' && /^(d4|Nf3)$/.test(primeiro) && hist.includes('c4')) ||
+    (t.abertura === 'caro-kann' && primeiro === 'e4' && hist[1] === 'c6') ||
+    // Eslava/Semi-Eslava por qualquer ordem de lances: d4 e c4 contra ...d5 e ...c6 nos primeiros lances
+    (t.abertura === 'eslava-pretas' && brancas.slice(0, 4).includes('d4') && brancas.slice(0, 4).includes('c4') &&
+      pretas.slice(0, 4).includes('d5') && pretas.slice(0, 4).includes('c6')) ||
+    // London contra o fianqueto do rei: d4 e Bf4 contra ...Nf6 e ...g6 nos primeiros lances
+    (t.abertura === 'london-kid' && primeiro === 'd4' && brancas.slice(0, 4).includes('Bf4') &&
+      pretas.slice(0, 3).includes('Nf6') && pretas.slice(0, 3).includes('g6'));
   if (!ok) falha(id, 'o histórico da partida não confirma a abertura declarada');
   if (t.solucao.length % 2 === 0) falha(id, 'a solução deve terminar com um lance do aluno (número ímpar de lances)');
   const sans = validarLinha(t.fen, t.solucao, id, 'solução');
   if (verbose && sans) console.log(`${id} ${sans.join(' ')}`);
-  if (!t.fonte?.puzzleUrl) falha(id, 'tática sem link da fonte');
+  if (!t.fonte?.puzzleUrl && !t.fonte?.partidaUrl) falha(id, 'tática sem link da fonte');
 }
 
 // ---------- metas ----------
@@ -147,11 +178,34 @@ for (const v of variantes) {
   resumo.push(`${v.nome}: ${n} decisões`);
   if (n < 2) falha(v.id, `apenas ${n} decisões (meta: 2)`);
 }
-for (const ab of ['gambito-da-dama', 'caro-kann']) {
+for (const ab of ABERTURAS) {
   const n = taticas.filter((t) => t.abertura === ab).length;
   resumo.push(`Táticas ${ab}: ${n}`);
   if (n < 6) falha(ab, `apenas ${n} táticas (meta: 6)`);
 }
+
+// ---------- comparações ----------
+for (const c of comparacoes) {
+  if (!ABERTURAS.includes(c.abertura)) falha(c.id, `abertura desconhecida: ${c.abertura}`);
+  if (c.lados.length !== 2) falha(c.id, 'uma comparação precisa de exatamente dois lados');
+  for (const l of c.lados) {
+    jogoDoPgn(l.pgn, `${c.id}/${l.nome}`);
+    for (const vid of l.variantes) if (!idsVar.has(vid)) falha(c.id, `variante inexistente: ${vid}`);
+  }
+  for (const q of c.quiz) if (![0, 1].includes(q.resposta)) falha(c.id, `resposta inválida no quiz: ${q.situacao}`);
+}
+
+// ---------- minhas partidas ----------
+const idsMinhas = new Set([...minhas.decisoes, ...minhas.taticas].map((e) => e.id));
+for (const e of [...minhas.decisoes, ...minhas.taticas]) {
+  if (e.fonte?.tipo !== 'minha-partida') falha(e.id, 'exercício de minhas-partidas sem fonte do tipo minha-partida');
+  if (!e.fonte?.partidaUrl) falha(e.id, 'exercício de minhas-partidas sem link da partida');
+}
+for (const a of minhas.achados) {
+  if (!ABERTURAS.includes(a.abertura)) falha(a.titulo, `abertura desconhecida: ${a.abertura}`);
+  for (const x of a.exercicios) if (!idsMinhas.has(x)) falha(a.titulo, `exercício inexistente: ${x}`);
+}
+resumo.push(`Minhas partidas: ${minhas.decisoes.length} decisões e ${minhas.taticas.length} táticas`);
 
 console.log(resumo.join('\n'));
 if (avisos.length) console.log('\nAvisos:\n' + avisos.join('\n'));

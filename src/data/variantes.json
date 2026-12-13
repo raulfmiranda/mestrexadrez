@@ -5,6 +5,12 @@
     "nome": "Gambito da Dama Aceito",
     "lado": "brancas",
     "pgn": "1. d4 d5 2. c4 dxc4",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "As pretas disputam o centro na mesma moeda e impedem e4.",
+      "O Gambito da Dama: ataca d5 pelo lado para desviar o peão do centro.",
+      "As pretas aceitam: entregam o centro por um tempo, mas planejam devolver o peão e atacar d4 com ...c5 ou ...e5."
+    ],
     "resumo": "As pretas aceitam o peão de c4, mas não tentam guardá-lo: o objetivo é ganhar tempo para atacar o centro branco com ...c5 ou ...e5 enquanto as brancas gastam um lance para recuperá-lo.",
     "ideiasBrancas": [
       "Recuperar o peão com o bispo (e3 e Bxc4) sem atrasar o desenvolvimento.",
@@ -36,6 +42,12 @@
     "nome": "Gambito da Dama Recusado",
     "lado": "brancas",
     "pgn": "1. d4 d5 2. c4 e6",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "As pretas disputam o centro na mesma moeda e impedem e4.",
+      "O Gambito da Dama: ataca d5 pelo lado para desviar o peão do centro.",
+      "O Recusado: d5 fica apoiado pelo peão de e. Sólido, mas o bispo de c8 fica preso atrás de e6 — o problema central das pretas."
+    ],
     "resumo": "As pretas sustentam d5 com ...e6 e aceitam uma posição sólida, mas o bispo de c8 fica preso atrás dos próprios peões. A luta gira em torno de quem resolve melhor esse problema.",
     "ideiasBrancas": [
       "Cravar o cavalo de f6 com Bg5 para aumentar a pressão sobre d5.",
@@ -67,6 +79,16 @@
     "nome": "Recusado — Variante das Trocas",
     "lado": "brancas",
     "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "As pretas disputam o centro na mesma moeda e impedem e4.",
+      "O Gambito da Dama: ataca d5 pelo lado para desviar o peão do centro.",
+      "O Recusado: d5 fica apoiado pelo peão de e, ao custo de prender o bispo de c8.",
+      "Mais um atacante contra d5 e apoio para o avanço e4.",
+      "Desenvolve e defende d5 mais uma vez.",
+      "As brancas fixam a estrutura agora: depois da troca, o plano da minoria (b4–b5) já está pronto.",
+      "Recaptura com o peão de e: o bispo de c8 respira, mas a estrutura (Carlsbad) fica definida."
+    ],
     "resumo": "As brancas trocam em d5 e fixam a estrutura. O plano mais conhecido é o ataque minoritário: avançar os peões b e a contra a maioria preta (a7, b7, c6) para criar uma fraqueza em c6 ou d5.",
     "ideiasBrancas": [
       "Ataque minoritário: Rb1, b4 e b5 para atacar c6.",
@@ -98,6 +120,12 @@
     "nome": "Defesa Eslava",
     "lado": "brancas",
     "pgn": "1. d4 d5 2. c4 c6",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "As pretas disputam o centro na mesma moeda e impedem e4.",
+      "O Gambito da Dama: ataca d5 pelo lado para desviar o peão do centro.",
+      "A ideia eslava: defender d5 com o peão de c. Assim a diagonal do bispo de c8 continua livre — com ...e6 ele ficaria preso."
+    ],
     "resumo": "Uma resposta distinta ao Gambito da Dama: as pretas apoiam d5 com o peão c, deixando a diagonal c8–h3 livre. O bispo de c8 costuma sair para f5 ou g4 antes de ...e6. O preço é que b7 fica sem proteção do bispo.",
     "ideiasBrancas": [
       "Atacar b7 com Qb3 quando o bispo de c8 sai de casa.",
@@ -129,6 +157,13 @@
     "nome": "Caro-Kann — Avanço",
     "lado": "pretas",
     "pgn": "1. e4 c6 2. d4 d5 3. e5",
+    "porques": [
+      "Ocupa o centro e libera o bispo de f1 e a dama.",
+      "A Caro-Kann: prepara ...d5 apoiado sem prender o bispo de c8.",
+      "Centro ideal com dois peões lado a lado.",
+      "Ataca e4 — a razão de ser de ...c6.",
+      "O Avanço: ganha espaço e evita a troca em e4. Em compensação, o bispo de c8 pode sair para f5."
+    ],
     "resumo": "As brancas ganham espaço com e5 e fecham o centro. As pretas tiram o bispo de c8 para fora da cadeia (normalmente f5) e atacam a base d4 com ...c5.",
     "ideiasBrancas": [
       "Usar o espaço para atacar no lado do rei (h4, g4) ou manter a cadeia com c3 e Nf3.",
@@ -160,6 +195,16 @@
     "nome": "Caro-Kann — Clássica",
     "lado": "pretas",
     "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5",
+    "porques": [
+      "Ocupa o centro e libera o bispo de f1 e a dama.",
+      "A Caro-Kann: prepara ...d5 apoiado sem prender o bispo de c8.",
+      "Centro ideal com dois peões lado a lado.",
+      "Ataca e4 — a razão de ser de ...c6.",
+      "Defende e4 com uma peça e continua o desenvolvimento.",
+      "Troca no centro para liberar o jogo.",
+      "Recaptura centralizando o cavalo.",
+      "Ataca o cavalo e desenvolve o bispo antes de ...e6 — a marca da Clássica."
+    ],
     "resumo": "As pretas trocam em e4 e desenvolvem o bispo em f5 com ganho de tempo. As brancas o perseguem com Ng3 e h4–h5; as pretas precisam dar casas de fuga ao bispo no momento certo.",
     "ideiasBrancas": [
       "Ng3 atacando o bispo, depois h4–h5 para ganhar espaço e empurrar o bispo.",
@@ -191,6 +236,15 @@
     "nome": "Caro-Kann — Trocas",
     "lado": "pretas",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3",
+    "porques": [
+      "Ocupa o centro e libera o bispo de f1 e a dama.",
+      "A Caro-Kann: prepara ...d5 apoiado sem prender o bispo de c8.",
+      "Centro ideal com dois peões lado a lado.",
+      "Ataca e4 — a razão de ser de ...c6.",
+      "As Trocas: estrutura simétrica e jogo mais calmo.",
+      "Recaptura com o peão de c: a coluna c fica semiaberta para as pretas.",
+      "O bispo ocupa a diagonal b1–h7 e impede ...Bf5."
+    ],
     "resumo": "Estrutura simétrica (Carlsbad invertida). As brancas apontam o bispo de d3 para o roque preto e montam c3; as pretas desenvolvem o bispo de c8 de forma ativa e podem jogar um ataque minoritário com ...b5–b4.",
     "ideiasBrancas": [
       "c3, Bf4, Qb3 (pressão em b7) e Nf3/Nd2.",
@@ -221,6 +275,15 @@
     "nome": "Caro-Kann — Ataque Panov",
     "lado": "pretas",
     "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4",
+    "porques": [
+      "Ocupa o centro e libera o bispo de f1 e a dama.",
+      "A Caro-Kann: prepara ...d5 apoiado sem prender o bispo de c8.",
+      "Centro ideal com dois peões lado a lado.",
+      "Ataca e4 — a razão de ser de ...c6.",
+      "Troca em d5 para em seguida atacar com c4.",
+      "Recaptura com o peão de c: a coluna c fica semiaberta para as pretas.",
+      "O Panov: ataca d5 e aceita um peão isolado em d4 em troca de jogo ativo."
+    ],
     "resumo": "As brancas atacam d5 com c4 e frequentemente terminam com o peão isolado (PDI) em d4. Isso dá peças ativas e chances de ataque às brancas; às pretas, uma fraqueza fixa para bloquear e atacar.",
     "ideiasBrancas": [
       "Desenvolvimento rápido: Nc3, Nf3, Bd3, roque, Re1.",
@@ -252,6 +315,13 @@
     "nome": "Caro-Kann — Fantasia",
     "lado": "pretas",
     "pgn": "1. e4 c6 2. d4 d5 3. f3",
+    "porques": [
+      "Ocupa o centro e libera o bispo de f1 e a dama.",
+      "A Caro-Kann: prepara ...d5 apoiado sem prender o bispo de c8.",
+      "Centro ideal com dois peões lado a lado.",
+      "Ataca e4 — a razão de ser de ...c6.",
+      "A Fantasia: apoia e4 com um peão para manter o centro largo. Enfraquece e3 e a diagonal g1–a7."
+    ],
     "resumo": "As brancas sustentam e4 com o peão f. Elas ganham um centro forte, mas enfraquecem a diagonal e1–h4, a casa e3 e o desenvolvimento do cavalo de g1.",
     "ideiasBrancas": [
       "Manter o centro e4–d4 e desenvolver com Nc3, Be3 e Qd2.",
@@ -274,6 +344,400 @@
     "exemplo": {
       "pgn": "1. e4 c6 2. d4 d5 3. f3 e6 4. Nc3 Bb4 5. a3 Bxc3+ 6. bxc3 dxe4 7. fxe4 e5",
       "nota": "As pretas trocam o bispo pelo defensor de e4, dobram os peões brancos e atacam o centro com ...e5."
+    }
+  },
+  {
+    "id": "esl-principal",
+    "abertura": "eslava-pretas",
+    "nome": "Eslava — linha principal (5.a4 Bf5)",
+    "lado": "pretas",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "As pretas disputam o centro na mesma moeda e impedem e4.",
+      "O Gambito da Dama: ataca d5 pelo lado para desviar o peão do centro.",
+      "A ideia eslava: defender d5 com o peão de c. Assim a diagonal do bispo de c8 continua livre — com ...e6 ele ficaria preso.",
+      "Desenvolve, vigia e5 e impede um ...e5 imediato.",
+      "Desenvolve, reforça d5 e vigia e4.",
+      "Mais um atacante contra d5 e apoio para o avanço e4.",
+      "Agora sim: com o cavalo em c3, as pretas tomam em c4 e ameaçam segurar o peão com ...b5.",
+      "Impede ...b5. Sem esse apoio o peão de c4 vai cair — o preço é a casa b4, que fica sem peão para vigiá-la.",
+      "O bispo sai ANTES de ...e6 e vigia e4: as brancas não conseguem montar o centro com e4 de graça."
+    ],
+    "resumo": "A Eslava mais jogada no alto nível. As pretas tomam o peão de c4, as brancas o recuperam com a4 e e3, e o bispo de c8 sai para f5 antes de ...e6. O resultado é uma posição sem peças ruins para as pretas: o bispo \"problema\" do Gambito da Dama está fora da cadeia.",
+    "ideiasBrancas": [
+      "Recuperar o peão de c4 com e3 e Bxc4, sem perder tempo.",
+      "Preparar e4 (com Qe2, Nh4 ou f3) para expulsar o bispo de f5 e ganhar o centro.",
+      "Usar a casa b5 e a coluna a quando as pretas jogarem ...a6/...b5."
+    ],
+    "ideiasPretas": [
+      "Bispo em f5 antes de ...e6; depois ...e6, ...Bb4 (cravando o cavalo que apoia e4) e roque.",
+      "Usar b4, enfraquecida por a4, para o bispo ou o cavalo (...Na6–b4).",
+      "Contra e4, recuar o bispo para g6 e manter a diagonal; se o centro abrir, atacar d4 com ...c5 ou ...e5."
+    ],
+    "rupturas": [
+      "Pretas: ...c5 e ...e5, sempre depois de rocar, para atacar o centro que as brancas montaram com e4.",
+      "Brancas: e4 (o grande objetivo) e, às vezes, d5 para abrir linhas contra o rei preto."
+    ],
+    "erroTipico": {
+      "texto": "Tentar segurar o peão extra com ...b5 depois de a4. A troca em b5 desfaz o apoio do peão de c6 e o cavalo de c3 entra em b5 — o peão de c4 cai do mesmo jeito e a ala da dama preta fica cheia de buracos.",
+      "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 b5 6. axb5 cxb5 7. Nxb5"
+    },
+    "momento": "Tudo depende da ordem: ...dxc4 só depois de Nc3 (antes, as brancas recuperam o peão com e3 sem esforço), e ...Bf5 logo depois de a4. Se as pretas jogarem ...e6 antes do bispo sair, ele fica preso e a Eslava perde o seu sentido; se demorarem, e4 chega com o centro ideal.",
+    "exemplo": {
+      "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 e6 7. Bxc4 Bb4 8. O-O O-O 9. Qe2 Bg6 10. e4 Nbd7",
+      "nota": "A linha principal: as brancas recuperam o peão e conseguem e4, mas o bispo preto já está fora em g6, o de f8 crava o cavalo de c3 e as pretas preparam ...e5 ou ...c5. Ninguém tem peças ruins — por isso a Eslava é tão respeitada."
+    }
+  },
+  {
+    "id": "esl-e3",
+    "abertura": "eslava-pretas",
+    "nome": "Eslava — contra 4.e3 (...Bf5)",
+    "lado": "pretas",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "As pretas disputam o centro na mesma moeda e impedem e4.",
+      "O Gambito da Dama: ataca d5 pelo lado para desviar o peão do centro.",
+      "A ideia eslava: defender d5 com o peão de c. Assim a diagonal do bispo de c8 continua livre — com ...e6 ele ficaria preso.",
+      "Desenvolve, vigia e5 e impede um ...e5 imediato.",
+      "Desenvolve, reforça d5 e vigia e4.",
+      "Sólido: protege d4 e prepara Bxc4 caso as pretas tomem em c4. Mas fecha o bispo de c1 dentro da cadeia.",
+      "O presente que a Eslava espera: o bispo branco ficou preso, o preto sai livre para f5 antes de ...e6."
+    ],
+    "resumo": "Quando as brancas jogam e3 cedo, o bispo de c1 delas fica preso — e o seu, de c8, sai livre para f5. É a versão \"ideal\" da Eslava: as pretas montam ...e6, ...Nbd7 e ...Bd6/Be7 com todas as peças em boas casas. As brancas costumam reagir caçando o bispo com Nh4 ou atacando b7 com Qb3.",
+    "ideiasBrancas": [
+      "Nh4 para trocar o bispo de f5 e ficar com o par de bispos.",
+      "Qb3, atacando b7, que ficou sem a proteção do bispo de c8.",
+      "Nc3, Bd3 e, se possível, e4 com ganho de tempo."
+    ],
+    "ideiasPretas": [
+      "...e6, ...Nbd7, ...Bd6 ou ...Be7 e roque: desenvolvimento harmonioso, sem bispo ruim.",
+      "Contra Nh4, ...Bg4 (atacando a dama) ou ...Be4 (forçando f3) em vez de entregar o bispo sem custo.",
+      "Contra Qb3, ...Qb6: oferece a troca e, se as brancas aceitarem, a coluna a se abre para a torre preta."
+    ],
+    "rupturas": [
+      "Pretas: ...c5 ou ...e5 depois do desenvolvimento; ...dxc4 seguido de ...Nd5 em algumas posições.",
+      "Brancas: e4 e c5 (fechando a ala da dama para ganhar espaço)."
+    ],
+    "erroTipico": {
+      "texto": "Esquecer o peão de b7. Com o bispo em f5, b7 só é defendido pela dama de longe — Qb3 ataca o peão, e um lance \"natural\" como ...Nbd7 simplesmente o entrega.",
+      "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 5. Qb3 Nbd7 6. Qxb7"
+    },
+    "momento": "...Bf5 tem que vir já, enquanto o bispo branco de c1 está preso: se as pretas jogarem ...e6 antes, entram numa Semi-Eslava (boa, mas outra abertura); se demorarem, as brancas jogam Qb3 ou Nh4 com mais força.",
+    "exemplo": {
+      "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 5. Nc3 e6 6. Nh4 Bg4 7. Qb3 Qb6 8. h3 Bh5 9. g4 Bg6 10. Nxg6 hxg6",
+      "nota": "As brancas conseguem trocar o bispo, mas só depois de h3 e g4 — a ala do rei delas fica enfraquecida e a coluna h se abre para a torre preta."
+    }
+  },
+  {
+    "id": "esl-trocas",
+    "abertura": "eslava-pretas",
+    "nome": "Eslava — Variante das Trocas",
+    "lado": "pretas",
+    "pgn": "1. d4 d5 2. c4 c6 3. cxd5 cxd5",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "As pretas disputam o centro na mesma moeda e impedem e4.",
+      "O Gambito da Dama: ataca d5 pelo lado para desviar o peão do centro.",
+      "A ideia eslava: defender d5 com o peão de c. Assim a diagonal do bispo de c8 continua livre — com ...e6 ele ficaria preso.",
+      "As brancas trocam logo: estrutura simétrica, coluna c aberta e pouco desequilíbrio.",
+      "Recaptura com o peão de c, mantendo o peão em d5 e a simetria."
+    ],
+    "resumo": "As brancas desistem da tensão e trocam em d5. A posição fica simétrica, e a vantagem branca é só o tempo a mais. A tarefa das pretas é simples de dizer: desenvolver com cuidado, tirar o bispo de c8 antes de ...e6 e não cair nas armadilhas contra b7 — a famosa dama em b3.",
+    "ideiasBrancas": [
+      "Bf4, Nc3, e3 e Rc1: pressão na coluna c, que é a única aberta.",
+      "Qb3 contra b7 quando o bispo de c8 sai de casa.",
+      "Bb5 cravando o cavalo de c6, e Ne5 para pressionar c6 e d7."
+    ],
+    "ideiasPretas": [
+      "Copiar com cuidado: ...Nf6, ...Nc6, ...Bf5 antes de ...e6.",
+      "Contra Qb3, responder com ...Na5 (atacando a dama) ou ...Qb6; nunca deixar b7 ser comido com ganho de tempo.",
+      "Disputar a coluna c com ...Rc8; ...a6 tira a casa b5 das peças brancas."
+    ],
+    "rupturas": [
+      "Quase não há: a estrutura é fixa (d4 contra d5). O jogo é pela coluna c e pelas casas e5/e4.",
+      "Em algumas linhas, ...e5 ou e4 abrem o centro — só com o desenvolvimento completo."
+    ],
+    "erroTipico": {
+      "texto": "Fechar o bispo com ...e6 cedo demais. A posição fica igual a um Recusado passivo: o bispo de c8 sem diagonal e as brancas donas da coluna c.",
+      "pgn": "1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. Nc3 Nf6 5. Bf4 e6 6. e3 Be7 7. Nf3 O-O 8. Bd3"
+    },
+    "momento": "Na simetria, quem chega primeiro às boas casas ganha. As pretas estão um tempo atrás, então não podem gastar lances: cada lance precisa desenvolver uma peça ou neutralizar uma ameaça (Qb3, Bb5, Ne5).",
+    "exemplo": {
+      "pgn": "1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. Nc3 Nf6 5. Bf4 Nc6 6. e3 Bf5 7. Nf3 e6 8. Bb5 Nd7 9. O-O Be7",
+      "nota": "Simetria quase total. O cavalo vai para d7 para sair da cravação e preparar ...Rc8; as pretas estão sólidas e a igualdade é muito próxima."
+    }
+  },
+  {
+    "id": "semi-meran",
+    "abertura": "eslava-pretas",
+    "nome": "Semi-Eslava — Meran",
+    "lado": "pretas",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "As pretas disputam o centro na mesma moeda e impedem e4.",
+      "O Gambito da Dama: ataca d5 pelo lado para desviar o peão do centro.",
+      "A ideia eslava: defender d5 com o peão de c. Assim a diagonal do bispo de c8 continua livre — com ...e6 ele ficaria preso.",
+      "Desenvolve, vigia e5 e impede um ...e5 imediato.",
+      "Desenvolve, reforça d5 e vigia e4.",
+      "Mais um atacante contra d5 e apoio para o avanço e4.",
+      "A Semi-Eslava: ...e6 fecha o bispo de c8 de propósito. Em troca, d5 vira uma rocha (apoiado por c6 e e6) e as pretas preparam ...dxc4 e ...b5.",
+      "Calmo: protege d4 e prepara Bd3. O bispo de c1 das brancas também fica preso.",
+      "Desenvolve sem bloquear o peão de c e apoia as rupturas ...e5 e ...c5.",
+      "Desenvolve mirando h7 e prepara o roque.",
+      "O momento certo de tomar: o bispo já gastou um lance em d3 e vai gastar outro para recapturar.",
+      "Recaptura o peão.",
+      "O lance Meran: ganha tempo no bispo, toma espaço e prepara ...Bb7 — o bispo de c8 sai pelo outro lado."
+    ],
+    "resumo": "A Semi-Eslava mais clássica. As pretas aceitam prender o bispo de c8 atrás de e6, esperam as brancas jogarem Bd3 e só então tomam em c4 — ganhando um tempo. Depois vêm ...b5, ...Bb7, ...a6 e a ruptura ...c5, que abre a diagonal do bispo exatamente quando as brancas jogam e4. É dinâmica e cheia de contra-ataque.",
+    "ideiasBrancas": [
+      "Bd3, O-O e e4: montar o centro e atacar no lado do rei.",
+      "Se ...c5, avançar d5 para fechar a diagonal do bispo de b7.",
+      "a4 para minar o peão de b5."
+    ],
+    "ideiasPretas": [
+      "...dxc4 só depois de Bd3, ganhando tempo; depois ...b5, ...Bb7 e ...a6.",
+      "A ruptura ...c5 (ou ...e5) para abrir a diagonal a8–h1 do bispo de b7.",
+      "Usar o peão de b5 para ganhar espaço com ...b4, expulsando o cavalo de c3."
+    ],
+    "rupturas": [
+      "Pretas: ...c5 (a principal) e ...e5.",
+      "Brancas: e4–e5 (expulsando o cavalo de f6) e d5."
+    ],
+    "erroTipico": {
+      "texto": "Tomar em c4 cedo demais. Se as pretas jogarem ...dxc4 antes de Bd3, o bispo branco recaptura em um único lance — o tempo que a Meran deveria ganhar fica com as brancas.",
+      "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 dxc4 6. Bxc4"
+    },
+    "momento": "A Meran é uma questão de tempo: as pretas esperam o bispo branco sair (Bd3) para tomar em c4, e jogam ...c5 justamente quando as brancas jogam e4 — antes disso o bispo de b7 não tem diagonal; depois, as brancas fecham tudo com d5.",
+    "exemplo": {
+      "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 Bb7 9. O-O a6 10. e4 c5 11. d5 Qc7",
+      "nota": "O duelo típico: as brancas jogam e4 e d5 para fechar a diagonal; as pretas respondem com ...c5 e ...Qc7, pressionando e5 e preparando ...c4 ou ...exd5."
+    }
+  },
+  {
+    "id": "semi-moscou",
+    "abertura": "eslava-pretas",
+    "nome": "Semi-Eslava — 5.Bg5 (Moscou)",
+    "lado": "pretas",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 h6",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "As pretas disputam o centro na mesma moeda e impedem e4.",
+      "O Gambito da Dama: ataca d5 pelo lado para desviar o peão do centro.",
+      "A ideia eslava: defender d5 com o peão de c. Assim a diagonal do bispo de c8 continua livre — com ...e6 ele ficaria preso.",
+      "Desenvolve, vigia e5 e impede um ...e5 imediato.",
+      "Desenvolve, reforça d5 e vigia e4.",
+      "Mais um atacante contra d5 e apoio para o avanço e4.",
+      "A Semi-Eslava: ...e6 fecha o bispo de c8, mas d5 fica sólido e ...dxc4/...b5 ficam preparados.",
+      "A saída mais afiada: crava o cavalo de f6 e aumenta a pressão em d5.",
+      "Moscou: pergunta ao bispo na hora. Se Bxf6, as pretas ganham o par de bispos; se Bh4, ...dxc4 e ...g5 levam a posições muito afiadas."
+    ],
+    "resumo": "Contra 5.Bg5, as pretas jogam ...h6 imediatamente. Se as brancas trocam em f6, as pretas ficam com o par de bispos e uma posição sólida, sem fraquezas — a dama em f6 ainda pressiona d4 e b2. Se o bispo recua para h4, o jogo fica extremamente tático (Anti-Moscou). É a escolha de quem quer a Semi-Eslava sem decorar o labirinto da Botvinnik (5...dxc4).",
+    "ideiasBrancas": [
+      "Bxf6 seguido de e3, Bd3 e O-O: desenvolvimento rápido para compensar o par de bispos.",
+      "Bh4 e e4 (Anti-Moscou), entregando um peão por iniciativa.",
+      "Pressão em d5 e na coluna c."
+    ],
+    "ideiasPretas": [
+      "Recapturar com a dama em f6, jogar ...Nd7, ...dxc4 (quando o bispo sair) e ...g6/...Bg7.",
+      "Abrir o jogo com ...e5 ou ...c5 para que os dois bispos trabalhem.",
+      "Contra Bh4, ...dxc4 e ...g5 seguido de ...b5, segurando o peão extra."
+    ],
+    "rupturas": [
+      "Pretas: ...e5 (a principal, com o bispo em g7) e ...c5.",
+      "Brancas: e4 e, em algumas linhas, d5."
+    ],
+    "erroTipico": {
+      "texto": "Recapturar em f6 com o peão. A troca deveria dar às pretas o par de bispos com estrutura sólida; com ...gxf6, a proteção do rei some e o peão de f6 vira alvo.",
+      "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 h6 6. Bxf6 gxf6"
+    },
+    "momento": "...h6 tem que ser jogado já: depois de 5...Nbd7 6.e3, por exemplo, o bispo de g5 fica confortável e as brancas escolhem quando trocar. Perguntar ao bispo logo obriga as brancas a decidir antes de estarem prontas.",
+    "exemplo": {
+      "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 h6 6. Bxf6 Qxf6 7. e3 Nd7 8. Bd3 dxc4 9. Bxc4 g6 10. O-O Bg7",
+      "nota": "A Moscou clássica: as pretas tomam em c4 quando o bispo já saiu, colocam o bispo em g7 e preparam ...O-O e ...e5. Os dois bispos ainda vão abrir caminho."
+    }
+  },
+  {
+    "id": "lk-esquema",
+    "abertura": "london-kid",
+    "nome": "London × Índia do Rei — o esquema",
+    "lado": "brancas",
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "Flexível: controla e4 sem dizer ainda qual estrutura as pretas vão escolher.",
+      "Desenvolve. No London, o cavalo e o bispo saem antes de e3.",
+      "Índia do Rei: o bispo vai para g7. As pretas deixam o centro para as brancas e pretendem atacá-lo depois com ...e5 ou ...c5.",
+      "O London: o bispo de casas escuras sai ANTES de e3, para não ficar preso. Em f4 ele mira e5 — exatamente a casa da ruptura preta.",
+      "O bispo na grande diagonal pressiona d4 e, mais longe, b2.",
+      "Apoia d4 e abre o bispo de f1. Estrutura d4–e3 sólida.",
+      "Prepara ...e5, a ruptura que ataca o bispo de f4.",
+      "Modesto e seguro: em e2 o bispo fica fora do alcance de ...e5–e4 e mantém o cavalo de f3 sempre protegido.",
+      "Rei seguro antes de abrir o jogo.",
+      "A profilaxia do London contra a Índia do Rei: o bispo ganha a casa h2 para recuar diante de ...Nh5 ou ...e5 sem ser trocado."
+    ],
+    "resumo": "O London é um sistema: as brancas montam d4, Nf3, Bf4, e3, Be2/Bd3 e h3 quase contra qualquer coisa. Contra a Índia do Rei, porém, o bispo de f4 vira alvo — as pretas querem jogar ...e5 (atacando-o com o peão) ou ...Nh5 (para trocá-lo). Por isso o lance-chave é h3: ele prepara a casa h2 e o bispo sobrevive.",
+    "ideiasBrancas": [
+      "Bf4 antes de e3; depois e3, Be2, h3 e O-O.",
+      "h3 para ter Bh2 contra ...e5 e ...Nh5.",
+      "Ganhar espaço na ala da dama com c4 (ou c3 e Nbd2 para um jogo mais sólido)."
+    ],
+    "ideiasPretas": [
+      "...e5, apoiado por ...Nbd7 ou ...Nc6, atacando d4 e o bispo de f4.",
+      "...c5 com ...Qb6, contra b2 (o bispo de c1 já saiu, b2 ficou sem defensor).",
+      "...Nh5 para trocar o bispo de f4 e ficar com o par de bispos."
+    ],
+    "rupturas": [
+      "Pretas: ...e5 e ...c5.",
+      "Brancas: c4 (espaço), e4 (centro) e, contra o roque fianquetado, h4–h5 em versões agressivas."
+    ],
+    "erroTipico": {
+      "texto": "Rocar antes de h3. As pretas respondem ...Nh5: o bispo precisa sair da diagonal e, depois de Bg5 h6 Bh4 g5 Bg3 Nxg3, as pretas ficam com o par de bispos.",
+      "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. O-O Nh5 7. Bg5 h6 8. Bh4 g5 9. Bg3 Nxg3 10. hxg3"
+    },
+    "momento": "h3 tem que vir antes do roque e antes de ...Nh5/...e5. Um lance de peão \"lento\" na hora certa vale mais que um lance de desenvolvimento: sem a casa h2, o bispo — a peça que dá nome ao sistema — é trocado ou expulso.",
+    "exemplo": {
+      "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 Nbd7 7. O-O e5 8. Bh2 Qe7 9. c4",
+      "nota": "O plano funciona: quando ...e5 chega, o bispo recua para h2 e continua mirando e5. As brancas seguem com c4, ganhando espaço na ala da dama."
+    }
+  },
+  {
+    "id": "lk-e5",
+    "abertura": "london-kid",
+    "nome": "London × Índia do Rei — contra ...e5",
+    "lado": "brancas",
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 Nbd7 7. O-O e5 8. Bh2",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "Flexível: controla e4 sem definir a estrutura.",
+      "Desenvolve. No London, o cavalo e o bispo saem antes de e3.",
+      "Índia do Rei: fianqueto do bispo de f8.",
+      "O London: bispo fora da cadeia antes de e3, mirando e5.",
+      "O bispo pressiona d4 pela grande diagonal.",
+      "Apoia d4 e abre o bispo de f1.",
+      "Prepara ...e5.",
+      "Bispo seguro em e2, longe de ...e5–e4.",
+      "Rei seguro.",
+      "Casa de recuo h2 para o bispo.",
+      "O cavalo apoia e5: sinal claro de que a ruptura vem aí.",
+      "Rei seguro: o centro vai se abrir.",
+      "A ruptura: o peão de e5 ataca d4 e, ao mesmo tempo, o bispo de f4!",
+      "Recua para a casa preparada por h3: o bispo continua na diagonal h2–b8, pressionando e5, e não pode ser trocado por ...Nh5."
+    ],
+    "resumo": "A reação mais natural da Índia do Rei: ...Nbd7 e ...e5. O peão de e5 ataca o bispo de f4, que recua para h2 (graças ao h3). Agora o bispo mira e5 de longe; se as pretas avançarem ...e4, o cavalo branco vai para d2 e as brancas atacam a cadeia com c4 e f3. Se trocarem ...exd4, as brancas recapturam com o peão ou o cavalo e o bispo de h2 ganha a diagonal toda.",
+    "ideiasBrancas": [
+      "Bh2 para manter o bispo; c4 e Nc3 para ganhar espaço.",
+      "Contra ...e4, Nfd2 e depois f3 ou c4–c5 para minar a cadeia.",
+      "Manter a tensão em e5 e d4: trocar cedo (dxe5) costuma ajudar as pretas."
+    ],
+    "ideiasPretas": [
+      "...Qe7, ...Re8 e ...e4, ganhando espaço e expulsando o cavalo de f3.",
+      "...exd4 seguido de ...Ne4 ou ...Nc5, usando as casas centrais.",
+      "Ataque na ala do rei com ...Nh5 e ...f5 quando o centro estiver fechado."
+    ],
+    "rupturas": [
+      "Pretas: ...e4 e ...exd4; mais tarde ...f5.",
+      "Brancas: c4–c5 e f3 contra a cadeia d6–e5–e4."
+    ],
+    "erroTipico": {
+      "texto": "Esquecer que ...e5 ataca o bispo. Qualquer lance que não salve o bispo de f4 — como o \"útil\" c4 — perde uma peça para ...exf4.",
+      "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 Nbd7 7. O-O e5 8. c4 exf4"
+    },
+    "momento": "Bh2 é um recuo que ganha: ele só existe porque h3 foi jogado dois lances antes. Sem h3, as opções seriam Bg3 (exposto a ...Nh5) ou Bg5 (exposto a ...h6). Planejar o recuo antes de precisar dele é o coração do London.",
+    "exemplo": {
+      "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 Nbd7 7. O-O e5 8. Bh2 Qe7 9. c4 e4 10. Nfd2 Re8 11. Nc3",
+      "nota": "As pretas ganham espaço com ...e4, o cavalo vai para d2 e as brancas desenvolvem a ala da dama. O próximo plano branco é f3 ou c5, atacando a cadeia de peões preta pela base."
+    }
+  },
+  {
+    "id": "lk-c5",
+    "abertura": "london-kid",
+    "nome": "London × Índia do Rei — contra ...c5 e ...Qb6",
+    "lado": "brancas",
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 c5 7. c3",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "Flexível: controla e4 sem definir a estrutura.",
+      "Desenvolve. No London, o cavalo e o bispo saem antes de e3.",
+      "Índia do Rei: fianqueto.",
+      "O London: bispo fora da cadeia antes de e3.",
+      "O bispo pressiona d4 e, mais longe, b2.",
+      "Apoia d4 e abre o bispo de f1.",
+      "Prepara ...e5 ou ...c5.",
+      "Bispo seguro em e2.",
+      "Rei seguro.",
+      "Casa de recuo h2 para o bispo.",
+      "A ruptura pelo outro lado: ataca d4 e abre caminho para ...Qb6, contra b2 — que ficou sem o bispo de c1.",
+      "Segura d4 com o peão e fecha a grande diagonal do bispo de g7."
+    ],
+    "resumo": "Em vez de ...e5, as pretas atacam d4 com ...c5. O alvo verdadeiro é b2: o bispo de c1 saiu para f4, e ...Qb6 ataca b2 e d4 ao mesmo tempo. A resposta clássica é c3 (sustentando d4 e fechando a diagonal do Bg7) e depois Qb3 ou Qc1 para proteger b2.",
+    "ideiasBrancas": [
+      "c3 para sustentar d4; Qb3 (oferecendo troca) ou Qc1 contra ...Qb6.",
+      "Nbd2 e O-O; se ...cxd4, exd4 com o bispo de f4 dominando e5.",
+      "O bispo de f4 mira d6: se a dama preta sair de d8, d6 pode ficar fraco."
+    ],
+    "ideiasPretas": [
+      "...Qb6 contra b2; ...Nc6 e ...cxd4 para abrir a coluna c.",
+      "...Be6 ou ...Bf5 atacando a dama branca quando ela for a b3.",
+      "...Nh5 contra o bispo, se ele não tiver h2 disponível."
+    ],
+    "rupturas": [
+      "Pretas: ...cxd4 (abrindo a coluna c) e, depois, ...e5.",
+      "Brancas: dxc5 em momento certo (abrindo d6 para o bispo) e e4."
+    ],
+    "erroTipico": {
+      "texto": "Desenvolver no automático com Nbd2 quando a dama preta já está em b6: o peão de b2 cai porque nenhuma peça o defende.",
+      "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 c5 7. c3 Qb6 8. Nbd2 Qxb2"
+    },
+    "momento": "A fraqueza de b2 nasce no 3º lance, quando o bispo sai de c1. Ela só vira problema quando a dama preta chega a b6 — por isso a resposta (Qb3, Qc1 ou Qc2) tem que vir exatamente nesse momento, nem antes (perderia tempo), nem depois (perderia o peão).",
+    "exemplo": {
+      "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 c5 7. c3 Qb6 8. Qb3 Nc6 9. Nbd2",
+      "nota": "Qb3 oferece a troca de damas: se ...Qxb3 axb3, a coluna a se abre para a torre branca e b2 deixa de ser alvo. As brancas completam o desenvolvimento com tranquilidade."
+    }
+  },
+  {
+    "id": "lk-nh5",
+    "abertura": "london-kid",
+    "nome": "London × Índia do Rei — contra ...Nh5",
+    "lado": "brancas",
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 Nh5",
+    "porques": [
+      "Ocupa o centro e abre caminho para o bispo de c1.",
+      "Flexível: controla e4 sem definir a estrutura.",
+      "Desenvolve. No London, o cavalo e o bispo saem antes de e3.",
+      "Índia do Rei: fianqueto.",
+      "O London: bispo fora da cadeia antes de e3.",
+      "O bispo pressiona d4.",
+      "Apoia d4 e abre o bispo de f1.",
+      "Prepara ...e5 e libera a diagonal do bispo de c8.",
+      "Bispo seguro em e2.",
+      "Antes do roque e antes que as brancas joguem h3: o cavalo ataca o bispo de f4 para ganhar o par de bispos."
+    ],
+    "resumo": "Se as brancas demoram com h3, as pretas jogam ...Nh5 e o bispo de f4 não tem a casa h2. O bispo precisa sair — e a melhor saída é Bg5: se as pretas quiserem mesmo o par de bispos, terão de jogar ...h6 e ...g5, enfraquecendo o próprio roque. Depois de Bg3 Nxg3 hxg3, a coluna h fica semiaberta para a torre branca.",
+    "ideiasBrancas": [
+      "Bg5! obrigando ...h6 e ...g5 para que o cavalo capture o bispo.",
+      "Recapturar hxg3, abrindo a coluna h para a torre de h1 contra h6.",
+      "Rocar grande ou manter o rei no centro quando a coluna h estiver aberta."
+    ],
+    "ideiasPretas": [
+      "Ficar com o par de bispos e abrir o jogo com ...e5 ou ...c5.",
+      "Evitar o roque pequeno depois de ...g5, que deixou o rei exposto.",
+      "Usar a grande diagonal do bispo de g7 contra b2."
+    ],
+    "rupturas": [
+      "Pretas: ...e5 e ...c5 para abrir linhas para os bispos.",
+      "Brancas: h4 contra a cadeia g5–h6 e a coluna h aberta."
+    ],
+    "erroTipico": {
+      "texto": "Recuar direto para g3. O par de bispos vai embora sem custo nenhum: as pretas não precisaram jogar ...h6 e ...g5, e o roque delas continua intacto.",
+      "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 Nh5 6. Bg3 Nxg3 7. hxg3"
+    },
+    "momento": "Se você esqueceu h3, ainda dá para cobrar caro: Bg5 transforma o \"ganho\" do par de bispos em dois lances de peão que enfraquecem o rei preto. O recuo para g3 só depois de ...h6 e ...g5.",
+    "exemplo": {
+      "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 Nh5 6. Bg5 h6 7. Bh4 g5 8. Bg3 Nxg3 9. hxg3 Nc6 10. c3 e5 11. Nbd2",
+      "nota": "As pretas têm o par de bispos, mas o rei preto não tem um lugar tranquilo: o roque pequeno ficou exposto (g5, h6) e a torre branca já está na coluna h aberta."
     }
   }
 ]

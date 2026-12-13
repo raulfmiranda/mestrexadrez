@@ -16,6 +16,8 @@ interface Props {
   interativo: boolean;
   ultimoLance?: [string, string];
   destaqueErro?: string;
+  /** Casas destacadas como dica (ex.: a peça que deve ser movida). */
+  destaqueDica?: string[];
   onLance?: (l: LanceProposto) => void;
   rotulo: string;
 }
@@ -27,7 +29,7 @@ const PROMOCOES: { p: string; nome: string; simbolo: string }[] = [
   { p: 'n', nome: 'Cavalo', simbolo: '♞' },
 ];
 
-export function Tabuleiro({ id, fen, orientacao, interativo, ultimoLance, destaqueErro, onLance, rotulo }: Props) {
+export function Tabuleiro({ id, fen, orientacao, interativo, ultimoLance, destaqueErro, destaqueDica, onLance, rotulo }: Props) {
   const [selecionada, setSelecionada] = useState<Square | null>(null);
   const [promocao, setPromocao] = useState<{ from: string; to: string } | null>(null);
   const [texto, setTexto] = useState('');
@@ -111,6 +113,7 @@ export function Tabuleiro({ id, fen, orientacao, interativo, ultimoLance, destaq
     for (const c of ultimoLance) estilos[c] = { background: 'rgba(255, 95, 210, 0.55)' };
   }
   if (destaqueErro) estilos[destaqueErro] = { boxShadow: 'inset 0 0 0 4px #ff6b5a' };
+  for (const c of destaqueDica ?? []) estilos[c] = { ...estilos[c], boxShadow: 'inset 0 0 0 5px #ffd666' };
   if (selecionada) estilos[selecionada] = { ...estilos[selecionada], background: 'rgba(255, 214, 102, 0.75)' };
   for (const d of destinos) {
     const ocupada = !!jogo.get(d);

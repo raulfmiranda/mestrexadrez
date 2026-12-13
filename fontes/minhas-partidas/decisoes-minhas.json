@@ -1,0 +1,143 @@
+[
+ {"id":"mp-ck-ng5-01","abertura":"caro-kann","variante":"ck-desvios","dificuldade":2,
+  "lances":"e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nf6 Ng5 h6 Nxf7 Kxf7 Nf3",
+  "pergunta":"Depois de 5.Ng5 h6, o adversário sacrificou em f7 (isso aconteceu em duas partidas suas). Você tem uma peça a mais, mas o rei está exposto. Qual lance protege o rei sem devolver material?",
+  "objetivo":"Fechar as linhas que levam ao seu rei (a diagonal a2–g8 e a casa e5) e só então desenvolver.",
+  "respostas":[
+   ["principal","e6 Be3 Nbd7 Bd3 Bd6","e6: fecha a diagonal a2–g8 (Bc4+ deixa de ser xeque perigoso), libera o bispo de f8 e prepara ...Bd6, ...Kg8 e ...Nbd7. Com o rei protegido, a peça a mais decide.","As brancas seguem com Bd3/Qe2 procurando abrir o jogo, mas não há mais xeques soltos."],
+   ["alternativa","c5 Bc4+ e6","c5: ataca o centro na hora e responde a Bc4+ com ...e6, também fechando a diagonal.","O jogo abre, mas o seu rei já tem e6 como escudo."],
+   ["alternativa","Bf5 Ne5+ Ke8","Bf5: desenvolve e vigia g6/h7; depois de Ne5+, ...Ke8 deixa o rei atrás dos peões. Foi o que você jogou numa das partidas — o problema veio depois, com ...Kg8 e ...Kh7, que o deixaram exposto.","Bc4 e g4 tentam manter a pressão; ...e6 fecha a diagonal."],
+   ["alternativa","Be6 Bd3 c5","Be6: bloqueia a diagonal a2–g8 com uma peça e prepara ...c5.","O bispo em e6 pode virar alvo de Ng5+, mas h6 já vigia g5."],
+   ["alternativa","Kg8 Bc4+ Nd5","Kg8: tira o rei da linha f e do xeque de Ne5; depois de Bc4+, ...Nd5 bloqueia.","A torre de h8 demora a entrar no jogo; ...e6, ...Kh7 e ...Bd6 resolvem depois."]
+  ],
+  "comentarios":[
+   ["erro-tatico","Bg4 Ne5+ Ke8 Nxg4 Nxg4 Qxg4","Bg4?? põe o bispo numa casa que o cavalo alcança com xeque. Depois de Ne5+ o rei precisa sair, e Nxg4 leva o bispo: o seu cavalo de f6 recaptura, mas a dama branca toma de volta (Qxg4). O bispo era atacado duas vezes e defendido uma só, e as brancas recuperam a peça sacrificada. Foi o que aconteceu numa das suas partidas.","Ne5+ e Nxg4: o xeque ganha o tempo de que as brancas precisavam."]
+  ],
+  "dicas":["Por qual diagonal as peças brancas querem dar xeque no seu rei?","Um peão de e6 fecha a diagonal a2–g8.","Jogue ...e6."]},
+
+ {"id":"mp-ck-ng5-02","abertura":"caro-kann","variante":"ck-desvios","dificuldade":2,
+  "lances":"e4 c6 d4 d5 Nc3 dxe4 Nxe4 Nf6 Ng5 Bf5 N1f3 e6 Bd3",
+  "pergunta":"Com 4...Nf6 5.Ng5 o cavalo branco mira f7. Os bispos estão frente a frente em d3 e f5. Qual lance resolve o cavalo de g5 antes que ele vire um sacrifício?",
+  "objetivo":"Tirar o cavalo de g5 de perto de f7 (ou trocar o bispo de d3) antes de o adversário ter tempo para Nxf7.",
+  "respostas":[
+   ["principal","h6 Bxf5 exf5","h6: expulsa o cavalo de g5 agora, com ganho de tempo. Se Bxf5 exf5, a sua estrutura fica um pouco torta, mas sem nenhuma fraqueza em f7.","O cavalo volta para f3/h3 e você termina o desenvolvimento com ...Bd6 e ...O-O."],
+   ["alternativa","Bxd3 Qxd3 Be7","Bxd3: troca o bispo antes que ele seja trocado em condições piores; depois ...Be7, ...O-O e o rei sai de perto de f7.","As brancas ficam com a dama ativa em d3, mas sem alvo direto."],
+   ["alternativa","Bd6 O-O O-O","Bd6 e roque: o rei sai do centro e f7 passa a ser defendido pela torre.","Posição normal de Caro-Kann com desenvolvimento completo."],
+   ["alternativa","Be7 O-O O-O","Be7 e roque: mesmo plano, com o bispo mais defensivo.","Desenvolvimento normal; h6 continua disponível depois."]
+  ],
+  "comentarios":[
+   ["fora-do-objetivo","Bg4 O-O","Bg4 evita a troca de bispos, mas não resolve o cavalo de g5 e põe o bispo longe da defesa. Numa partida sua veio Nxf7! logo em seguida, e o rei preto ficou exposto o resto da partida.","As brancas rocam e seguem mirando f7; h6 ainda era a solução."],
+   ["erro-tatico","Bg6 Bxg6 hxg6 Ne5","Bg6? permite Bxg6 hxg6 e os dois cavalos brancos chegam em f7/g6: Ne5 cria ameaças imediatas contra f7 e o roque fica difícil.","Ne5 com dois cavalos atacando f7."]
+  ],
+  "dicas":["Qual peça branca está mais perto do seu rei?","Um peão pode atacar o cavalo de g5 com ganho de tempo.","Jogue ...h6."]},
+
+ {"id":"mp-ck-nf3-01","abertura":"caro-kann","variante":"ck-desvios","dificuldade":1,
+  "lances":"e4 c6 Nf3 d5 e5",
+  "pergunta":"Contra 2.Nf3 (o lance que você mais enfrenta na Caro-Kann: 29 partidas) as brancas avançaram 3.e5 sem ter jogado d4. Quem segura o peão de e5 agora?",
+  "objetivo":"Atacar o defensor do peão de e5 — o cavalo de f3 — e preparar ...c5 contra um centro sem d4.",
+  "respostas":[
+   ["principal","Bg4 Be2 e6","Bg4: crava o cavalo de f3, o único defensor de e5 enquanto d4 não foi jogado. O bispo sai antes de ...e6 e pode ser trocado em f3, enfraquecendo o controle branco de e5 e d4.","As brancas desfazem a cravada com Be2 ou h3; você segue com ...e6, ...c5 e ...Nc6, atacando a base do centro."],
+   ["alternativa","Bf5 d4 e6","Bf5: o esquema da Variante do Avanço. Depois de d4 e ...e6 a posição vira uma Caro-Kann do Avanço normal, que você já conhece.","Transposição para a Variante do Avanço."]
+  ],
+  "comentarios":[
+   ["fora-do-objetivo","e6 d4 c5","e6 é sólido, mas fecha o bispo de c8 antes de ele sair — o problema clássico que a Caro-Kann quer evitar.","Uma Francesa com o bispo de c8 preso."]
+  ],
+  "dicas":["O peão de e5 está defendido por qual peça?","O seu bispo de c8 pode cravar essa peça.","Jogue ...Bg4."]},
+
+ {"id":"mp-ck-nf3-02","abertura":"caro-kann","variante":"ck-desvios","dificuldade":1,
+  "lances":"e4 c6 Nf3 d5 Nc3",
+  "pergunta":"2.Nf3 e 3.Nc3: a Variante dos Dois Cavalos. O peão de e4 está atacado por você e defendido pelo cavalo de c3. Qual é o jeito mais simples de jogar?",
+  "objetivo":"Trocar em e4 e desenvolver com tempo, como na Variante Clássica, ou cravar o cavalo de f3.",
+  "respostas":[
+   ["principal","dxe4 Nxe4 Nf6","dxe4 seguido de ...Nf6 (ou ...Bf5): o mesmo método da Clássica — o seu peão de c6 dá a d5 e e4 um apoio sólido e as suas peças saem com tempo contra o cavalo de e4.","Nxf6+ com estrutura igual; ou Qe2, preparando roque grande."],
+   ["alternativa","Bg4 h3 Bxf3","Bg4: a ideia mais ambiciosa — crava o cavalo e, se h3, troca em f3 e joga ...e6, ...Nf6 com um centro sólido.","As brancas ficam com o par de bispos, mas sem d4 o centro delas é flexível demais para ser perigoso."]
+  ],
+  "comentarios":[
+   ["fora-do-objetivo","d4 Ne2 c5 c3","d4 fecha o centro cedo: o peão avançado vira alvo de Ne2 e c3, e o seu desenvolvimento atrasa.","As brancas atacam d4 com c3 e o jogo abre a favor de quem está mais desenvolvido."]
+  ],
+  "dicas":["O seu peão de d5 pode trocar em e4.","Depois da troca, qual cavalo seu ataca o cavalo de e4?","Jogue ...dxe4."]},
+
+ {"id":"mp-ck-nf3-03","abertura":"caro-kann","variante":"ck-desvios","dificuldade":1,
+  "lances":"e4 c6 Nf3 d5 exd5 cxd5 d4",
+  "pergunta":"Por outra ordem de lances, a partida virou uma Variante das Trocas (foi assim em 7 partidas suas). Qual é o desenvolvimento típico agora?",
+  "objetivo":"Desenvolver os cavalos para c6 e f6, pressionando d4, e só depois decidir onde vai o bispo de c8.",
+  "respostas":[
+   ["principal","Nc6 c3 Nf6","Nc6: pressiona d4 e mantém aberta a escolha do bispo (...Bg4 cravando o cavalo, ou ...Bf5).","Bd3/c3 e uma posição simétrica em que o plano preto é ...Bg4, ...e6 e ataque de minoria com ...b5–b4."],
+   ["alternativa","Nf6 c3 Nc6","Nf6: a mesma ideia na outra ordem.","Mesmo tipo de posição."],
+   ["alternativa","Bg4 h3 Bxf3","Bg4: crava logo o cavalo que defende d4.","Depois de h3 Bxf3 Qxf3 você fica sem o par de bispos, mas com desenvolvimento rápido."]
+  ],
+  "comentarios":[],
+  "dicas":["Que peão branco é o alvo natural nesta estrutura?","Os dois cavalos pretos podem pressioná-lo.","Jogue ...Nc6 ou ...Nf6."]},
+
+ {"id":"mp-ck-bc4-01","abertura":"caro-kann","variante":"ck-desvios","dificuldade":2,
+  "lances":"e4 c6 Bc4 d5 exd5 cxd5 Bb3",
+  "pergunta":"Contra 2.Bc4 (9 partidas suas) você costuma jogar 4...e5. Ela é jogável, mas o motor prefere outro plano. Qual lance desenvolve sem criar alvos?",
+  "objetivo":"Aproveitar o centro de peões (d5) e desenvolver as peças antes de abrir o jogo com o rei ainda em e8.",
+  "respostas":[
+   ["principal","Nf6 d4 Nc6","Nf6: desenvolve, protege d5 e h7, e deixa o bispo de b3 mordendo um peão bem defendido.","d4 com uma posição de Variante das Trocas em que o bispo branco de b3 não tem muito o que fazer."],
+   ["alternativa","Nc6 d4 Bf5","Nc6: pressiona d4/e5 e prepara ...Bf5.","Desenvolvimento normal; ...Nf6 e ...e6 vêm depois."],
+   ["alternativa","Bf5 d4 e6","Bf5: tira o bispo antes de ...e6, como na Caro-Kann normal.","Uma estrutura sólida com todas as peças fora."]
+  ],
+  "comentarios":[
+   ["fora-do-objetivo","e5 d4 exd4 Qxd4 Nf6","e5 é jogável (você venceu 4 das 7 partidas com ela), mas abre o jogo com o rei no centro: depois de d4 exd4 Qxd4 a dama branca ataca d5 com ganho de tempo e o seu peão de d5 fica isolado.","Qxd4 e pressão em d5, mirado também pelo bispo de b3."]
+  ],
+  "dicas":["O bispo de b3 mira d5 e f7.","Uma peça pode defender d5 e se desenvolver ao mesmo tempo.","Jogue ...Nf6."]},
+
+ {"id":"mp-gdr-01","abertura":"gambito-da-dama","variante":"gdr-pretas","dificuldade":2,
+  "lances":"d4 d5 c4 e6 Nc3 a6 Nf3 dxc4 e4 b5 a4",
+  "pergunta":"Na sua linha com 3...a6 e 4...dxc4, o 5...b5 segura o peão. Agora as brancas atacam b5 com a4. Como manter o peão a mais sem abrir a coluna a?",
+  "objetivo":"Manter o peão de c4 com ...b4 (ganhando tempo no cavalo) ou com ...Bb7 (contra-atacando e4), sem devolver material.",
+  "respostas":[
+   ["principal","b4 Ne2 Nc6","b4: avança com ganho de tempo no cavalo de c3. O peão de c4 continua protegido indiretamente e a coluna a fica fechada.","O cavalo volta para e2/a2/b1; você segue com ...Nc6, ...Bb7 e ...Nf6 contra e4."],
+   ["alternativa","Bb7 axb5 axb5 Rxa8 Bxa8 Nxb5 Bxe4","Bb7: contra-ataque — se as brancas trocarem tudo na coluna a e tomarem b5, o seu bispo toma e4 e o material se equilibra com peças ativas.","Uma posição aberta e equilibrada."]
+  ],
+  "comentarios":[
+   ["fora-do-objetivo","c6 axb5 cxb5 Nxb5 axb5 Rxa8","c6 parece defender b5, mas depois de axb5 cxb5 Nxb5! o peão cai, a coluna a abre e a torre de a8 fica atacada. Você devolve o material e fica atrasado.","Nxb5 e as brancas recuperam o peão com peças ativas."]
+  ],
+  "dicas":["O cavalo de c3 está numa casa que um peão seu pode atacar.","Avançar o peão de b5 fecha a coluna a.","Jogue ...b4."]},
+
+ {"id":"mp-gdr-02","abertura":"gambito-da-dama","variante":"gdr-pretas","dificuldade":2,
+  "lances":"d4 d5 c4 e6 Nc3 a6 Nf3 dxc4 e4 b5 a4 b4 Na2",
+  "pergunta":"O cavalo foi para a2 e as brancas querem recuperar c4 com Bxc4. Qual lance faz o peão de e4 pagar por isso?",
+  "objetivo":"Criar contra-ataque em e4 antes que as brancas terminem o desenvolvimento.",
+  "respostas":[
+   ["principal","Bb7 Bxc4 Bxe4","Bb7: o bispo ataca e4, que perdeu o defensor (o cavalo foi para a2). Se Bxc4, ...Bxe4 recupera o peão e você sai com o par de bispos ativo.","As brancas podem defender com Bd3/Qe2, mas aí c4 continua seu."],
+   ["alternativa","Nf6 e5 Nd5","Nf6: também ataca e4; depois de e5 o cavalo se instala em d5.","Uma estrutura tipo Francesa em que o seu cavalo de d5 é forte."],
+   ["alternativa","c5 Bxc4 Nc6","c5: ataca d4 imediatamente.","O centro branco é atacado antes que as brancas roquem."]
+  ],
+  "comentarios":[],
+  "dicas":["Qual peão branco ficou sem defesa quando o cavalo foi para a2?","O seu bispo de c8 pode mirar esse peão pela grande diagonal.","Jogue ...Bb7."]},
+
+ {"id":"mp-gd-01","abertura":"gambito-da-dama","variante":"gd-outras","dificuldade":1,
+  "lances":"d4 d5 c4 Nf6",
+  "pergunta":"2...Nf6 (Defesa Marshall) apareceu em 9 partidas suas e você venceu só uma. O cavalo não defende d5. Qual lance aproveita isso?",
+  "objetivo":"Trocar em d5: o cavalo preto vai ter de recapturar e será atacado por e4 ou Nc3 com ganho de tempo.",
+  "respostas":[
+   ["principal","cxd5 Nxd5 Nf3","cxd5: as pretas não podem recapturar com peão. Se ...Nxd5, o cavalo fica exposto no centro e você ganha tempo com e4 ou Nf3/Nc3; se ...Qxd5, Nc3 ataca a dama.","Um centro de peões só seu (d4 contra nada) e desenvolvimento rápido."],
+   ["alternativa","Nf3 dxc4 e3","Nf3: desenvolvimento normal, mas deixa as pretas tomarem c4 e transpor para um Gambito Aceito.","Um Gambito Aceito tranquilo; a chance de punir 2...Nf6 passou."],
+   ["alternativa","Nc3 dxc4 e3","Nc3: também normal, mas permite ...dxc4 ou ...Bf5 (o que aconteceu em partidas suas) com jogo fácil para as pretas.","As pretas desenvolvem o bispo antes de ...e6."]
+  ],
+  "comentarios":[],
+  "dicas":["O peão de d5 está defendido por qual peão?","Nenhum! Você pode trocá-lo.","Jogue cxd5."]},
+
+ {"id":"mp-gd-02","abertura":"gambito-da-dama","variante":"gd-outras","dificuldade":2,
+  "lances":"d4 d5 c4 Nf6 cxd5 Nxd5",
+  "pergunta":"O cavalo preto recapturou em d5. Qual lance desenvolve e mantém a vantagem do centro?",
+  "objetivo":"Desenvolver com tempo, sem pressa de avançar e4 se ele não ganha nada.",
+  "respostas":[
+   ["principal","Nf3 Bf5 Nbd2","Nf3: desenvolve, controla e5 e prepara e4 no momento certo. O motor prefere este lance calmo.","Se ...Bf5, Nbd2 prepara e4 com tempo no bispo e no cavalo."],
+   ["alternativa","e4 Nf6 Bd3","e4: ocupa o centro com tempo no cavalo. Também bom, mas o centro avançado precisa ser defendido — numa partida sua, depois de ...Nb6, ele virou alvo.","O cavalo vai a f6 ou b6 e as pretas atacam e4/d4 com ...e5 ou ...c5."]
+  ],
+  "comentarios":[],
+  "dicas":["Desenvolva uma peça que ajude a preparar e4.","O cavalo do rei é a peça mais útil agora.","Jogue Nf3."]},
+
+ {"id":"mp-gd-03","abertura":"gambito-da-dama","variante":"gd-outras","dificuldade":1,
+  "lances":"d4 d5 c4 Nf6 cxd5 Qxd5",
+  "pergunta":"As pretas recapturaram com a dama. Qual lance ganha tempo?",
+  "objetivo":"Desenvolver atacando a dama exposta no centro.",
+  "respostas":[
+   ["principal","Nc3 Qd8 Nf3","Nc3: desenvolve atacando a dama, que precisa gastar outro lance. Você fica com dois lances de desenvolvimento a mais.","A dama recua (Qd8/Qa5) e você segue com Nf3, e4 e Bc4."]
+  ],
+  "comentarios":[],
+  "dicas":["A dama preta está no centro do tabuleiro.","Qual peça sua pode se desenvolver atacando-a?","Jogue Nc3."]}
+]

@@ -1,11 +1,18 @@
-import { href, useRota } from './lib/rotas';
+import { href, navegar, useRota } from './lib/rotas';
 import { instalar, usePodeInstalar } from './lib/pwa';
-import { Inicio, NaoEncontrado, Progresso, Revisao, Sobre, Taticas, Treino, Trilhas } from './pages/Paginas';
+import { Comparar, Inicio, MemorizarPagina, MinhasPartidas, NaoEncontrado, Progresso, Revisao, Sobre, Taticas, Treino, Trilhas } from './pages/Paginas';
+
+function rolarParaApagar(e: React.MouseEvent) {
+  e.preventDefault();
+  navegar('progresso');
+  setTimeout(() => document.getElementById('apagar')?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 80);
+}
 
 const NAV = [
   ['trilhas', 'Trilhas'],
   ['treino', 'Treino'],
   ['taticas', 'Táticas'],
+  ['minhas', 'Minhas partidas'],
   ['revisao', 'Revisão'],
   ['progresso', 'Progresso'],
 ] as const;
@@ -33,6 +40,15 @@ export default function App() {
       break;
     case 'progresso':
       pagina = <Progresso />;
+      break;
+    case 'memorizar':
+      pagina = <MemorizarPagina key={rota.caminho[1]} rota={rota} />;
+      break;
+    case 'comparar':
+      pagina = <Comparar rota={rota} />;
+      break;
+    case 'minhas':
+      pagina = <MinhasPartidas rota={rota} />;
       break;
     case 'sobre':
       pagina = <Sobre />;
@@ -80,7 +96,10 @@ export default function App() {
         {pagina}
       </main>
       <footer className="rodape">
-        <a href={href('sobre')}>Fontes e créditos</a> · Progresso salvo neste aparelho.
+        <a href={href('sobre')}>Fontes e créditos</a> · Progresso salvo neste aparelho ·{' '}
+        <a href={href('progresso')} onClick={rolarParaApagar}>
+          Apagar progresso
+        </a>
       </footer>
     </>
   );

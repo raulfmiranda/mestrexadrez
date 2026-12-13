@@ -1,6 +1,15 @@
 # Mestre Xadrez — treinador de decisões
 
-Aplicação web (React + Vite + TypeScript) para estudar o **Gambito da Dama** (foco com as brancas) e a **Defesa Caro-Kann** (foco com as pretas) tomando decisões em posições reais. Tudo roda no navegador: sem servidor, sem login, sem chamadas externas durante o treino. O progresso fica no `localStorage`.
+Aplicação web (React + Vite + TypeScript) para estudar aberturas tomando decisões em posições reais e memorizando as linhas lance a lance:
+
+| Abertura | Foco | Variantes |
+| --- | --- | --- |
+| Gambito da Dama | brancas | Aceito, Recusado, Recusado — Trocas, Eslava |
+| Defesa Caro-Kann | pretas | Avanço, Clássica, Trocas, Panov, Fantasia |
+| Eslava e Semi-Eslava | pretas | Eslava principal (5.a4 Bf5), Eslava contra 4.e3, Eslava das Trocas, Semi-Eslava Meran, Semi-Eslava 5.Bg5 (Moscou) — com página de comparação e quiz |
+| Sistema London × Índia do Rei | brancas | o esquema (h3!), contra ...e5, contra ...c5/...Qb6, contra ...Nh5 |
+
+ Tudo roda no navegador: sem servidor, sem login, sem chamadas externas durante o treino. O progresso fica no `localStorage`.
 
 ## 🔗 Acesse
 
@@ -44,11 +53,14 @@ O `base` do Vite vem da variável `BASE_PATH`, que o workflow define como `/<nom
 
 ## Áreas
 
-- **Trilhas** — cada variante com sequência, ideias dos dois lados, rupturas, erro típico (reproduzível), por que o momento importa e uma partida-exemplo no tabuleiro.
+- **Trilhas** — cada variante com sequência, explicação lance a lance, ideias dos dois lados, rupturas, erro típico (reproduzível), por que o momento importa e uma partida-exemplo no tabuleiro.
+- **Memorizar** — você joga os lances do seu lado da variante e o adversário responde sozinho; cada lance mostra o seu porquê. Um erro destaca a peça certa, o segundo mostra o lance. No fim, 1 a 3 estrelas (3 = sem erros), guardadas no progresso; sequências de acertos ganham 🔥.
+- **Comparação Eslava × Semi-Eslava** — as duas linhas lado a lado no tabuleiro, tabela de critérios, quando jogar cada uma e um quiz de situações.
 - **Treino** — decisões comentadas, com filtros por abertura/variante e **modo misto** (ordem aleatória e variante oculta até a resposta).
 - **Táticas** — puzzles de partidas reais; a resposta adversária é jogada automaticamente.
+- **Minhas partidas** — diagnóstico das partidas do dono do app no Lichess e no Chess.com (só Gambito da Dama, Caro-Kann e Eslava), com os padrões encontrados e exercícios tirados das próprias partidas: decisões de abertura nas posições que mais se repetem e táticas nos momentos em que alguém errou. Também aparecem no Treino (filtro "Só posições das minhas partidas") e nas Táticas (chip "Das minhas partidas").
 - **Revisão** — exercícios cujo último resultado foi com ajuda ou com solução revelada.
-- **Progresso** — acertos de primeira, acertos com ajuda, soluções reveladas e exercícios revisados (contados separadamente), por variante; redefinição com confirmação.
+- **Progresso** — acertos de primeira, acertos com ajuda, soluções reveladas, exercícios revisados e linhas dominadas (3 estrelas), por variante; cópia de segurança e o botão **Apagar todo o progresso** (também no rodapé de todas as páginas), que pede confirmação e remove do aparelho tudo o que o app guardou.
 
 Lances: clique/toque na peça e no destino, arraste, ou digite (SAN inglês `Nf3`, português `Cf3` ou UCI `g1f3`). Lances ilegais apenas geram aviso e **não contam como tentativa**. A promoção abre um seletor de peça.
 
@@ -68,9 +80,12 @@ Ao mudar `public/sw.js`, troque o nome do cache (`mestrexadrez-vN`) para descart
 ## Estrutura dos dados
 
 ```
-src/data/variantes.json   trilhas (9 variantes)
-src/data/decisoes.json    18 decisões (2 por variante)
-src/data/taticas.json     16 táticas (gerado por scripts/import-puzzles.mjs)
+src/data/variantes.json   trilhas (18 variantes, com `porques`: uma explicação por meio-lance)
+src/data/decisoes.json    39 decisões (2 ou 3 por variante)
+src/data/taticas.json     32 táticas (gerado por scripts/import-puzzles.mjs)
+src/data/minhas-partidas.json  diagnóstico + 11 decisões e 24 táticas tiradas das partidas do usuário
+fontes/minhas-partidas/   textos-fonte e scripts que geram minhas-partidas.json (ver o README de lá)
+src/data/comparacoes.json comparação Eslava × Semi-Eslava (critérios, quando escolher, quiz)
 fontes/raw/               respostas brutas da API pública de puzzles do Lichess
 fontes/taticas-selecao.json  seleção e comentários escritos para cada puzzle
 ```
@@ -80,17 +95,34 @@ Cada exercício tem: `id` estável, `abertura`, `variante`, `dificuldade`, `perg
 O validador (`scripts/validate-data.mjs`) garante que:
 
 - o PGN de cada exercício termina exatamente no FEN exibido e o lado a mover confere;
-- o histórico das decisões passa pela sequência da variante;
+- o histórico das decisões segue a sequência da variante (a decisão pode estar num ponto da sequência ou depois dela);
+- cada variante tem exatamente uma explicação (`porques`) por meio-lance;
 - toda resposta aceita, lance comentado e continuação é legal a partir da posição;
 - cada solução tática alterna corretamente e termina com lance do aluno;
-- o histórico de cada tática confirma a abertura declarada (1.d4/1.Nf3 com c4, ou 1.e4 c6);
+- o histórico de cada tática confirma a abertura declarada (1.d4/1.Nf3 com c4; 1.e4 c6; d4 e c4 contra ...d5 e ...c6 para a Eslava; d4 e Bf4 contra ...Nf6 e ...g6 para o London);
 - há pelo menos 2 decisões por variante e 6 táticas por abertura.
+
+## Exercícios das minhas partidas
+
+`src/data/minhas-partidas.json` guarda o diagnóstico (`achados`) e os exercícios tirados das partidas do usuário **raulfigueira**:
+
+1. **Coleta** — Chess.com pela API pública (`api.chess.com/pub/player/<usuário>/games/archives`, um PGN por mês); Lichess pelo arquivo exportado no próprio site (Perfil → Exportar partidas), porque a exportação anônima pela API foi bloqueada.
+2. **Filtro** — ficam só as partidas do repertório: Caro-Kann de pretas (1.e4 c6), Gambito da Dama (d4 e c4 contra ...d5, de brancas ou de pretas) e Eslava/Semi-Eslava (d4 e c4 contra ...d5 e ...c6).
+3. **Desvios** — cada partida é comparada com a árvore de lances das trilhas e das decisões, para achar onde o usuário ou o adversário saiu da teoria e com que resultado.
+4. **Motor** — Stockfish 17.1 (WASM, pacote npm `stockfish`, GPL, usado só fora do app) avalia cada posição dos primeiros 35 lances. Uma posição vira tática quando um lance perde pelo menos 2 peões de avaliação, a posição ainda estava em disputa e a punição é **única** (MultiPV 2: o melhor lance supera o segundo por pelo menos 1,5 peão). A solução só ganha mais lances quando os seguintes também são únicos e forçantes.
+5. **Textos** — perguntas, dicas e explicações escritas à mão para cada posição; as decisões de abertura foram conferidas lance a lance com o motor (MultiPV 4).
+
+Resultado da primeira análise (dezembro de 2026): 217 partidas do repertório (103 do Chess.com e 114 do Lichess), 7 achados, 11 decisões e 24 táticas. Para refazer com partidas novas, siga `fontes/minhas-partidas/README.md`.
+
+O validador trata esses exercícios como os demais e exige `fonte.tipo = "minha-partida"` com o link da partida.
 
 ## Fontes e conteúdo
 
 - **Decisões**: posições didáticas **originais**, montadas a partir de linhas teóricas clássicas e comentadas com palavras próprias. Nenhuma foi copiada de Lichess Studies.
 - **Táticas**: puzzles do Lichess obtidos pelo endpoint público `api/puzzle/next` com o filtro de abertura (`angle`), por exemplo `Caro-Kann_Defense` e `Queens_Gambit_Declined_Exchange_Variation`. Cada tática traz o link do puzzle (`https://lichess.org/training/<id>`) e da partida de origem. O banco de puzzles e partidas do Lichess é distribuído sob **CC0** (database.lichess.org). A abertura foi conferida pelo histórico de lances; a variante de cada tática foi atribuída pelo histórico, e puzzles cujo histórico não batia com a classificação (ex.: uma partida rotulada "Recusado" que começou 2...dxc4) foram descartados. Duas táticas da Caro-Kann ficaram em "outras linhas" (2.Nc3/3.Nf3 e 3.Nd2 e6), por não pertencerem às cinco variantes do currículo.
-- **Ordem das variantes**: escolha didática. Nenhuma estatística de frequência foi consultada nem é afirmada.
+  Para as novas aberturas foram baixados 180 puzzles com os filtros `Slav_Defense`, `Semi-Slav_Defense`, `London_System`, `Indian_Defense`, `East_Indian_Defense` e `Kings_Indian_Defense`; ficaram 9 da Eslava/Semi-Eslava e 7 do London contra o fianqueto, escolhidos porque cada um mostra uma ideia típica da abertura (a coluna h aberta depois de ...hxg6, a armadilha Qb3/Qxb7 da Eslava das Trocas, a ruptura ...e5 contra o bispo de f4, ...Nh5 e o par de bispos). Táticas que não se encaixam numa variante ficaram em "outras linhas".
+- **Nomes e ordens de lances**: seguem a classificação de aberturas do Lichess (lichess.org/opening), por exemplo "London System" = 1.d4 Nf6 2.Nf3 g6 3.Bf4 e "Semi-Slav Defense" = 4...e6. As explicações, a comparação e o quiz são textos próprios.
+- **Ordem das variantes**: escolha didática. Nenhuma estatística de frequência é afirmada: o explorador de aberturas do Lichess (explorer.lichess.ovh) passou a exigir conta para consultas automáticas.
 
 ## Licenças de terceiros
 

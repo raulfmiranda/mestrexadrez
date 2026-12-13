@@ -206,5 +206,213 @@
       "Alguma peça preta está sem defesa?",
       "A torre de h8."
     ]
+  },
+  "QthoW": {
+    "abertura": "eslava-pretas",
+    "variante": "esl-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. A torre de c7 ataca a sua dama, mas está defendida pelo bispo de f4. Como ganhá-la?",
+    "motivo": "Eliminação do defensor com xeque",
+    "explicacao": "Nxf4+ toma justamente o bispo que defendia a torre de c7 — e com xeque, então as brancas não têm tempo de salvar a torre. Depois de exf4, Qxc7.",
+    "ligacaoAbertura": "Esta partida começou com a armadilha clássica da Eslava das Trocas: 7.Qb3 e6? 8.Qxb7 Nb4. As pretas entregaram b7, mas o cavalo de b4 ganhou vida e chegou a d3 e f4. É por isso que, contra Qb3, o lance ...Na5 (ganhando tempo na dama) é mais seguro.",
+    "dicas": [
+      "Quem defende a torre de c7?",
+      "O cavalo de d3 pode tomar esse defensor com xeque."
+    ]
+  },
+  "ILDGt": {
+    "abertura": "eslava-pretas",
+    "variante": "esl-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. O cavalo de a4 só é defendido pela dama de d1. Como cortar essa defesa?",
+    "motivo": "Interferência",
+    "explicacao": "Bc2 entra na diagonal d1–a4, entre a dama e o cavalo, e ainda ataca a dama. Ela precisa sair (Qe1) e o cavalo de a4 fica sem defesa: Bxa4.",
+    "ligacaoAbertura": "Na Eslava das Trocas o bispo de c8 sai cedo para a diagonal h7–b1 (aqui via g4 e f5). Com a coluna c aberta, a casa c2 é um ponto de entrada natural para esse bispo.",
+    "dicas": [
+      "Encontre uma casa entre a dama branca e o cavalo de a4.",
+      "O bispo de f5 pode ir a c2 atacando a dama."
+    ]
+  },
+  "eB5Mq": {
+    "abertura": "eslava-pretas",
+    "variante": "esl-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam e dão mate em dois. A coluna h está aberta…",
+    "motivo": "Sacrifício de atração e mate na coluna h",
+    "explicacao": "Rxh2+ atrai o rei para h2 e Qh4# fecha a rede: o rei não tem casas de fuga (g1 é atacada pelo bispo de c5) e nada bloqueia a coluna h.",
+    "ligacaoAbertura": "A coluna h se abriu por causa de uma troca típica da Eslava: o bispo preto foi para g6, as brancas trocaram Bxg6 e as pretas recapturaram hxg6. Esse peão \"dobrado\" tem um bônus: a torre de h8 ganha uma coluna semiaberta apontada para o roque branco.",
+    "dicas": [
+      "Qual coluna a torre de h8 já enxerga?",
+      "Sacrifique a torre em h2 e traga a dama."
+    ]
+  },
+  "VEV4R": {
+    "abertura": "eslava-pretas",
+    "variante": "esl-e3",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam e dão mate em três. A dama de h4 e a torre de f8 apontam para a ala do rei.",
+    "motivo": "Mate na última fileira (sacrifício de dama)",
+    "explicacao": "Qf2+ obriga Kh1. Depois Qf1+! sacrifica a dama: Qxf1 Rxf1# — o rei está preso pelos próprios peões e a torre dá mate na primeira fileira.",
+    "ligacaoAbertura": "É a Eslava com ...Bf5 contra e3: as pretas trocaram o bispo de f5 pelo de d3 e jogaram ...c5, abrindo o jogo. A coluna f ficou aberta e o rei branco, sem \"respiro\", caiu na última fileira.",
+    "dicas": [
+      "Comece com xeque em f2.",
+      "Depois de Kh1, a dama pode se sacrificar na primeira fileira."
+    ]
+  },
+  "TYGwC": {
+    "abertura": "eslava-pretas",
+    "variante": "semi-outras",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam e dão mate em dois. A dama de b8 está atrás do cavalo de e5…",
+    "motivo": "Abertura de linha (cavalo sai com xeque)",
+    "explicacao": "Nxf3+ sai de e5 com xeque e abre a diagonal b8–h2. Depois de gxf3, Qh2#: a dama, apoiada pelo cavalo de g4, dá mate.",
+    "ligacaoAbertura": "Estrutura de Semi-Eslava (d5, e6, c6) com as pretas desenvolvendo ...Bd6 e ...Qc7 na diagonal b8–h2 — o mesmo alvo que o bispo de d6 tem em quase todas as linhas da Semi-Eslava: h2.",
+    "dicas": [
+      "O cavalo de e5 bloqueia a diagonal da dama.",
+      "Tire-o com xeque e depois use a dama em h2."
+    ]
+  },
+  "QX360": {
+    "abertura": "eslava-pretas",
+    "variante": "semi-meran",
+    "dificuldade": 3,
+    "pergunta": "Pretas jogam. O cavalo branco acabou de tomar em b5. Qual sequência aproveita o bispo de b7?",
+    "motivo": "Ataque descoberto na grande diagonal",
+    "explicacao": "cxb5 toma o cavalo — e, de quebra, tira o peão de c6 da frente do bispo de b7. Depois de Be3, Bxe4 ganha mais um peão atacando a dama de c2.",
+    "ligacaoAbertura": "O plano Meran resumido em uma tática: ...dxc4, ...b5 e ...Bb7 colocam o bispo na diagonal a8–h1; quando o peão de c6 sai, o bispo explode contra e4 e o roque branco.",
+    "dicas": [
+      "Comece capturando o cavalo de b5.",
+      "Que diagonal se abriu com essa captura?"
+    ]
+  },
+  "tHdQQ": {
+    "abertura": "eslava-pretas",
+    "variante": "semi-moscou",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. A dama branca de d2 está na mesma diagonal do rei de e1…",
+    "motivo": "Cravação",
+    "explicacao": "Bb4 crava a dama de d2 contra o rei. As brancas só podem bloquear com Nc3 — e o peão de d4 toma o cavalo: dxc3.",
+    "ligacaoAbertura": "Nas linhas com 5.Bg5, as pretas jogam ...h6 e ...g5 e o jogo abre cedo; aqui as brancas ainda não haviam rocado. Com o rei em e1, a diagonal a5–e1 vira uma estrada para a dama de a5 e o bispo de f8.",
+    "dicas": [
+      "Procure uma peça que ataque a dama e o rei na mesma diagonal.",
+      "O bispo de e7 pode ir a b4."
+    ]
+  },
+  "6RBcj": {
+    "abertura": "eslava-pretas",
+    "variante": "semi-moscou",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. O peão de a6 ataca o bispo de b5 — mas, se ele capturar já, a dama de a4 come a torre de a8. Como resolver?",
+    "motivo": "Ganho de tempo (tirar a dama da coluna a)",
+    "explicacao": "Nb6 ataca a dama e a obriga a sair da coluna a. Depois de Qb3, a torre de a8 não está mais na mira e axb5 ganha o bispo.",
+    "ligacaoAbertura": "Depois de 5.Bg5 Nbd7 e cxd5, as brancas jogaram Qa4 e Bb5 cravando o cavalo de d7 — um padrão típico contra a estrutura com ...c6. O lance ...a6 já ameaçava o bispo; faltava tirar o defensor.",
+    "dicas": [
+      "Por que ...axb5 ainda não funciona?",
+      "Ataque a dama com o cavalo de d7."
+    ]
+  },
+  "BGQPV": {
+    "abertura": "eslava-pretas",
+    "variante": "semi-outras",
+    "dificuldade": 3,
+    "pergunta": "Pretas jogam. O cavalo de c6 parece forte, mas quem o defende?",
+    "motivo": "Eliminação do defensor",
+    "explicacao": "a6 ataca o bispo de b5, único defensor do cavalo de c6. Depois de Ba5 (atacando a dama), Qb7 mantém a pressão; o bispo de b5 precisa sair (Be2) e Qxc6 ganha o cavalo.",
+    "ligacaoAbertura": "Linha antiga da Semi-Eslava (4...dxc4 5.e3 b5 6.a4 b4) em que as pretas seguram o peão de c4 e o jogo abre muito cedo. Peças brancas avançadas como o cavalo de c6 só se sustentam enquanto seus defensores estão seguros.",
+    "dicas": [
+      "O cavalo de c6 depende do bispo de b5.",
+      "Ataque o bispo com um peão."
+    ]
+  },
+  "DRuVV": {
+    "abertura": "london-kid",
+    "variante": "lk-e5",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam e dão mate em um. Cuidado com as duas peças pretas que apontam para g2!",
+    "motivo": "Mate na grande diagonal",
+    "explicacao": "Qxg2#: a dama toma g2 apoiada pelo bispo de b7 pela grande diagonal. O rei branco não tem fuga: a dama cobre h1, o peão de f2 e a torre de f1 bloqueiam um lado e o próprio bispo de h2 ocupa o outro.",
+    "ligacaoAbertura": "Partida London contra Índia do Rei com h3, Bh2 e a ruptura ...e5. Depois das trocas no centro, a diagonal a8–h1 ficou aberta para o bispo de b7. A lição para as brancas: depois de ...e5 e ...f5, vigie a grande diagonal — e lembre que o bispo em h2 tira uma casa do próprio rei.",
+    "dicas": [
+      "Duas peças pretas atacam g2.",
+      "Capture com a dama."
+    ]
+  },
+  "LRtSG": {
+    "abertura": "london-kid",
+    "variante": "lk-e5",
+    "dificuldade": 3,
+    "pergunta": "Pretas jogam e dão mate em um. O rei branco foi caçado até d4…",
+    "motivo": "Mate com peão",
+    "explicacao": "c5#: o peão dá xeque e todas as casas de fuga estão cobertas pela dama de f5 e pelas peças pretas.",
+    "ligacaoAbertura": "Veja como o rei branco chegou a d4: depois de ...e5 dxe5 dxe5, as brancas tomaram Nxe5? Nxe5 Bxe5 e as pretas responderam ...Bxe2 Kxe2 Ne4!, com ...Qd2+ em seguida. É o perigo de trocar no centro contra ...e5 com o rei ainda em e1 — e o motivo de o London preferir Bh2 e rocar cedo.",
+    "dicas": [
+      "O rei está cercado pela dama de f5.",
+      "Um peão pode dar o xeque final."
+    ]
+  },
+  "zyjiw": {
+    "abertura": "london-kid",
+    "variante": "lk-nh5",
+    "dificuldade": 2,
+    "pergunta": "Brancas jogam. O rei preto está exposto pela diagonal d5–g8 e pela coluna g…",
+    "motivo": "Cravação e ataque à peça cravada",
+    "explicacao": "Qd5+ e, depois da defesa mais resistente ...Rf7 (bloqueando o xeque), a torre fica cravada contra o rei. Bxg6 a ataca uma segunda vez e as brancas ganham material.",
+    "ligacaoAbertura": "Nesta partida as pretas jogaram ...Nh5 e trocaram o bispo de f4 (Nxf4 exf4). O par de bispos ficou com as pretas, mas o roque preto se enfraqueceu e as linhas abertas viraram uma arma das brancas — o mesmo preço que o exercício \"contra ...Nh5\" ensina a cobrar.",
+    "dicas": [
+      "Comece com xeque na diagonal d5–g8.",
+      "Depois ataque a peça que bloqueou o xeque."
+    ]
+  },
+  "LhfDc": {
+    "abertura": "london-kid",
+    "variante": "lk-c5",
+    "dificuldade": 3,
+    "pergunta": "Brancas jogam. A dama preta está em b6 e o peão de d6 está na mira do bispo de f4. Como aproveitar?",
+    "motivo": "Ganho de tempo e ataque duplo",
+    "explicacao": "Nd5 ataca a dama; depois de ...Qd8, Nxe7+ toma o peão com xeque. Após ...Qxe7, Bxd6 ataca a dama e o cavalo de c5 ao mesmo tempo, e Bxc5 em seguida ganha a peça.",
+    "ligacaoAbertura": "É o lado positivo do London contra ...c5 e ...Qb6: o bispo de f4 mira d6 desde o começo. Quando a dama preta sai de d8 e o peão de c5 desaparece, d6 vira um alvo — e a dama em b6 dá tempos ao cavalo branco.",
+    "dicas": [
+      "Ataque a dama de b6 com ganho de tempo.",
+      "O bispo de f4 mira d6."
+    ]
+  },
+  "81PKY": {
+    "abertura": "london-kid",
+    "variante": "lk-outras",
+    "dificuldade": 1,
+    "pergunta": "Brancas jogam e dão mate em um.",
+    "motivo": "Mate na coluna h aberta",
+    "explicacao": "Qxh7#: a dama toma h7 apoiada pelo cavalo de g5. O rei preto não tem para onde ir.",
+    "ligacaoAbertura": "O London agressivo contra o fianqueto: h4–h5, um sacrifício de torre em h5 e a coluna h aberta. O cavalo em g5 e a dama em h5 são a dupla clássica contra o roque com ...g6 — por isso, contra o London, as pretas precisam vigiar o avanço do peão de h.",
+    "dicas": [
+      "A dama e o cavalo atacam a mesma casa.",
+      "Tome o peão de h7."
+    ]
+  },
+  "VqB4R": {
+    "abertura": "london-kid",
+    "variante": "lk-outras",
+    "dificuldade": 1,
+    "pergunta": "Brancas jogam. A dama já está em h6. Qual lance cria uma ameaça de mate que as pretas só param perdendo a dama?",
+    "motivo": "Ameaça de mate e desvio",
+    "explicacao": "Ng5 ameaça Qxh7#. A defesa natural, ...Qxg5, tira o cavalo — mas a dama branca toma a dama preta: Qxg5.",
+    "ligacaoAbertura": "Versão agressiva contra a Índia do Rei: Qd2 e Bh6 trocam o bispo de g7, o grande defensor do roque. Sem ele, as casas escuras ao redor do rei (h6, g7, f6) ficam sem dono.",
+    "dicas": [
+      "Procure uma ameaça de mate em h7.",
+      "O cavalo de f3 pode apoiá-la de g5."
+    ]
+  },
+  "EeL3t": {
+    "abertura": "london-kid",
+    "variante": "lk-outras",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. As brancas acabaram de tomar Bxg6, contando com a cravação do peão de f7. Como punir?",
+    "motivo": "Ataque duplo (dama e bispo)",
+    "explicacao": "Be6 ataca a dama de b3 e, ao mesmo tempo, libera o peão de f7 para tomar em g6. As brancas salvam o que podem com Bxf7+ Bxf7 e ficam com um bispo a menos por dois peões.",
+    "ligacaoAbertura": "O London com Bd3, h4 e Qb3 ataca o roque preto e b7 ao mesmo tempo. Aqui as brancas exageraram: sacrificar em g6 só funciona se as pretas não tiverem um lance que ganhe tempo — e ...Be6 contra a dama de b3 é exatamente isso.",
+    "dicas": [
+      "Qual peça preta pode atacar a dama de b3?",
+      "Depois o peão de f7 fica livre para tomar em g6."
+    ]
   }
 }

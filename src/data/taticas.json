@@ -572,5 +572,580 @@
       "partidaUrl": "https://lichess.org/zFym9oe4#30",
       "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
     }
+  },
+  {
+    "id": "tatica-QthoW",
+    "abertura": "eslava-pretas",
+    "variante": "esl-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. A torre de c7 ataca a sua dama, mas está defendida pelo bispo de f4. Como ganhá-la?",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. cxd5 cxd5 5. Bf4 Nc6 6. e3 Bf5 7. Qb3 e6 8. Qxb7 Nb4 9. Bb5+ Nd7 10. Bxd7+ Qxd7 11. Qxa8+ Ke7 12. Rd1 Nd3+ 13. Ke2 Nxb2 14. Rc1 Nd3 15. Nxd5+ exd5 16. Rc7",
+    "fen": "Q4b1r/p1Rqkppp/8/3p1b2/3P1B2/3nP3/P3KPPP/6NR b - - 1 16",
+    "ladoAMover": "b",
+    "solucao": [
+      "d3f4",
+      "e3f4",
+      "d7c7"
+    ],
+    "motivo": "Eliminação do defensor com xeque",
+    "explicacao": "Nxf4+ toma justamente o bispo que defendia a torre de c7 — e com xeque, então as brancas não têm tempo de salvar a torre. Depois de exf4, Qxc7.",
+    "ligacaoAbertura": "Esta partida começou com a armadilha clássica da Eslava das Trocas: 7.Qb3 e6? 8.Qxb7 Nb4. As pretas entregaram b7, mas o cavalo de b4 ganhou vida e chegou a d3 e f4. É por isso que, contra Qb3, o lance ...Na5 (ganhando tempo na dama) é mais seguro.",
+    "dicas": [
+      "Quem defende a torre de c7?",
+      "O cavalo de d3 pode tomar esse defensor com xeque."
+    ],
+    "temasLichess": [
+      "short",
+      "advantage",
+      "middlegame"
+    ],
+    "ratingLichess": 1360,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle QthoW do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/QthoW",
+      "partidaUrl": "https://lichess.org/96HWDDsz#31",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-ILDGt",
+    "abertura": "eslava-pretas",
+    "variante": "esl-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. O cavalo de a4 só é defendido pela dama de d1. Como cortar essa defesa?",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. cxd5 cxd5 5. e3 a6 6. Nf3 Bg4 7. h3 Bf5 8. Bd2 e6 9. Be2 Nbd7 10. O-O Be7 11. a3 O-O 12. b4 Rc8 13. Na4",
+    "fen": "2rq1rk1/1p1nbppp/p3pn2/3p1b2/NP1P4/P3PN1P/3BBPP1/R2Q1RK1 b - - 2 13",
+    "ladoAMover": "b",
+    "solucao": [
+      "f5c2",
+      "d1e1",
+      "c2a4"
+    ],
+    "motivo": "Interferência",
+    "explicacao": "Bc2 entra na diagonal d1–a4, entre a dama e o cavalo, e ainda ataca a dama. Ela precisa sair (Qe1) e o cavalo de a4 fica sem defesa: Bxa4.",
+    "ligacaoAbertura": "Na Eslava das Trocas o bispo de c8 sai cedo para a diagonal h7–b1 (aqui via g4 e f5). Com a coluna c aberta, a casa c2 é um ponto de entrada natural para esse bispo.",
+    "dicas": [
+      "Encontre uma casa entre a dama branca e o cavalo de a4.",
+      "O bispo de f5 pode ir a c2 atacando a dama."
+    ],
+    "temasLichess": [
+      "advantage",
+      "short",
+      "interference",
+      "middlegame"
+    ],
+    "ratingLichess": 1607,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle ILDGt do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/ILDGt",
+      "partidaUrl": "https://lichess.org/VGYvoWhx#25",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-eB5Mq",
+    "abertura": "eslava-pretas",
+    "variante": "esl-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam e dão mate em dois. A coluna h está aberta…",
+    "pgn": "1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. e3 Nf6 5. Bd3 Bg4 6. f3 Bh5 7. Ne2 Bg6 8. Bxg6 hxg6 9. O-O e6 10. Nbc3 a6 11. e4 dxe4 12. fxe4 Nfd7 13. Qb3 b5 14. d5 Bc5+ 15. Kh1",
+    "fen": "rn1qk2r/3n1pp1/p3p1p1/1pbP4/4P3/1QN5/PP2N1PP/R1B2R1K b kq - 2 15",
+    "ladoAMover": "b",
+    "solucao": [
+      "h8h2",
+      "h1h2",
+      "d8h4"
+    ],
+    "motivo": "Sacrifício de atração e mate na coluna h",
+    "explicacao": "Rxh2+ atrai o rei para h2 e Qh4# fecha a rede: o rei não tem casas de fuga (g1 é atacada pelo bispo de c5) e nada bloqueia a coluna h.",
+    "ligacaoAbertura": "A coluna h se abriu por causa de uma troca típica da Eslava: o bispo preto foi para g6, as brancas trocaram Bxg6 e as pretas recapturaram hxg6. Esse peão \"dobrado\" tem um bônus: a torre de h8 ganha uma coluna semiaberta apontada para o roque branco.",
+    "dicas": [
+      "Qual coluna a torre de h8 já enxerga?",
+      "Sacrifique a torre em h2 e traga a dama."
+    ],
+    "temasLichess": [
+      "mateIn2",
+      "middlegame",
+      "short",
+      "attraction",
+      "sacrifice",
+      "kingsideAttack"
+    ],
+    "ratingLichess": 1363,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle eB5Mq do Lichess, extraído de uma partida classical classificada pelo Lichess em \"Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/eB5Mq",
+      "partidaUrl": "https://lichess.org/M5iN0ORA#29",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-VEV4R",
+    "abertura": "eslava-pretas",
+    "variante": "esl-e3",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam e dão mate em três. A dama de h4 e a torre de f8 apontam para a ala do rei.",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. Nf3 Bf5 5. e3 e6 6. Bd3 Bxd3 7. Qxd3 c5 8. O-O Nc6 9. Re1 cxd4 10. Nxd4 Bd6 11. cxd5 Nxd4 12. exd4 O-O 13. dxe6 Ng4 14. h3 Nxf2 15. Kxf2 fxe6+ 16. Kg1 Qh4 17. Re4",
+    "fen": "r4rk1/pp4pp/3bp3/8/3PR2q/2NQ3P/PP4P1/R1B3K1 b - - 3 17",
+    "ladoAMover": "b",
+    "solucao": [
+      "h4f2",
+      "g1h1",
+      "f2f1",
+      "d3f1",
+      "f8f1"
+    ],
+    "motivo": "Mate na última fileira (sacrifício de dama)",
+    "explicacao": "Qf2+ obriga Kh1. Depois Qf1+! sacrifica a dama: Qxf1 Rxf1# — o rei está preso pelos próprios peões e a torre dá mate na primeira fileira.",
+    "ligacaoAbertura": "É a Eslava com ...Bf5 contra e3: as pretas trocaram o bispo de f5 pelo de d3 e jogaram ...c5, abrindo o jogo. A coluna f ficou aberta e o rei branco, sem \"respiro\", caiu na última fileira.",
+    "dicas": [
+      "Comece com xeque em f2.",
+      "Depois de Kh1, a dama pode se sacrificar na primeira fileira."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "long",
+      "mateIn3",
+      "kingsideAttack",
+      "pillsburysMate"
+    ],
+    "ratingLichess": 1398,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle VEV4R do Lichess, extraído de uma partida blitz classificada pelo Lichess em \"Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/VEV4R",
+      "partidaUrl": "https://lichess.org/op2fcCZU#33",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-TYGwC",
+    "abertura": "eslava-pretas",
+    "variante": "semi-outras",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam e dão mate em dois. A dama de b8 está atrás do cavalo de e5…",
+    "pgn": "1. d4 e6 2. c4 d5 3. Nf3 Nf6 4. e3 c6 5. Bd3 Nbd7 6. Nc3 b6 7. O-O Bb7 8. b3 Bd6 9. Bb2 Qc7 10. Rc1 Ng4 11. h3 h5 12. cxd5 exd5 13. Nxd5 Qb8 14. Nc3 c5 15. dxc5 Bxc5 16. Be4 Nde5 17. Bxb7",
+    "fen": "rq2k2r/pB3pp1/1p6/2b1n2p/6n1/1PN1PN1P/PB3PP1/2RQ1RK1 b kq - 0 17",
+    "ladoAMover": "b",
+    "solucao": [
+      "e5f3",
+      "g2f3",
+      "b8h2"
+    ],
+    "motivo": "Abertura de linha (cavalo sai com xeque)",
+    "explicacao": "Nxf3+ sai de e5 com xeque e abre a diagonal b8–h2. Depois de gxf3, Qh2#: a dama, apoiada pelo cavalo de g4, dá mate.",
+    "ligacaoAbertura": "Estrutura de Semi-Eslava (d5, e6, c6) com as pretas desenvolvendo ...Bd6 e ...Qc7 na diagonal b8–h2 — o mesmo alvo que o bispo de d6 tem em quase todas as linhas da Semi-Eslava: h2.",
+    "dicas": [
+      "O cavalo de e5 bloqueia a diagonal da dama.",
+      "Tire-o com xeque e depois use a dama em h2."
+    ],
+    "temasLichess": [
+      "clearance",
+      "mateIn2",
+      "middlegame",
+      "short",
+      "kingsideAttack"
+    ],
+    "ratingLichess": 1334,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle TYGwC do Lichess, extraído de uma partida blitz classificada pelo Lichess em \"Semi-Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/TYGwC",
+      "partidaUrl": "https://lichess.org/deteiwyp#33",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-QX360",
+    "abertura": "eslava-pretas",
+    "variante": "semi-meran",
+    "dificuldade": 3,
+    "pergunta": "Pretas jogam. O cavalo branco acabou de tomar em b5. Qual sequência aproveita o bispo de b7?",
+    "pgn": "1. d4 e6 2. c4 d5 3. e3 Nf6 4. Nf3 c6 5. Nc3 Bb4 6. Qc2 O-O 7. Bd3 dxc4 8. Bxc4 b5 9. Bd3 Bb7 10. O-O Nbd7 11. a3 Bd6 12. e4 e5 13. Rd1 exd4 14. Nxd4 Ne5 15. Be2 Neg4 16. h3 Bc5 17. hxg4 Bxd4 18. Nxb5",
+    "fen": "r2q1rk1/pb3ppp/2p2n2/1N6/3bP1P1/P7/1PQ1BPP1/R1BR2K1 b - - 0 18",
+    "ladoAMover": "b",
+    "solucao": [
+      "c6b5",
+      "c1e3",
+      "b7e4"
+    ],
+    "motivo": "Ataque descoberto na grande diagonal",
+    "explicacao": "cxb5 toma o cavalo — e, de quebra, tira o peão de c6 da frente do bispo de b7. Depois de Be3, Bxe4 ganha mais um peão atacando a dama de c2.",
+    "ligacaoAbertura": "O plano Meran resumido em uma tática: ...dxc4, ...b5 e ...Bb7 colocam o bispo na diagonal a8–h1; quando o peão de c6 sai, o bispo explode contra e4 e o roque branco.",
+    "dicas": [
+      "Comece capturando o cavalo de b5.",
+      "Que diagonal se abriu com essa captura?"
+    ],
+    "temasLichess": [
+      "short",
+      "advantage",
+      "discoveredAttack",
+      "middlegame"
+    ],
+    "ratingLichess": 1803,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle QX360 do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Semi-Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/QX360",
+      "partidaUrl": "https://lichess.org/zynAGmlc#35",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-tHdQQ",
+    "abertura": "eslava-pretas",
+    "variante": "semi-moscou",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. A dama branca de d2 está na mesma diagonal do rei de e1…",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. Nf3 e6 5. Bg5 Be7 6. e3 h6 7. Bh4 Bd7 8. Rc1 g5 9. Bg3 c5 10. cxd5 cxd4 11. Nb5 Qa5+ 12. Qd2",
+    "fen": "rn2k2r/pp1bbp2/4pn1p/qN1P2p1/3p4/4PNB1/PP1Q1PPP/2R1KB1R b Kkq - 3 12",
+    "ladoAMover": "b",
+    "solucao": [
+      "e7b4",
+      "b5c3",
+      "d4c3"
+    ],
+    "motivo": "Cravação",
+    "explicacao": "Bb4 crava a dama de d2 contra o rei. As brancas só podem bloquear com Nc3 — e o peão de d4 toma o cavalo: dxc3.",
+    "ligacaoAbertura": "Nas linhas com 5.Bg5, as pretas jogam ...h6 e ...g5 e o jogo abre cedo; aqui as brancas ainda não haviam rocado. Com o rei em e1, a diagonal a5–e1 vira uma estrada para a dama de a5 e o bispo de f8.",
+    "dicas": [
+      "Procure uma peça que ataque a dama e o rei na mesma diagonal.",
+      "O bispo de e7 pode ir a b4."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "advantage",
+      "pin",
+      "short"
+    ],
+    "ratingLichess": 1632,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle tHdQQ do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Semi-Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/tHdQQ",
+      "partidaUrl": "https://lichess.org/GoexWXtV#23",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-6RBcj",
+    "abertura": "eslava-pretas",
+    "variante": "semi-moscou",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. O peão de a6 ataca o bispo de b5 — mas, se ele capturar já, a dama de a4 come a torre de a8. Como resolver?",
+    "pgn": "1. d4 d5 2. c4 e6 3. Nf3 c6 4. Nc3 Nf6 5. Bg5 Nbd7 6. cxd5 cxd5 7. Qa4 a6 8. e3 Bd6 9. Bb5 O-O 10. O-O",
+    "fen": "r1bq1rk1/1p1n1ppp/p2bpn2/1B1p2B1/Q2P4/2N1PN2/PP3PPP/R4RK1 b - - 4 10",
+    "ladoAMover": "b",
+    "solucao": [
+      "d7b6",
+      "a4b3",
+      "a6b5"
+    ],
+    "motivo": "Ganho de tempo (tirar a dama da coluna a)",
+    "explicacao": "Nb6 ataca a dama e a obriga a sair da coluna a. Depois de Qb3, a torre de a8 não está mais na mira e axb5 ganha o bispo.",
+    "ligacaoAbertura": "Depois de 5.Bg5 Nbd7 e cxd5, as brancas jogaram Qa4 e Bb5 cravando o cavalo de d7 — um padrão típico contra a estrutura com ...c6. O lance ...a6 já ameaçava o bispo; faltava tirar o defensor.",
+    "dicas": [
+      "Por que ...axb5 ainda não funciona?",
+      "Ataque a dama com o cavalo de d7."
+    ],
+    "temasLichess": [
+      "crushing",
+      "short",
+      "middlegame"
+    ],
+    "ratingLichess": 1666,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle 6RBcj do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Semi-Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/6RBcj",
+      "partidaUrl": "https://lichess.org/o78KUtdA#19",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-BGQPV",
+    "abertura": "eslava-pretas",
+    "variante": "semi-outras",
+    "dificuldade": 3,
+    "pergunta": "Pretas jogam. O cavalo de c6 parece forte, mas quem o defende?",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nc3 e6 4. Nf3 dxc4 5. e3 b5 6. a4 b4 7. Ne4 c3 8. bxc3 bxc3 9. Nxc3 Bb4 10. Bd2 Nf6 11. Bc4 Bxc3 12. Bxc3 O-O 13. Bb4 Re8 14. Ne5 Nbd7 15. Nxc6 Qb6 16. Bb5",
+    "fen": "r1b1r1k1/p2n1ppp/1qN1pn2/1B6/PB1P4/4P3/5PPP/R2QK2R b KQ - 2 16",
+    "ladoAMover": "b",
+    "solucao": [
+      "a7a6",
+      "b4a5",
+      "b6b7",
+      "b5e2",
+      "b7c6"
+    ],
+    "motivo": "Eliminação do defensor",
+    "explicacao": "a6 ataca o bispo de b5, único defensor do cavalo de c6. Depois de Ba5 (atacando a dama), Qb7 mantém a pressão; o bispo de b5 precisa sair (Be2) e Qxc6 ganha o cavalo.",
+    "ligacaoAbertura": "Linha antiga da Semi-Eslava (4...dxc4 5.e3 b5 6.a4 b4) em que as pretas seguram o peão de c4 e o jogo abre muito cedo. Peças brancas avançadas como o cavalo de c6 só se sustentam enquanto seus defensores estão seguros.",
+    "dicas": [
+      "O cavalo de c6 depende do bispo de b5.",
+      "Ataque o bispo com um peão."
+    ],
+    "temasLichess": [
+      "long",
+      "advantage",
+      "opening"
+    ],
+    "ratingLichess": 1767,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle BGQPV do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Semi-Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/BGQPV",
+      "partidaUrl": "https://lichess.org/NMF5A4OM#31",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-DRuVV",
+    "abertura": "london-kid",
+    "variante": "lk-e5",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam e dão mate em um. Cuidado com as duas peças pretas que apontam para g2!",
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. h3 O-O 5. e3 d6 6. Bd3 Nc6 7. c3 Nd7 8. Bh2 e5 9. dxe5 Ncxe5 10. Nxe5 Nxe5 11. Bc2 f5 12. Bb3+ Kh8 13. O-O b6 14. Nd2 Bb7 15. Nc4 Qg5 16. Nxe5",
+    "fen": "r4r1k/pbp3bp/1p1p2p1/4Npq1/8/1BP1P2P/PP3PPB/R2Q1RK1 b - - 0 16",
+    "ladoAMover": "b",
+    "solucao": [
+      "g5g2"
+    ],
+    "motivo": "Mate na grande diagonal",
+    "explicacao": "Qxg2#: a dama toma g2 apoiada pelo bispo de b7 pela grande diagonal. O rei branco não tem fuga: a dama cobre h1, o peão de f2 e a torre de f1 bloqueiam um lado e o próprio bispo de h2 ocupa o outro.",
+    "ligacaoAbertura": "Partida London contra Índia do Rei com h3, Bh2 e a ruptura ...e5. Depois das trocas no centro, a diagonal a8–h1 ficou aberta para o bispo de b7. A lição para as brancas: depois de ...e5 e ...f5, vigie a grande diagonal — e lembre que o bispo em h2 tira uma casa do próprio rei.",
+    "dicas": [
+      "Duas peças pretas atacam g2.",
+      "Capture com a dama."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "oneMove",
+      "mateIn1",
+      "kingsideAttack"
+    ],
+    "ratingLichess": 960,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle DRuVV do Lichess, extraído de uma partida blitz classificada pelo Lichess em \"London System\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/DRuVV",
+      "partidaUrl": "https://lichess.org/2EYJzEZz#31",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-LRtSG",
+    "abertura": "london-kid",
+    "variante": "lk-e5",
+    "dificuldade": 3,
+    "pergunta": "Pretas jogam e dão mate em um. O rei branco foi caçado até d4…",
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 O-O 5. c4 d6 6. Nc3 Bg4 7. Be2 Nbd7 8. Qb3 e5 9. dxe5 dxe5 10. Nxe5 Nxe5 11. Bxe5 Bxe2 12. Kxe2 Ne4 13. Bxg7 Qd2+ 14. Kf3 Qxf2+ 15. Kxe4 Qf5+ 16. Kd4",
+    "fen": "r4rk1/ppp2pBp/6p1/5q2/2PK4/1QN1P3/PP4PP/R6R b - - 2 16",
+    "ladoAMover": "b",
+    "solucao": [
+      "c7c5"
+    ],
+    "motivo": "Mate com peão",
+    "explicacao": "c5#: o peão dá xeque e todas as casas de fuga estão cobertas pela dama de f5 e pelas peças pretas.",
+    "ligacaoAbertura": "Veja como o rei branco chegou a d4: depois de ...e5 dxe5 dxe5, as brancas tomaram Nxe5? Nxe5 Bxe5 e as pretas responderam ...Bxe2 Kxe2 Ne4!, com ...Qd2+ em seguida. É o perigo de trocar no centro contra ...e5 com o rei ainda em e1 — e o motivo de o London preferir Bh2 e rocar cedo.",
+    "dicas": [
+      "O rei está cercado pela dama de f5.",
+      "Um peão pode dar o xeque final."
+    ],
+    "temasLichess": [
+      "oneMove",
+      "mateIn1",
+      "middlegame"
+    ],
+    "ratingLichess": 1875,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle LRtSG do Lichess, extraído de uma partida classical classificada pelo Lichess em \"London System\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/LRtSG",
+      "partidaUrl": "https://lichess.org/ksWKJ7Ov#31",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-zyjiw",
+    "abertura": "london-kid",
+    "variante": "lk-nh5",
+    "dificuldade": 2,
+    "pergunta": "Brancas jogam. O rei preto está exposto pela diagonal d5–g8 e pela coluna g…",
+    "pgn": "1. d4 Nf6 2. Bf4 g6 3. Nf3 Bg7 4. e3 d6 5. Bd3 O-O 6. c3 c5 7. Nbd2 Nbd7 8. O-O Nh5 9. Ng5 Nxf4 10. exf4 cxd4 11. cxd4 Bxd4 12. Qg4 h6 13. f5 Ne5 14. Qxd4 hxg5 15. fxg6 fxg6 16. Nf3 Nxf3+ 17. gxf3 Rxf3",
+    "fen": "r1bq2k1/pp2p3/3p2p1/6p1/3Q4/3B1r2/PP3P1P/R4RK1 w - - 0 18",
+    "ladoAMover": "w",
+    "solucao": [
+      "d4d5",
+      "f3f7",
+      "d3g6"
+    ],
+    "motivo": "Cravação e ataque à peça cravada",
+    "explicacao": "Qd5+ e, depois da defesa mais resistente ...Rf7 (bloqueando o xeque), a torre fica cravada contra o rei. Bxg6 a ataca uma segunda vez e as brancas ganham material.",
+    "ligacaoAbertura": "Nesta partida as pretas jogaram ...Nh5 e trocaram o bispo de f4 (Nxf4 exf4). O par de bispos ficou com as pretas, mas o roque preto se enfraqueceu e as linhas abertas viraram uma arma das brancas — o mesmo preço que o exercício \"contra ...Nh5\" ensina a cobrar.",
+    "dicas": [
+      "Comece com xeque na diagonal d5–g8.",
+      "Depois ataque a peça que bloqueou o xeque."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "short",
+      "advantage",
+      "fork"
+    ],
+    "ratingLichess": 1473,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle zyjiw do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"London System\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/zyjiw",
+      "partidaUrl": "https://lichess.org/hzDFXawk#34",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-LhfDc",
+    "abertura": "london-kid",
+    "variante": "lk-c5",
+    "dificuldade": 3,
+    "pergunta": "Brancas jogam. A dama preta está em b6 e o peão de d6 está na mira do bispo de f4. Como aproveitar?",
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Bc4 O-O 6. O-O Nbd7 7. Nc3 c5 8. dxc5 Nxc5 9. h3 Qb6 10. b3 Nh5",
+    "fen": "r1b2rk1/pp2ppbp/1q1p2p1/2n4n/2B2B2/1PN1PN1P/P1P2PP1/R2Q1RK1 w - - 1 11",
+    "ladoAMover": "w",
+    "solucao": [
+      "c3d5",
+      "b6d8",
+      "d5e7",
+      "d8e7",
+      "f4d6",
+      "e7f6",
+      "d6c5"
+    ],
+    "motivo": "Ganho de tempo e ataque duplo",
+    "explicacao": "Nd5 ataca a dama; depois de ...Qd8, Nxe7+ toma o peão com xeque. Após ...Qxe7, Bxd6 ataca a dama e o cavalo de c5 ao mesmo tempo, e Bxc5 em seguida ganha a peça.",
+    "ligacaoAbertura": "É o lado positivo do London contra ...c5 e ...Qb6: o bispo de f4 mira d6 desde o começo. Quando a dama preta sai de d8 e o peão de c5 desaparece, d6 vira um alvo — e a dama em b6 dá tempos ao cavalo branco.",
+    "dicas": [
+      "Ataque a dama de b6 com ganho de tempo.",
+      "O bispo de f4 mira d6."
+    ],
+    "temasLichess": [
+      "advantage",
+      "veryLong",
+      "middlegame"
+    ],
+    "ratingLichess": 2426,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle LhfDc do Lichess, extraído de uma partida blitz classificada pelo Lichess em \"London System\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/LhfDc",
+      "partidaUrl": "https://lichess.org/aDwCLWcg#20",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-81PKY",
+    "abertura": "london-kid",
+    "variante": "lk-outras",
+    "dificuldade": 1,
+    "pergunta": "Brancas jogam e dão mate em um.",
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. Nc3 O-O 5. e4 d6 6. h4 Bg4 7. Be2 c5 8. Ng5 Bxe2 9. Qxe2 cxd4 10. h5 Nxh5 11. Rxh5 gxh5 12. Qxh5 dxc3",
+    "fen": "rn1q1rk1/pp2ppbp/3p4/6NQ/4PB2/2p5/PPP2PP1/R3K3 w Q - 0 13",
+    "ladoAMover": "w",
+    "solucao": [
+      "h5h7"
+    ],
+    "motivo": "Mate na coluna h aberta",
+    "explicacao": "Qxh7#: a dama toma h7 apoiada pelo cavalo de g5. O rei preto não tem para onde ir.",
+    "ligacaoAbertura": "O London agressivo contra o fianqueto: h4–h5, um sacrifício de torre em h5 e a coluna h aberta. O cavalo em g5 e a dama em h5 são a dupla clássica contra o roque com ...g6 — por isso, contra o London, as pretas precisam vigiar o avanço do peão de h.",
+    "dicas": [
+      "A dama e o cavalo atacam a mesma casa.",
+      "Tome o peão de h7."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "oneMove",
+      "mateIn1",
+      "kingsideAttack"
+    ],
+    "ratingLichess": 639,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle 81PKY do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"London System\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/81PKY",
+      "partidaUrl": "https://lichess.org/WcWN2of5#24",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-VqB4R",
+    "abertura": "london-kid",
+    "variante": "lk-outras",
+    "dificuldade": 1,
+    "pergunta": "Brancas jogam. A dama já está em h6. Qual lance cria uma ameaça de mate que as pretas só param perdendo a dama?",
+    "pgn": "1. d4 Nf6 2. Bf4 g6 3. Nf3 Bg7 4. Nc3 d6 5. Qd2 O-O 6. Bh6 Nc6 7. h4 e5 8. d5 Ne7 9. h5 Nxh5 10. Rxh5 gxh5 11. Qg5 Ng6 12. Qxh5 Bxh6 13. Qxh6 Bg4",
+    "fen": "r2q1rk1/ppp2p1p/3p2nQ/3Pp3/6b1/2N2N2/PPP1PPP1/R3KB2 w Q - 1 14",
+    "ladoAMover": "w",
+    "solucao": [
+      "f3g5",
+      "d8g5",
+      "h6g5"
+    ],
+    "motivo": "Ameaça de mate e desvio",
+    "explicacao": "Ng5 ameaça Qxh7#. A defesa natural, ...Qxg5, tira o cavalo — mas a dama branca toma a dama preta: Qxg5.",
+    "ligacaoAbertura": "Versão agressiva contra a Índia do Rei: Qd2 e Bh6 trocam o bispo de g7, o grande defensor do roque. Sem ele, as casas escuras ao redor do rei (h6, g7, f6) ficam sem dono.",
+    "dicas": [
+      "Procure uma ameaça de mate em h7.",
+      "O cavalo de f3 pode apoiá-la de g5."
+    ],
+    "temasLichess": [
+      "crushing",
+      "short",
+      "middlegame"
+    ],
+    "ratingLichess": 969,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle VqB4R do Lichess, extraído de uma partida blitz classificada pelo Lichess em \"London System\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/VqB4R",
+      "partidaUrl": "https://lichess.org/8ynWgZEF#26",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-EeL3t",
+    "abertura": "london-kid",
+    "variante": "lk-outras",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. As brancas acabaram de tomar Bxg6, contando com a cravação do peão de f7. Como punir?",
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Bd3 O-O 6. h4 h5 7. c3 Bg4 8. Qb3 b6 9. Bxg6",
+    "fen": "rn1q1rk1/p1p1ppb1/1p1p1nB1/7p/3P1BbP/1QP1PN2/PP3PP1/RN2K2R b KQ - 0 9",
+    "ladoAMover": "b",
+    "solucao": [
+      "g4e6",
+      "g6f7",
+      "e6f7"
+    ],
+    "motivo": "Ataque duplo (dama e bispo)",
+    "explicacao": "Be6 ataca a dama de b3 e, ao mesmo tempo, libera o peão de f7 para tomar em g6. As brancas salvam o que podem com Bxf7+ Bxf7 e ficam com um bispo a menos por dois peões.",
+    "ligacaoAbertura": "O London com Bd3, h4 e Qb3 ataca o roque preto e b7 ao mesmo tempo. Aqui as brancas exageraram: sacrificar em g6 só funciona se as pretas não tiverem um lance que ganhe tempo — e ...Be6 contra a dama de b3 é exatamente isso.",
+    "dicas": [
+      "Qual peça preta pode atacar a dama de b3?",
+      "Depois o peão de f7 fica livre para tomar em g6."
+    ],
+    "temasLichess": [
+      "advantage",
+      "short",
+      "middlegame"
+    ],
+    "ratingLichess": 1604,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle EeL3t do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"London System\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/EeL3t",
+      "partidaUrl": "https://lichess.org/1IPWORrJ#17",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
   }
 ]

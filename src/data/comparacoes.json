@@ -1,0 +1,56 @@
+[
+  {
+    "id": "eslava-x-semi",
+    "abertura": "eslava-pretas",
+    "titulo": "Eslava × Semi-Eslava",
+    "intro": "As duas começam iguais: 1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3. A escolha acontece no 4º lance das pretas — e decide o destino do bispo de c8. Na Eslava ele sai cedo, por f5 ou g4. Na Semi-Eslava ele fica atrás de ...e6 de propósito e só sai mais tarde, por b7.",
+    "lados": [
+      {
+        "nome": "Eslava",
+        "variantes": ["esl-principal", "esl-e3", "esl-trocas"],
+        "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5",
+        "lanceChave": "4...dxc4 e 5...Bf5",
+        "resumo": "Primeiro o bispo, depois ...e6. Posições sólidas, sem peças ruins, em que as pretas buscam igualdade sólida e um final confortável."
+      },
+      {
+        "nome": "Semi-Eslava",
+        "variantes": ["semi-meran", "semi-moscou"],
+        "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6",
+        "lanceChave": "4...e6",
+        "resumo": "Primeiro ...e6, depois ...dxc4, ...b5 e ...Bb7. Posições desequilibradas e muito teóricas, com contra-ataque na ala da dama."
+      }
+    ],
+    "criterios": [
+      { "criterio": "O bispo de c8", "a": "Sai cedo para f5 ou g4, antes de ...e6. Nunca fica preso.", "b": "Fica atrás de e6 no começo e sai por b7 depois de ...dxc4 e ...b5 — ou por ...e5/...c5." },
+      { "criterio": "O peão de c4", "a": "Tomado logo depois de Nc3 (4...dxc4). As brancas o recuperam com a4, e3 e Bxc4.", "b": "Tomado só depois de Bd3, ganhando um tempo (6...dxc4 na Meran)." },
+      { "criterio": "O ponto fraco", "a": "b7, que perde a proteção do bispo: cuidado com Qb3. E a casa e4, se as brancas conseguirem o avanço.", "b": "O bispo de c8, se as rupturas ...c5 e ...e5 não acontecerem. E a casa e5." },
+      { "criterio": "Tipo de jogo", "a": "Posicional e sólido. Menos teoria forçada; finais confortáveis.", "b": "Dinâmico e tático (Meran, Botvinnik, Moscou). Muita teoria, muitas chances de ganhar — e de perder." },
+      { "criterio": "Rupturas", "a": "...c5 e ...e5 depois de rocar, contra o centro com e4.", "b": "...c5 (a principal, na Meran) e ...e5, abrindo o bispo de b7 ou o de c8." },
+      { "criterio": "Contra e3 cedo", "a": "Ideal: o bispo branco de c1 fica preso e o seu sai livre com ...Bf5.", "b": "Boa também: Meran ou Anti-Meran, mas os dois bispos de casas claras/escuras ficam fechados." },
+      { "criterio": "Contra Bg5", "a": "Não acontece: depois de 4...dxc4 o jogo vai para a4 e Bf5.", "b": "Você precisa saber a Moscou (5...h6) ou a Botvinnik (5...dxc4)." }
+    ],
+    "quando": {
+      "a": [
+        "Você quer um bispo de c8 ativo e nenhuma peça ruim.",
+        "Seu adversário costuma jogar e3 cedo — ...Bf5 sai de graça.",
+        "Você gosta de posições sólidas, finais e planos claros, e não quer decorar linhas muito forçadas.",
+        "Você precisa de um empate seguro com as pretas: a Eslava das Trocas e a linha principal são muito sólidas."
+      ],
+      "b": [
+        "Você precisa ganhar com as pretas e quer desequilíbrio.",
+        "Você gosta de cálculo e está disposto a estudar Meran, Moscou e Botvinnik.",
+        "Seu adversário joga 5.e3 calmo: a Meran dá a você a iniciativa na ala da dama.",
+        "Você quer d5 sólido como rocha (apoiado por c6 e e6) e aceita um bispo de c8 temporariamente passivo."
+      ]
+    },
+    "quiz": [
+      { "situacao": "Seu adversário sempre joga e3 cedo e não gosta de teoria.", "resposta": 0, "explicacao": "Eslava: com e3, o bispo branco de c1 fica preso e o seu sai livre com ...Bf5. É a versão ideal da Eslava." },
+      { "situacao": "É a última rodada e você PRECISA ganhar com as pretas.", "resposta": 1, "explicacao": "Semi-Eslava: Meran e Botvinnik criam posições desequilibradas, com chances reais de vitória para as pretas." },
+      { "situacao": "Você odeia ter um bispo preso atrás dos próprios peões.", "resposta": 0, "explicacao": "Eslava: a ideia inteira é tirar o bispo de c8 antes de ...e6." },
+      { "situacao": "Você adora o plano ...dxc4, ...b5, ...Bb7 e ...c5.", "resposta": 1, "explicacao": "Semi-Eslava: esse é exatamente o plano Meran." },
+      { "situacao": "Seu adversário adora Bg5 e ataques afiados, e você não estudou a Botvinnik.", "resposta": 0, "explicacao": "Eslava: depois de 4...dxc4 não existe Bg5 cravando um cavalo com ...e6 jogado — você evita o labirinto tático." },
+      { "situacao": "Você quer que o peão de d5 nunca caia e não se importa de ser passivo por alguns lances.", "resposta": 1, "explicacao": "Semi-Eslava: c6 e e6 sustentam d5 como uma rocha; a atividade vem depois, com as rupturas." },
+      { "situacao": "Seu adversário joga a Variante das Trocas (3.cxd5) e você quer só igualar.", "resposta": 0, "explicacao": "Eslava: contra 3.cxd5 a Semi-Eslava nem chega a acontecer — e a Eslava das Trocas, jogada com cuidado, é muito sólida." }
+    ]
+  }
+]

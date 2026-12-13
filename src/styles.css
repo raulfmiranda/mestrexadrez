@@ -311,8 +311,7 @@ button.link:hover {
   color: var(--rosa);
 }
 
-.lista-variantes span span,
-.lista-variantes a > span:last-child {
+.lista-variantes a > span:nth-child(2) {
   display: flex;
   flex-direction: column;
 }
@@ -1002,4 +1001,252 @@ select {
   .rodape {
     padding-bottom: max(24px, env(safe-area-inset-bottom));
   }
+}
+
+/* ---------- memorizar (linhas com estrelas) ---------- */
+.estrelas {
+  display: inline-flex;
+  gap: 2px;
+  font-size: 1.05rem;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.estrelas .cheia {
+  color: var(--alerta);
+  text-shadow: 0 0 8px rgba(255, 200, 90, 0.45);
+}
+
+.estrelas .vazia {
+  color: var(--tinta-3);
+}
+
+.lista-variantes .estrelas {
+  margin-left: auto;
+  flex: none;
+}
+
+.progresso-linha {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--tinta-3);
+  overflow: hidden;
+  margin: 12px 0 4px;
+}
+
+.progresso-linha span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--roxo), var(--rosa));
+  transition: width 0.3s ease;
+}
+
+.mem-aviso {
+  margin: 14px 0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-weight: 600;
+  background: var(--tinta-2);
+  border: 2px solid var(--tinta-3);
+}
+
+.mem-ok {
+  border-color: var(--ok);
+  animation: pulo 0.3s ease;
+}
+
+.mem-erro {
+  border-color: var(--erro);
+  animation: tremor 0.35s ease;
+}
+
+.sequencia {
+  color: var(--alerta);
+}
+
+@keyframes pulo {
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+@keyframes tremor {
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+
+.mem-fim {
+  margin: 16px 0;
+  padding: 20px;
+  border-radius: 16px;
+  background: var(--tinta-2);
+  border: 2px solid var(--alerta);
+  text-align: center;
+  animation: pulo 0.5s ease;
+}
+
+.mem-fim .estrelas {
+  font-size: 2.6rem;
+}
+
+.mem-fim .acoes {
+  justify-content: center;
+}
+
+.porques {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: grid;
+  gap: 8px;
+}
+
+.porques li {
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: var(--papel-2);
+}
+
+.porques li strong {
+  color: var(--papel);
+}
+
+.porques li.atual {
+  background: var(--tinta-2);
+  border-left: 4px solid var(--rosa);
+  color: var(--papel);
+}
+
+.lance-a-lance {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--tinta-2);
+}
+
+.lance-a-lance summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.lance-a-lance ol {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: grid;
+  gap: 6px;
+}
+
+/* ---------- comparação ---------- */
+.cartao-destaque {
+  border: 2px solid var(--rosa);
+}
+
+.comparar-link {
+  margin: 0 0 14px;
+}
+
+.comparacao-lados {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(16px, 3vw, 40px);
+  margin: 24px 0;
+}
+
+.comparacao-lado h2 {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  margin: 0 0 4px;
+}
+
+.lista-simples {
+  padding-left: 20px;
+}
+
+.tabela-rolagem {
+  overflow-x: auto;
+  margin: 8px 0 24px;
+}
+
+.tabela-comparacao th[scope='row'] {
+  white-space: nowrap;
+  color: var(--rosa);
+}
+
+.tabela-comparacao td {
+  vertical-align: top;
+  min-width: 200px;
+}
+
+.quiz {
+  margin: 32px 0;
+  padding: 20px;
+  border-radius: 18px;
+  background: var(--tinta-2);
+  border: 2px solid var(--roxo);
+}
+
+.quiz h2 {
+  margin-top: 0;
+  font-family: var(--serif);
+}
+
+button.quiz-certa {
+  border-color: var(--ok);
+  background: var(--ok);
+  color: var(--tinta);
+}
+
+button.quiz-errada {
+  border-color: var(--erro);
+  background: var(--erro);
+  color: var(--tinta);
+}
+
+.aviso-ok {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 2px solid var(--ok);
+  font-weight: 600;
+}
+
+/* ---------- minhas partidas ---------- */
+.achados {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin: 16px 0 32px;
+}
+
+.achado {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.achado h3 {
+  margin: 4px 0 0;
+}
+
+.achado .placar {
+  margin: 0;
+  color: var(--alerta);
+  font-weight: 700;
+}
+
+.achado .botao {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.chip-meu {
+  border-color: var(--rosa);
+}
+
+.achado .etiqueta {
+  align-self: flex-start;
 }

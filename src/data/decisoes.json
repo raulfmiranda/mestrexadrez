@@ -1119,5 +1119,1337 @@
       "descricao": "Posição didática original da Variante Fantasia com 3...dxe4 4.fxe4 e5."
     },
     "fen": "rnbqkbnr/pp3ppp/2p5/8/3pP3/5N2/PPP3PP/RNBQKB1R w KQkq - 0 6"
+  },
+  {
+    "id": "esl-p-01",
+    "abertura": "eslava-pretas",
+    "variante": "esl-principal",
+    "dificuldade": 1,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4",
+    "pergunta": "As brancas jogaram a4 para impedir ...b5. Qual lance tira o bispo de c8 para uma casa ativa antes de ...e6, sem deixar e4 de graça?",
+    "objetivo": "Desenvolver o bispo de c8 fora da cadeia de peões antes de jogar ...e6.",
+    "respostas": [
+      {
+        "uci": "c8f5",
+        "tipo": "principal",
+        "explicacao": "Bf5 é a ideia da Eslava: o bispo sai antes de ...e6 e vigia e4, a casa que as brancas querem ocupar. Agora ...e6 pode vir sem prender nada.",
+        "permite": "As brancas recuperam o peão com e3 e Bxc4, mas a posição preta não tem peças ruins.",
+        "linha": [
+          "c8f5",
+          "e2e3",
+          "e7e6",
+          "f1c4",
+          "f8b4"
+        ]
+      },
+      {
+        "uci": "c8g4",
+        "tipo": "alternativa",
+        "explicacao": "Bg4 também tira o bispo antes de ...e6. Em vez de vigiar e4, crava o cavalo de f3 — que é justamente quem sustenta e4 e e5.",
+        "permite": "A resposta típica é Ne5, atacando o bispo e o peão de c4; o bispo recua para h5.",
+        "linha": [
+          "c8g4",
+          "f3e5",
+          "g4h5"
+        ]
+      }
+    ],
+    "comentarios": {
+      "b7b5": {
+        "tipo": "erro-tatico",
+        "explicacao": "Segurar o peão com ...b5 não funciona depois de a4: a troca em b5 desfaz o apoio do peão de c6 e o cavalo entra em b5.",
+        "permite": "axb5 cxb5 Nxb5 — o peão de b5 cai e a ala da dama preta fica cheia de buracos.",
+        "linha": [
+          "b7b5",
+          "a4b5",
+          "c6b5",
+          "c3b5"
+        ]
+      },
+      "e7e6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Lance sólido, mas fecha o bispo de c8 dentro da cadeia — exatamente o que a Eslava quer evitar. E as brancas ganham e4 com tempo.",
+        "permite": "e4, com centro forte e o bispo preto sem diagonal.",
+        "linha": [
+          "e7e6",
+          "e2e4"
+        ]
+      },
+      "b8a6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "...Na6 é um sistema de verdade (a ideia é ...Nb4, usando a casa enfraquecida por a4), mas o exercício pede o desenvolvimento do bispo de c8.",
+        "permite": "e4, e o bispo de c8 ainda precisa de uma casa.",
+        "linha": [
+          "b8a6",
+          "e2e4"
+        ]
+      }
+    },
+    "dicas": [
+      "Qual peça preta costuma ficar presa depois de ...e6?",
+      "O bispo de c8 tem duas casas ativas na diagonal c8–h3.",
+      "Escolha a casa que vigia e4."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original baseada na linha principal da Eslava (4.Nc3 dxc4 5.a4 Bf5)."
+    },
+    "fen": "rnbqkb1r/pp2pppp/2p2n2/8/P1pP4/2N2N2/1P2PPPP/R1BQKB1R b KQkq - 0 5",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "esl-p-02",
+    "abertura": "eslava-pretas",
+    "variante": "esl-principal",
+    "dificuldade": 2,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 e6 7. Bxc4",
+    "pergunta": "As brancas recuperaram o peão. Desenvolva o bispo de f8 para a casa mais ativa, cravando o cavalo que apoia e4.",
+    "objetivo": "Desenvolver o bispo de f8 dificultando o avanço e4.",
+    "respostas": [
+      {
+        "uci": "f8b4",
+        "tipo": "principal",
+        "explicacao": "Bb4 crava o cavalo de c3, o principal apoio de e4. Além disso usa a casa b4, enfraquecida por a4 — o preço que as brancas pagaram para impedir ...b5.",
+        "permite": "As brancas rocam e preparam e4 com Qe2; as pretas rocam e jogam ...Nbd7.",
+        "linha": [
+          "f8b4",
+          "e1g1",
+          "e8g8",
+          "d1e2"
+        ]
+      }
+    ],
+    "comentarios": {
+      "f8e7": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Be7 é seguro, mas passivo: não pressiona c3 e e4 chega sem nenhuma dificuldade.",
+        "permite": "O-O, Qe2 e e4 com centro forte.",
+        "linha": [
+          "f8e7",
+          "e1g1",
+          "e8g8",
+          "d1e2"
+        ]
+      },
+      "f8d6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Bd6 aponta para o roque branco, mas não incomoda c3 nem e4: o cavalo de c3 fica livre para apoiar o avanço.",
+        "permite": "O-O, Qe2 e e4 bem preparado, ganhando tempo sobre o bispo de f5.",
+        "linha": [
+          "f8d6",
+          "e1g1"
+        ]
+      },
+      "b7b5": {
+        "tipo": "erro-tatico",
+        "explicacao": "Com o bispo já em c4, ...b5 perde um peão com xeque: axb5 cxb5 Bxb5+.",
+        "permite": "Bxb5+ — as brancas ganham um peão e o rei preto fica no centro.",
+        "linha": [
+          "b7b5",
+          "a4b5",
+          "c6b5",
+          "c4b5"
+        ]
+      }
+    },
+    "dicas": [
+      "Qual peça branca sustenta o avanço e4?",
+      "O bispo de f8 pode cravar essa peça.",
+      "Use a casa enfraquecida por a4."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da linha principal da Eslava (6.e3 e6 7.Bxc4)."
+    },
+    "fen": "rn1qkb1r/pp3ppp/2p1pn2/5b2/P1BP4/2N1PN2/1P3PPP/R1BQK2R b KQkq - 0 7",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "esl-p-03",
+    "abertura": "eslava-pretas",
+    "variante": "esl-principal",
+    "dificuldade": 2,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 e6 7. Bxc4 Bb4 8. O-O O-O 9. Qe2 Nbd7 10. e4",
+    "pergunta": "As brancas conseguiram e4 e o bispo de f5 está atacado. Para onde ele vai?",
+    "objetivo": "Salvar o bispo mantendo-o na diagonal b1–h7.",
+    "respostas": [
+      {
+        "uci": "f5g6",
+        "tipo": "principal",
+        "explicacao": "Bg6 mantém o bispo na diagonal b1–h7, onde ele continua vigiando e4 e d3. É a casa planejada desde ...Bf5.",
+        "permite": "e5 expulsa o cavalo para d5; as pretas recebem uma ótima casa central e preparam ...c5.",
+        "linha": [
+          "f5g6",
+          "e4e5",
+          "f6d5",
+          "c3e4"
+        ]
+      }
+    ],
+    "comentarios": {
+      "f6e4": {
+        "tipo": "erro-tatico",
+        "explicacao": "Parece ganhar um peão, mas e4 é defendido duas vezes (Nc3 e Qe2). Depois das trocas as pretas ficam com uma peça a menos.",
+        "permite": "Nxe4 Bxe4 Qxe4 — as pretas trocaram cavalo e bispo por cavalo e peão.",
+        "linha": [
+          "f6e4",
+          "c3e4",
+          "f5e4",
+          "e2e4"
+        ]
+      },
+      "f5e4": {
+        "tipo": "erro-tatico",
+        "explicacao": "O bispo toma o peão, mas e4 tem dois defensores contra dois atacantes — e as pretas perdem a peça na troca.",
+        "permite": "Nxe4 Nxe4 Qxe4 — uma peça a menos.",
+        "linha": [
+          "f5e4",
+          "c3e4",
+          "f6e4",
+          "e2e4"
+        ]
+      },
+      "f5g4": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "O bispo sai da diagonal b1–h7 e fica fora do jogo; depois de e5 e h3 ele vai ter que voltar ou ser trocado.",
+        "permite": "e5, ganhando tempo no cavalo.",
+        "linha": [
+          "f5g4",
+          "e4e5"
+        ]
+      }
+    },
+    "dicas": [
+      "O bispo está atacado pelo peão de e4.",
+      "Mantenha-o na mesma diagonal.",
+      "Recue uma casa na diagonal b1–h7."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da linha principal da Eslava (9.Qe2 Nbd7 10.e4)."
+    },
+    "fen": "r2q1rk1/pp1n1ppp/2p1pn2/5b2/PbBPP3/2N2N2/1P2QPPP/R1B2RK1 b - - 0 10",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "esl-e3-01",
+    "abertura": "eslava-pretas",
+    "variante": "esl-e3",
+    "dificuldade": 1,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3",
+    "pergunta": "As brancas jogaram e3 e prenderam o próprio bispo de c1. Qual lance aproveita para desenvolver o seu bispo de c8 antes de ...e6?",
+    "objetivo": "Tirar o bispo de c8 enquanto o bispo branco de c1 está preso.",
+    "respostas": [
+      {
+        "uci": "c8f5",
+        "tipo": "principal",
+        "explicacao": "Bf5: a Eslava \"ideal\". O bispo preto sai livre, o branco fica preso atrás de e3, e ...e6 vem a seguir sem custo.",
+        "permite": "As brancas costumam reagir com Nc3 e Nh4 (caçando o bispo) ou Qb3 (atacando b7).",
+        "linha": [
+          "c8f5",
+          "b1c3",
+          "e7e6"
+        ]
+      },
+      {
+        "uci": "c8g4",
+        "tipo": "alternativa",
+        "explicacao": "Bg4 também desenvolve o bispo antes de ...e6, cravando o cavalo de f3.",
+        "permite": "h3 pergunta ao bispo; as pretas podem trocar em f3 ou recuar para h5.",
+        "linha": [
+          "c8g4",
+          "h2h3",
+          "g4h5"
+        ]
+      }
+    ],
+    "comentarios": {
+      "e7e6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Bom lance — vira uma Semi-Eslava —, mas desperdiça a chance: o bispo de c8 fica preso exatamente quando o das brancas também ficou.",
+        "permite": "Nc3 e uma Semi-Eslava normal.",
+        "linha": [
+          "e7e6",
+          "b1c3"
+        ]
+      },
+      "d5c4": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Com e3 já jogado, as brancas recuperam o peão em um lance (Bxc4) e ainda desenvolvem o bispo.",
+        "permite": "Bxc4 com desenvolvimento confortável.",
+        "linha": [
+          "d5c4",
+          "f1c4",
+          "c8f5"
+        ]
+      }
+    },
+    "dicas": [
+      "Compare o bispo branco de c1 com o seu bispo de c8: qual deles ficou preso?",
+      "O seu bispo de c8 ainda tem a diagonal livre.",
+      "Leve-o para a casa que vigia e4."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da Eslava contra 4.e3."
+    },
+    "fen": "rnbqkb1r/pp2pppp/2p2n2/3p4/2PP4/4PN2/PP3PPP/RNBQKB1R b KQkq - 0 4",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "esl-e3-02",
+    "abertura": "eslava-pretas",
+    "variante": "esl-e3",
+    "dificuldade": 2,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 5. Nc3 e6 6. Nh4",
+    "pergunta": "O cavalo de h4 quer trocar o seu bispo. Qual lance evita entregá-lo de graça — e ainda cria uma ameaça?",
+    "objetivo": "Não permitir a troca do bispo de f5 sem que as brancas paguem um preço.",
+    "respostas": [
+      {
+        "uci": "f5g4",
+        "tipo": "principal",
+        "explicacao": "Bg4 ataca a dama de d1 (o cavalo saiu de f3 e a diagonal ficou aberta). As brancas perdem tempo com a dama e, para trocar o bispo, terão de jogar h3 e g4.",
+        "permite": "Qb3 (atacando b7) Qb6, e depois h3 Bh5 g4 Bg6 — a troca acontece, mas a ala do rei branca fica enfraquecida.",
+        "linha": [
+          "f5g4",
+          "d1b3",
+          "d8b6",
+          "h2h3",
+          "g4h5"
+        ]
+      },
+      {
+        "uci": "f5e4",
+        "tipo": "alternativa",
+        "explicacao": "Be4 também é conhecido: para expulsar o bispo, as brancas jogam f3, enfraquecendo e3 e a diagonal do próprio rei.",
+        "permite": "f3 Bg6 e, mesmo que o cavalo troque em g6, as brancas ficaram com o peão de f3 deslocado.",
+        "linha": [
+          "f5e4",
+          "f2f3",
+          "e4g6"
+        ]
+      }
+    ],
+    "comentarios": {
+      "f5g6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Bg6 é jogável, mas entrega o bispo sem cobrar nada: Nxg6 hxg6 e as brancas ficam com o par de bispos de graça.",
+        "permite": "Nxg6 hxg6 — a coluna h se abre para as pretas, mas o par de bispos é das brancas.",
+        "linha": [
+          "f5g6",
+          "h4g6",
+          "h7g6"
+        ]
+      }
+    },
+    "dicas": [
+      "Para onde o bispo pode ir criando uma ameaça?",
+      "O cavalo saiu de f3 — o que ficou desprotegido na diagonal?",
+      "O bispo pode atacar a dama de d1."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original baseada na teoria da Eslava com 4.e3 Bf5 5.Nc3 e6 6.Nh4."
+    },
+    "fen": "rn1qkb1r/pp3ppp/2p1pn2/3p1b2/2PP3N/2N1P3/PP3PPP/R1BQKB1R b KQkq - 1 6",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "esl-e3-03",
+    "abertura": "eslava-pretas",
+    "variante": "esl-e3",
+    "dificuldade": 1,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 5. Qb3",
+    "pergunta": "A dama de b3 ataca b7, que ficou sem o bispo de c8. Como defender sem atrapalhar o desenvolvimento?",
+    "objetivo": "Defender b7 de forma ativa.",
+    "respostas": [
+      {
+        "uci": "d8b6",
+        "tipo": "principal",
+        "explicacao": "Qb6 defende b7 e oferece a troca. Se Qxb6 axb6, a coluna a se abre para a torre preta e a estrutura continua sólida.",
+        "permite": "Troca de damas e um final confortável para as pretas.",
+        "linha": [
+          "d8b6",
+          "b3b6",
+          "a7b6"
+        ]
+      },
+      {
+        "uci": "d8c7",
+        "tipo": "alternativa",
+        "explicacao": "Qc7 também defende b7 e vigia e5, mas não oferece a troca.",
+        "permite": "As brancas seguem com Nc3 e a tensão continua.",
+        "linha": [
+          "d8c7",
+          "b1c3"
+        ]
+      }
+    ],
+    "comentarios": {
+      "b8d7": {
+        "tipo": "erro-tatico",
+        "explicacao": "Desenvolve, mas esquece b7: a dama come o peão e ainda ataca a torre de a8.",
+        "permite": "Qxb7 — as brancas ganham um peão e as pretas perdem tempo para salvar a torre.",
+        "linha": [
+          "b8d7",
+          "b3b7"
+        ]
+      },
+      "e7e6": {
+        "tipo": "erro-tatico",
+        "explicacao": "Lance \"natural\" que deixa b7 sem defesa.",
+        "permite": "Qxb7 — peão perdido e a dama branca dentro do campo preto.",
+        "linha": [
+          "e7e6",
+          "b3b7"
+        ]
+      }
+    },
+    "dicas": [
+      "Conte os defensores de b7.",
+      "A dama preta pode defender b7 de mais de uma casa.",
+      "Uma delas oferece a troca de damas."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da Eslava contra 4.e3 com Qb3 precoce."
+    },
+    "fen": "rn1qkb1r/pp2pppp/2p2n2/3p1b2/2PP4/1Q2PN2/PP3PPP/RNB1KB1R b KQkq - 2 5",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "esl-t-01",
+    "abertura": "eslava-pretas",
+    "variante": "esl-trocas",
+    "dificuldade": 2,
+    "pgn": "1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. Nc3 Nf6 5. Bf4 Nc6 6. e3",
+    "pergunta": "Simetria quase total. Qual é o melhor momento para o bispo de c8 — e para onde?",
+    "objetivo": "Desenvolver o bispo de c8 antes de ...e6.",
+    "respostas": [
+      {
+        "uci": "c8f5",
+        "tipo": "principal",
+        "explicacao": "Bf5 copia o bispo branco e sai antes de ...e6. A posição continua simétrica e as pretas não ficam com nenhuma peça ruim.",
+        "permite": "Nf3 e6 e, se Qb3, a resposta ...Na5 (veja o próximo exercício).",
+        "linha": [
+          "c8f5",
+          "g1f3",
+          "e7e6"
+        ]
+      },
+      {
+        "uci": "a7a6",
+        "tipo": "alternativa",
+        "explicacao": "...a6 é a linha principal moderna: tira a casa b5 do bispo branco (sem Bb5, nada de cravação) e deixa o bispo de c8 escolher depois entre f5 e g4.",
+        "permite": "Nf3 Bg4 ou Bd3 Bg4, com jogo equilibrado.",
+        "linha": [
+          "a7a6",
+          "g1f3",
+          "c8g4"
+        ]
+      }
+    ],
+    "comentarios": {
+      "e7e6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Fecha o bispo de c8 numa posição simétrica: as brancas ficam com uma peça melhor e um tempo a mais.",
+        "permite": "Nf3, Bd3 e Rc1, com pressão na coluna c.",
+        "linha": [
+          "e7e6",
+          "g1f3"
+        ]
+      },
+      "d8b6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Ataca b2, mas a dama sai cedo e vira alvo: Qb3 oferece a troca e Bb5/Na4 ganham tempo.",
+        "permite": "Qb3 e as pretas não ganharam nada.",
+        "linha": [
+          "d8b6",
+          "d1b3"
+        ]
+      }
+    },
+    "dicas": [
+      "Na simetria, cada peça precisa de uma boa casa antes de ...e6.",
+      "Qual peça preta fica ruim depois de ...e6?",
+      "O bispo pode copiar o bispo branco de f4."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da Eslava das Trocas (4.Nc3 Nf6 5.Bf4 Nc6 6.e3)."
+    },
+    "fen": "r1bqkb1r/pp2pppp/2n2n2/3p4/3P1B2/2N1P3/PP3PPP/R2QKBNR b KQkq - 0 6",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "esl-t-02",
+    "abertura": "eslava-pretas",
+    "variante": "esl-trocas",
+    "dificuldade": 2,
+    "pgn": "1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. Nc3 Nf6 5. Bf4 Nc6 6. e3 Bf5 7. Qb3",
+    "pergunta": "A dama de b3 ataca b7. Qual lance defende ganhando tempo sobre a dama?",
+    "objetivo": "Neutralizar Qb3 sem passividade.",
+    "respostas": [
+      {
+        "uci": "c6a5",
+        "tipo": "principal",
+        "explicacao": "Na5! ataca a dama. Depois de Qa4+ Bd7 a dama precisa sair de novo (Qc2) e o b7 nunca foi comido. As pretas ganharam dois tempos.",
+        "permite": "Qa4+ Bd7 Qc2 Rc8 — a torre preta já ocupa a coluna c.",
+        "linha": [
+          "c6a5",
+          "b3a4",
+          "f5d7",
+          "a4c2",
+          "a8c8"
+        ]
+      }
+    ],
+    "comentarios": {
+      "d8d7": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Qd7 defende b7, mas é passivo: a dama bloqueia o desenvolvimento e Bb5 crava o cavalo.",
+        "permite": "Bb5, com pressão na cravação.",
+        "linha": [
+          "d8d7",
+          "f1b5"
+        ]
+      },
+      "e7e6": {
+        "tipo": "erro-tatico",
+        "explicacao": "Deixa b7 cair. A partida Lichess QthoW mostra o que vem depois: ...Nb4 cria contrajogo, mas as brancas ficam com material a mais.",
+        "permite": "Qxb7, com a dama branca atacando a torre de a8 e o cavalo de c6.",
+        "linha": [
+          "e7e6",
+          "b3b7"
+        ]
+      },
+      "a8b8": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Rb8 defende o peão, mas tira a torre da coluna c, a única aberta.",
+        "permite": "Nf3 e Rc1: a coluna c é das brancas.",
+        "linha": [
+          "a8b8",
+          "g1f3"
+        ]
+      }
+    },
+    "dicas": [
+      "Procure um lance que defenda atacando.",
+      "Qual peça preta pode atacar a dama em b3?",
+      "O cavalo de c6 tem uma casa na borda."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da Eslava das Trocas com 7.Qb3, baseada na teoria clássica (...Na5!)."
+    },
+    "fen": "r2qkb1r/pp2pppp/2n2n2/3p1b2/3P1B2/1QN1P3/PP3PPP/R3KBNR b KQkq - 2 7",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "semi-m-01",
+    "abertura": "eslava-pretas",
+    "variante": "semi-meran",
+    "dificuldade": 1,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3",
+    "pergunta": "As brancas gastaram um lance com Bd3. Qual captura obriga esse bispo a se mexer de novo?",
+    "objetivo": "Ganhar um tempo tomando em c4 no momento certo.",
+    "respostas": [
+      {
+        "uci": "d5c4",
+        "tipo": "principal",
+        "explicacao": "...dxc4 agora ganha um tempo: o bispo saiu para d3 e vai precisar de mais um lance para recapturar. É o começo da Meran.",
+        "permite": "Bxc4 b5 — as pretas ganham mais um tempo no bispo.",
+        "linha": [
+          "d5c4",
+          "d3c4",
+          "b7b5"
+        ]
+      }
+    ],
+    "comentarios": {
+      "f8d6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Bd6 é uma linha principal moderna (e muito boa), mas não é a ideia Meran: o tempo que o exercício pede não foi ganho.",
+        "permite": "O-O e as brancas mantêm a tensão no centro.",
+        "linha": [
+          "f8d6",
+          "e1g1"
+        ]
+      },
+      "b7b5": {
+        "tipo": "erro-tatico",
+        "explicacao": "...b5 antes de tomar em c4 perde um peão: cxb5 cxb5 e o cavalo come em b5.",
+        "permite": "cxb5 cxb5 Nxb5 — um peão a menos.",
+        "linha": [
+          "b7b5",
+          "c4b5",
+          "c6b5",
+          "c3b5"
+        ]
+      }
+    },
+    "dicas": [
+      "Qual peça branca acabou de se mexer?",
+      "Se você tomar em c4, quem recaptura?",
+      "O bispo de d3 precisará se mexer de novo."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da Semi-Eslava Meran (6.Bd3)."
+    },
+    "fen": "r1bqkb1r/pp1n1ppp/2p1pn2/3p4/2PP4/2NBPN2/PP3PPP/R1BQK2R b KQkq - 2 6",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "semi-m-02",
+    "abertura": "eslava-pretas",
+    "variante": "semi-meran",
+    "dificuldade": 1,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4",
+    "pergunta": "Agora o lance Meran: ganhe espaço na ala da dama com tempo sobre o bispo.",
+    "objetivo": "Ganhar tempo e espaço, preparando o bispo de c8 em b7.",
+    "respostas": [
+      {
+        "uci": "b7b5",
+        "tipo": "principal",
+        "explicacao": "...b5 ataca o bispo, ganha espaço e libera b7 para o bispo de c8, que vai sair pela grande diagonal.",
+        "permite": "Bd3 Bb7 e ...a6/...c5 em seguida.",
+        "linha": [
+          "b7b5",
+          "c4d3",
+          "c8b7"
+        ]
+      }
+    ],
+    "comentarios": {
+      "a7a6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "...a6 prepara ...b5, mas não ganha o tempo agora: as brancas rocam e jogam e4 sem pressa.",
+        "permite": "O-O e e4.",
+        "linha": [
+          "a7a6",
+          "e1g1"
+        ]
+      },
+      "c6c5": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "...c5 cedo demais: abre o centro antes de o bispo de c8 ter uma diagonal.",
+        "permite": "O-O e o bispo de c8 continua preso.",
+        "linha": [
+          "c6c5",
+          "e1g1"
+        ]
+      },
+      "e6e5": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "...e5 abre o centro com o desenvolvimento incompleto; o bispo de c4 mira f7 diretamente.",
+        "permite": "O-O, com as brancas mais desenvolvidas.",
+        "linha": [
+          "e6e5",
+          "e1g1"
+        ]
+      }
+    },
+    "dicas": [
+      "O bispo de c4 está numa casa que um peão preto pode atacar.",
+      "Use o peão de b.",
+      "Depois o bispo de c8 sai por b7."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da Semi-Eslava Meran (7.Bxc4)."
+    },
+    "fen": "r1bqkb1r/pp1n1ppp/2p1pn2/8/2BP4/2N1PN2/PP3PPP/R1BQK2R b KQkq - 0 7",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "semi-m-03",
+    "abertura": "eslava-pretas",
+    "variante": "semi-meran",
+    "dificuldade": 2,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 Bb7 9. O-O a6 10. e4",
+    "pergunta": "As brancas jogaram e4. Qual ruptura abre a diagonal do bispo de b7 e ataca o centro?",
+    "objetivo": "Atacar d4 e abrir a grande diagonal no momento certo.",
+    "respostas": [
+      {
+        "uci": "c6c5",
+        "tipo": "principal",
+        "explicacao": "...c5 é a ruptura Meran: abre a diagonal a8–h1 para o bispo de b7 (que agora mira e4) e ataca d4.",
+        "permite": "d5 Qc7, com as pretas pressionando e5 e o centro branco — ou e5 cxd4, com muita tática.",
+        "linha": [
+          "c6c5",
+          "d4d5",
+          "d8c7"
+        ]
+      }
+    ],
+    "comentarios": {
+      "b5b4": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "...b4 expulsa o cavalo, mas não resolve o problema do bispo: o centro branco fica intacto.",
+        "permite": "Na4 e depois e5, com espaço para as brancas.",
+        "linha": [
+          "b5b4",
+          "c3a4"
+        ]
+      },
+      "f8e7": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Desenvolve, mas dá tempo para e5: o cavalo de f6 é expulso e o bispo de b7 fica olhando para o próprio peão de c6.",
+        "permite": "e5 Nd5, com espaço para as brancas.",
+        "linha": [
+          "f8e7",
+          "e4e5",
+          "f6d5"
+        ]
+      }
+    },
+    "dicas": [
+      "O bispo de b7 está bloqueado por qual peão?",
+      "Mova esse peão atacando d4.",
+      "É o lance que dá nome ao plano da Meran."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da Semi-Eslava Meran (10.e4)."
+    },
+    "fen": "r2qkb1r/1b1n1ppp/p1p1pn2/1p6/3PP3/2NB1N2/PP3PPP/R1BQ1RK1 b kq - 0 10",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "semi-mo-01",
+    "abertura": "eslava-pretas",
+    "variante": "semi-moscou",
+    "dificuldade": 1,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5",
+    "pergunta": "O bispo de g5 crava o seu cavalo. Qual lance pergunta ao bispo imediatamente?",
+    "objetivo": "Obrigar o bispo de g5 a se definir já.",
+    "respostas": [
+      {
+        "uci": "h7h6",
+        "tipo": "principal",
+        "explicacao": "...h6, a Moscou: se Bxf6, as pretas ficam com o par de bispos; se Bh4, entram na Anti-Moscou, afiadíssima.",
+        "permite": "Bxf6 Qxf6 e um jogo sólido com o par de bispos.",
+        "linha": [
+          "h7h6",
+          "g5f6",
+          "d8f6"
+        ]
+      },
+      {
+        "uci": "d5c4",
+        "tipo": "alternativa",
+        "explicacao": "...dxc4 é a Botvinnik, uma das linhas mais complicadas de toda a teoria: 6.e4 b5 7.e5 h6 8.Bh4 g5. Só para quem a estudou a fundo.",
+        "permite": "e4 b5 e5, com posições de muita tática.",
+        "linha": [
+          "d5c4",
+          "e2e4",
+          "b7b5"
+        ]
+      }
+    ],
+    "comentarios": {
+      "f8e7": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Be7 desfaz a cravação, mas vira um Gambito da Dama Recusado passivo: o bispo de c8 continua preso e as pretas não ganharam nada.",
+        "permite": "e3 e um Recusado com as brancas confortáveis.",
+        "linha": [
+          "f8e7",
+          "e2e3"
+        ]
+      },
+      "b8d7": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "...Nbd7 é jogável (com ...Qa5 vira a Cambridge Springs), mas não pergunta ao bispo: as brancas escolhem quando trocar.",
+        "permite": "e3, com o bispo de g5 bem colocado.",
+        "linha": [
+          "b8d7",
+          "e2e3"
+        ]
+      }
+    },
+    "dicas": [
+      "Um peão pode atacar o bispo de g5.",
+      "É o peão da coluna h.",
+      "Avance uma casa."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da Semi-Eslava com 5.Bg5."
+    },
+    "fen": "rnbqkb1r/pp3ppp/2p1pn2/3p2B1/2PP4/2N2N2/PP2PPPP/R2QKB1R b KQkq - 1 5",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "semi-mo-02",
+    "abertura": "eslava-pretas",
+    "variante": "semi-moscou",
+    "dificuldade": 1,
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 h6 6. Bxf6",
+    "pergunta": "As brancas trocaram em f6. Como recapturar?",
+    "objetivo": "Ficar com o par de bispos sem estragar a estrutura do roque.",
+    "respostas": [
+      {
+        "uci": "d8f6",
+        "tipo": "principal",
+        "explicacao": "Qxf6: a dama fica ativa (pressiona d4 e, de longe, b2) e a estrutura do roque continua intacta. O par de bispos é a recompensa da Moscou.",
+        "permite": "e3 Nd7 Bd3 dxc4 Bxc4 g6 e ...Bg7.",
+        "linha": [
+          "d8f6",
+          "e2e3",
+          "b8d7"
+        ]
+      }
+    ],
+    "comentarios": {
+      "g7f6": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "...gxf6 abre a coluna g, mas desmonta o roque pequeno e cria um peão fraco em f6 sem necessidade.",
+        "permite": "e3 e as brancas jogam contra o rei preto sem abrigo.",
+        "linha": [
+          "g7f6",
+          "e2e3"
+        ]
+      }
+    },
+    "dicas": [
+      "Duas peças podem recapturar em f6.",
+      "Qual delas mantém a estrutura de peões do roque?",
+      "A dama."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original da Semi-Eslava Moscou (6.Bxf6)."
+    },
+    "fen": "rnbqkb1r/pp3pp1/2p1pB1p/3p4/2PP4/2N2N2/PP2PPPP/R2QKB1R b KQkq - 0 6",
+    "ladoAMover": "b"
+  },
+  {
+    "id": "lk-e-01",
+    "abertura": "london-kid",
+    "variante": "lk-esquema",
+    "dificuldade": 1,
+    "pgn": "1. d4 Nf6 2. Nf3 g6",
+    "pergunta": "As pretas vão de Índia do Rei. Qual lance coloca o seu bispo de casas escuras fora da cadeia de peões antes de e3?",
+    "objetivo": "Desenvolver o bispo de c1 antes de fechar a diagonal com e3.",
+    "respostas": [
+      {
+        "uci": "c1f4",
+        "tipo": "principal",
+        "explicacao": "Bf4: o London. O bispo sai antes de e3 e mira e5, a casa da futura ruptura preta.",
+        "permite": "...Bg7 e3 d6 Be2 O-O h3 — o esquema completo.",
+        "linha": [
+          "c1f4",
+          "f8g7",
+          "e2e3",
+          "d7d6"
+        ]
+      },
+      {
+        "uci": "c1g5",
+        "tipo": "alternativa",
+        "explicacao": "Bg5 é o Ataque Torre: também tira o bispo antes de e3, cravando (ou ameaçando cravar) o cavalo.",
+        "permite": "...Bg7 Nbd2 e e3, com outro tipo de jogo.",
+        "linha": [
+          "c1g5",
+          "f8g7",
+          "b1d2"
+        ]
+      }
+    ],
+    "comentarios": {
+      "e2e3": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "e3 primeiro fecha o bispo de c1 — é o sistema Colle, não o London.",
+        "permite": "...Bg7 e o bispo branco precisa de b3/b2 para sair.",
+        "linha": [
+          "e2e3",
+          "f8g7"
+        ]
+      },
+      "c2c4": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "c4 entra na Índia do Rei clássica, com toda a teoria dela. O London quer justamente evitar isso.",
+        "permite": "...Bg7 Nc3 O-O e4 d6 — outra abertura.",
+        "linha": [
+          "c2c4",
+          "f8g7"
+        ]
+      }
+    },
+    "dicas": [
+      "No London, uma peça sai antes de e3.",
+      "É o bispo de casas escuras.",
+      "Leve-o para a casa que mira e5."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original do Sistema London contra a Índia do Rei (Lichess: \"London System\", 1.d4 Nf6 2.Nf3 g6 3.Bf4)."
+    },
+    "fen": "rnbqkb1r/pppppp1p/5np1/8/3P4/5N2/PPP1PPPP/RNBQKB1R w KQkq - 0 3",
+    "ladoAMover": "w"
+  },
+  {
+    "id": "lk-e-02",
+    "abertura": "london-kid",
+    "variante": "lk-esquema",
+    "dificuldade": 2,
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O",
+    "pergunta": "Antes de rocar: qual lance de peão prepara uma casa de recuo para o bispo de f4 contra ...Nh5 e ...e5?",
+    "objetivo": "Garantir que o bispo de f4 não seja trocado nem expulso de graça.",
+    "respostas": [
+      {
+        "uci": "h2h3",
+        "tipo": "principal",
+        "explicacao": "h3 dá ao bispo a casa h2. Contra ...Nh5, Bh2; contra ...e5, Bh2 também — o bispo continua na diagonal h2–b8.",
+        "permite": "...Nbd7 O-O e5 Bh2, o esquema ideal.",
+        "linha": [
+          "h2h3",
+          "b8d7",
+          "e1g1",
+          "e7e5",
+          "f4h2"
+        ]
+      }
+    ],
+    "comentarios": {
+      "e1g1": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Rocar é natural, mas agora ...Nh5 ataca o bispo e ele não tem h2.",
+        "permite": "...Nh5 Bg5 h6 Bh4 g5 Bg3 Nxg3 hxg3 — as pretas ficam com o par de bispos.",
+        "linha": [
+          "e1g1",
+          "f6h5",
+          "f4g5",
+          "h7h6",
+          "g5h4",
+          "g6g5",
+          "h4g3",
+          "h5g3",
+          "h2g3"
+        ]
+      },
+      "c2c4": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "c4 ganha espaço, mas também deixa ...Nh5 sem resposta boa.",
+        "permite": "...Nh5 e o bispo sai da diagonal.",
+        "linha": [
+          "c2c4",
+          "f6h5"
+        ]
+      },
+      "b1d2": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Desenvolve, mas não resolve ...Nh5.",
+        "permite": "...Nh5 e o bispo precisa sair.",
+        "linha": [
+          "b1d2",
+          "f6h5"
+        ]
+      }
+    },
+    "dicas": [
+      "Quais lances pretos atacam o bispo de f4?",
+      "O bispo precisa de uma casa de recuo na mesma diagonal.",
+      "Abra a casa h2."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original do London contra a Índia do Rei (Lichess: \"London System, with Be2\")."
+    },
+    "fen": "rnbq1rk1/ppp1ppbp/3p1np1/8/3P1B2/4PN2/PPP1BPPP/RN1QK2R w KQ - 2 6",
+    "ladoAMover": "w"
+  },
+  {
+    "id": "lk-e5-01",
+    "abertura": "london-kid",
+    "variante": "lk-e5",
+    "dificuldade": 1,
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 Nbd7 7. O-O e5",
+    "pergunta": "...e5 ataca o seu bispo de f4! Para onde ele vai?",
+    "objetivo": "Salvar o bispo mantendo-o na diagonal h2–b8, longe do alcance de ...Nh5.",
+    "respostas": [
+      {
+        "uci": "f4h2",
+        "tipo": "principal",
+        "explicacao": "Bh2: a casa que o h3 preparou. O bispo continua pressionando e5 e não pode ser trocado por ...Nh5.",
+        "permite": "...Qe7 c4 e4 Nfd2 — o plano típico.",
+        "linha": [
+          "f4h2",
+          "d8e7",
+          "c2c4",
+          "e5e4",
+          "f3d2"
+        ]
+      }
+    ],
+    "comentarios": {
+      "c2c4": {
+        "tipo": "erro-tatico",
+        "explicacao": "Esquece que o bispo está atacado pelo peão de e5.",
+        "permite": "...exf4 — uma peça a menos.",
+        "linha": [
+          "c2c4",
+          "e5f4"
+        ]
+      },
+      "f4g3": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Bg3 salva o bispo, mas fica exposto: ...Nh5 o troca.",
+        "permite": "...Nh5 e as pretas ganham o par de bispos ou um tempo.",
+        "linha": [
+          "f4g3",
+          "f6h5"
+        ]
+      },
+      "f4g5": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Bg5 sai da diagonal h2–b8 e vai ser expulso por ...h6.",
+        "permite": "...h6 Bh4 g5 Bg3 e o bispo acabou fora do jogo.",
+        "linha": [
+          "f4g5",
+          "h7h6",
+          "g5h4",
+          "g6g5",
+          "h4g3"
+        ]
+      },
+      "d4e5": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Trocar no centro alivia as pretas — e depois de ...dxe5 o bispo é atacado de novo.",
+        "permite": "...dxe5 e o bispo precisa sair do mesmo jeito.",
+        "linha": [
+          "d4e5",
+          "d6e5"
+        ]
+      }
+    },
+    "dicas": [
+      "O peão de e5 ataca o bispo.",
+      "Por que você jogou h3 dois lances atrás?",
+      "Use a casa h2."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original do London contra a Índia do Rei com ...Nbd7 e ...e5."
+    },
+    "fen": "r1bq1rk1/pppn1pbp/3p1np1/4p3/3P1B2/4PN1P/PPP1BPP1/RN1Q1RK1 w - - 0 8",
+    "ladoAMover": "w"
+  },
+  {
+    "id": "lk-e5-02",
+    "abertura": "london-kid",
+    "variante": "lk-e5",
+    "dificuldade": 2,
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 Nbd7 7. O-O e5 8. Bh2 Qe7 9. c4 e4",
+    "pergunta": "O peão de e4 expulsa o cavalo de f3. Para qual casa ele vai, ficando útil contra a cadeia preta?",
+    "objetivo": "Recuar o cavalo para uma casa de onde ele apoie c4 e prepare f3 contra e4.",
+    "respostas": [
+      {
+        "uci": "f3d2",
+        "tipo": "principal",
+        "explicacao": "Nd2: o cavalo vigia e4 e c4 e libera o peão de f para atacar a cadeia com f3 mais tarde.",
+        "permite": "...Re8 Nc3 e as brancas preparam f3 ou c5.",
+        "linha": [
+          "f3d2",
+          "f8e8",
+          "b1c3"
+        ]
+      }
+    ],
+    "comentarios": {
+      "f3e5": {
+        "tipo": "erro-tatico",
+        "explicacao": "O cavalo vai para uma casa vigiada pelo peão de d6.",
+        "permite": "...dxe5 — uma peça a menos.",
+        "linha": [
+          "f3e5",
+          "d6e5"
+        ]
+      },
+      "f3h4": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Na borda, o cavalo não ajuda c4 nem ataca e4.",
+        "permite": "As pretas jogam ...Nb6 e ...c6 com tranquilidade.",
+        "linha": [
+          "f3h4"
+        ]
+      },
+      "f3g5": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Ng5 é expulso por ...h6 e o cavalo perde mais tempo.",
+        "permite": "...h6 e o cavalo precisa recuar de novo, sem boa casa.",
+        "linha": [
+          "f3g5",
+          "h7h6"
+        ]
+      }
+    },
+    "dicas": [
+      "O cavalo precisa sair de f3.",
+      "Escolha uma casa que vigie e4 e c4 ao mesmo tempo.",
+      "Recue para perto da ala da dama."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original do London contra a Índia do Rei (...e5 e ...e4)."
+    },
+    "fen": "r1b2rk1/pppnqpbp/3p1np1/8/2PPp3/4PN1P/PP2BPPB/RN1Q1RK1 w - - 0 10",
+    "ladoAMover": "w"
+  },
+  {
+    "id": "lk-c5-01",
+    "abertura": "london-kid",
+    "variante": "lk-c5",
+    "dificuldade": 1,
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 c5",
+    "pergunta": "...c5 ataca d4 e prepara ...Qb6 contra b2. Qual lance de peão segura o centro e fecha a diagonal do bispo de g7?",
+    "objetivo": "Manter d4 apoiado por peão e neutralizar o bispo de g7.",
+    "respostas": [
+      {
+        "uci": "c2c3",
+        "tipo": "principal",
+        "explicacao": "c3 sustenta d4 com peão e fecha a grande diagonal: o bispo de g7 passa a bater numa parede.",
+        "permite": "...Qb6 Qb3 e as brancas defendem b2 oferecendo a troca.",
+        "linha": [
+          "c2c3",
+          "d8b6",
+          "d1b3"
+        ]
+      }
+    ],
+    "comentarios": {
+      "d4c5": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Tomar em c5 abre a diagonal do bispo de g7 e dá às pretas uma recaptura com ganho de tempo.",
+        "permite": "...Qa5+ c3 Qxc5 — a dama preta fica ativa e b2 continua fraco.",
+        "linha": [
+          "d4c5",
+          "d8a5",
+          "c2c3",
+          "a5c5"
+        ]
+      },
+      "b1d2": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Desenvolve, mas depois de ...cxd4 exd4 Qb6 o peão de b2 fica sem defesa.",
+        "permite": "...cxd4 exd4 Qb6, com pressão em b2 e d4.",
+        "linha": [
+          "b1d2",
+          "c5d4",
+          "e3d4",
+          "d8b6"
+        ]
+      },
+      "e1g1": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Rocar é natural, mas ...Qb6 e ...cxd4 colocam d4 e b2 sob pressão ao mesmo tempo.",
+        "permite": "...Qb6, mirando b2.",
+        "linha": [
+          "e1g1",
+          "d8b6"
+        ]
+      }
+    },
+    "dicas": [
+      "Qual peão pode apoiar d4?",
+      "Ao mesmo tempo ele fecha a diagonal a1–h8.",
+      "É o peão de c."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original do London contra a Índia do Rei com ...c5."
+    },
+    "fen": "rnbq1rk1/pp2ppbp/3p1np1/2p5/3P1B2/4PN1P/PPP1BPP1/RN1QK2R w KQ - 0 7",
+    "ladoAMover": "w"
+  },
+  {
+    "id": "lk-c5-02",
+    "abertura": "london-kid",
+    "variante": "lk-c5",
+    "dificuldade": 2,
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O 6. h3 c5 7. c3 Qb6",
+    "pergunta": "A dama preta mira b2, que ficou sem o bispo de c1. Como defender sem perder tempo?",
+    "objetivo": "Defender b2 de forma ativa.",
+    "respostas": [
+      {
+        "uci": "d1b3",
+        "tipo": "principal",
+        "explicacao": "Qb3 defende b2 e oferece a troca. Se ...Qxb3 axb3, a coluna a se abre para a torre branca e b2 deixa de ser problema.",
+        "permite": "...Nc6 Nbd2 e as brancas completam o desenvolvimento.",
+        "linha": [
+          "d1b3",
+          "b8c6",
+          "b1d2"
+        ]
+      },
+      {
+        "uci": "d1c1",
+        "tipo": "alternativa",
+        "explicacao": "Qc1 defende b2 pela diagonal e mantém as damas no tabuleiro.",
+        "permite": "...Nc6 O-O, com jogo equilibrado.",
+        "linha": [
+          "d1c1",
+          "b8c6",
+          "e1g1"
+        ]
+      }
+    ],
+    "comentarios": {
+      "b1d2": {
+        "tipo": "erro-tatico",
+        "explicacao": "Desenvolvimento automático: b2 fica sem nenhum defensor.",
+        "permite": "...Qxb2 — peão perdido e a dama preta dentro do campo branco.",
+        "linha": [
+          "b1d2",
+          "b6b2"
+        ]
+      },
+      "e1g1": {
+        "tipo": "erro-tatico",
+        "explicacao": "Rocar deixa b2 pendurado.",
+        "permite": "...Qxb2 — peão perdido.",
+        "linha": [
+          "e1g1",
+          "b6b2"
+        ]
+      },
+      "d1c2": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Qc2 defende b2, mas a dama fica na coluna c, que as pretas vão abrir com ...cxd4.",
+        "permite": "...cxd4 exd4 Nc6 e a coluna c é das pretas.",
+        "linha": [
+          "d1c2",
+          "c5d4",
+          "e3d4",
+          "b8c6"
+        ]
+      }
+    },
+    "dicas": [
+      "Conte os defensores de b2.",
+      "A dama branca pode defender b2 de duas casas.",
+      "Uma delas oferece a troca de damas."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original do London contra a Índia do Rei com ...c5 e ...Qb6."
+    },
+    "fen": "rnb2rk1/pp2ppbp/1q1p1np1/2p5/3P1B2/2P1PN1P/PP2BPP1/RN1QK2R w KQ - 1 8",
+    "ladoAMover": "w"
+  },
+  {
+    "id": "lk-n-01",
+    "abertura": "london-kid",
+    "variante": "lk-nh5",
+    "dificuldade": 2,
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 Nh5",
+    "pergunta": "O cavalo de h5 ataca o bispo de f4 e ele não tem h2. Qual recuo obriga as pretas a enfraquecer o próprio roque para ganhar o par de bispos?",
+    "objetivo": "Fazer o par de bispos custar caro para as pretas.",
+    "respostas": [
+      {
+        "uci": "f4g5",
+        "tipo": "principal",
+        "explicacao": "Bg5! Para pegar o bispo, as pretas precisam de ...h6 e ...g5 — dois lances que abrem o roque pequeno. Depois de Bg3 Nxg3 hxg3, a coluna h é das brancas.",
+        "permite": "...h6 Bh4 g5 Bg3 Nxg3 hxg3.",
+        "linha": [
+          "f4g5",
+          "h7h6",
+          "g5h4",
+          "g6g5",
+          "h4g3",
+          "h5g3",
+          "h2g3"
+        ]
+      }
+    ],
+    "comentarios": {
+      "f4g3": {
+        "tipo": "fora-do-objetivo",
+        "explicacao": "Bg3 entrega o par de bispos sem cobrar nada: as pretas não precisam enfraquecer o roque.",
+        "permite": "...Nxg3 hxg3 e as pretas rocam tranquilas.",
+        "linha": [
+          "f4g3",
+          "h5g3",
+          "h2g3"
+        ]
+      },
+      "f4e5": {
+        "tipo": "erro-tatico",
+        "explicacao": "Em e5 o bispo é tomado pelo peão de d6.",
+        "permite": "...dxe5 — uma peça a menos.",
+        "linha": [
+          "f4e5",
+          "d6e5"
+        ]
+      }
+    },
+    "dicas": [
+      "O bispo não pode ficar em f4 e não tem h2.",
+      "Procure uma casa que obrigue as pretas a mexer peões do roque.",
+      "O bispo pode ir a g5."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original do London contra a Índia do Rei com ...Nh5 (sem h3)."
+    },
+    "fen": "rnbqk2r/ppp1ppbp/3p2p1/7n/3P1B2/4PN2/PPP1BPPP/RN1QK2R w KQkq - 2 6",
+    "ladoAMover": "w"
+  },
+  {
+    "id": "lk-n-02",
+    "abertura": "london-kid",
+    "variante": "lk-nh5",
+    "dificuldade": 2,
+    "pgn": "1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 Nh5 6. Bg5 h6",
+    "pergunta": "O peão de h6 ataca o bispo. Para onde recuar, mantendo-o na diagonal d8–h4?",
+    "objetivo": "Manter o bispo ativo e forçar as pretas a jogar ...g5.",
+    "respostas": [
+      {
+        "uci": "g5h4",
+        "tipo": "principal",
+        "explicacao": "Bh4 mantém a pressão em e7 e d8. Para expulsar o bispo de novo, as pretas precisam de ...g5 — mais uma fraqueza no roque.",
+        "permite": "...g5 Bg3 Nxg3 hxg3, com a coluna h aberta.",
+        "linha": [
+          "g5h4",
+          "g6g5",
+          "h4g3",
+          "h5g3",
+          "h2g3"
+        ]
+      }
+    ],
+    "comentarios": {
+      "g5f4": {
+        "tipo": "erro-tatico",
+        "explicacao": "Voltar para f4 entrega o bispo para o cavalo de h5.",
+        "permite": "...Nxf4 exf4 — par de bispos para as pretas e peões dobrados para as brancas.",
+        "linha": [
+          "g5f4",
+          "h5f4",
+          "e3f4"
+        ]
+      },
+      "g5e7": {
+        "tipo": "erro-tatico",
+        "explicacao": "Bxe7 toma um peão, mas a dama recaptura: as brancas perdem a peça por um peão.",
+        "permite": "...Qxe7 — peça a menos.",
+        "linha": [
+          "g5e7",
+          "d8e7"
+        ]
+      }
+    },
+    "dicas": [
+      "O bispo está atacado pelo peão de h6.",
+      "Mantenha-o na mesma diagonal.",
+      "Recue para h4."
+    ],
+    "fonte": {
+      "tipo": "original",
+      "descricao": "Posição didática original do London contra a Índia do Rei com ...Nh5 e ...h6."
+    },
+    "fen": "rnbqk2r/ppp1ppb1/3p2pp/6Bn/3P4/4PN2/PPP1BPPP/RN1QK2R w KQkq - 0 7",
+    "ladoAMover": "w"
   }
 ]

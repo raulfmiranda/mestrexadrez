@@ -448,9 +448,11 @@ function Explicacao({ ex, onVerLinha }: { ex: Exercicio; onVerLinha: (fen: strin
           <p>{ex.explicacao}</p>
           <h3>Ligação com a abertura</h3>
           <p>{ex.ligacaoAbertura}</p>
-          <p className="pequeno">
-            Temas no Lichess: {ex.temasLichess.join(', ')} · rating do puzzle {ex.ratingLichess}
-          </p>
+          {ex.temasLichess && (
+            <p className="pequeno">
+              Temas no Lichess: {ex.temasLichess.join(', ')} · rating do puzzle {ex.ratingLichess}
+            </p>
+          )}
         </>
       )}
       <Fonte ex={ex} />
@@ -462,7 +464,7 @@ export function Fonte({ ex }: { ex: Exercicio }) {
   const f = ex.fonte;
   return (
     <p className="fonte">
-      <strong>{f.tipo === 'original' ? 'Posição didática original' : 'Extraído de partida real'}.</strong> {f.descricao}{' '}
+      <strong>{f.tipo === 'original' ? 'Posição didática original' : f.tipo === 'minha-partida' ? 'Da sua partida' : 'Extraído de partida real'}.</strong> {f.descricao}{' '}
       {f.puzzleUrl && (
         <>
           <a href={f.puzzleUrl} target="_blank" rel="noreferrer">

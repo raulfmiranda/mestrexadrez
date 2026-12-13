@@ -1,0 +1,1409 @@
+{
+  "descricao": "Analisei as suas partidas de Gambito da Dama, Caro-Kann e Eslava no Lichess e no Chess.com. Para cada uma, verifiquei onde você ou o adversário saíram da teoria das trilhas e o resultado. Com o Stockfish 17.1, encontrei os momentos em que alguém errou e havia um único lance que punia o erro. Os exercícios abaixo são essas posições, com explicações. Os números são das suas próprias partidas, não de estatísticas gerais.",
+  "analisadas": [
+    {
+      "plataforma": "Chess.com",
+      "total": 541,
+      "doRepertorio": 103
+    },
+    {
+      "plataforma": "Lichess",
+      "total": 282,
+      "doRepertorio": 114
+    }
+  ],
+  "achados": [
+    {
+      "abertura": "caro-kann",
+      "titulo": "Caro-Kann: o adversário quase sempre foge para 2.Nf3",
+      "placar": "29 partidas · 14 vitórias, 1 empate, 14 derrotas",
+      "texto": "É a jogada que você mais enfrenta, e o resultado fica no empate. Os erros que custaram partidas vieram depois, com o bispo de g4 solto (xeque de dama em a4) e o rei sem casa de fuga. Contra 3.e5, crave o cavalo de f3 com ...Bg4. Contra 3.Nc3, troque em e4. Se virar uma Variante das Trocas, pressione d4.",
+      "exercicios": [
+        "mp-ck-nf3-01",
+        "mp-ck-nf3-02",
+        "mp-ck-nf3-03",
+        "mp-tat-02",
+        "mp-tat-08",
+        "mp-tat-17",
+        "mp-tat-19",
+        "mp-tat-22"
+      ]
+    },
+    {
+      "abertura": "caro-kann",
+      "titulo": "Clássica com 4...Nf6 5.Ng5: o sacrifício em f7",
+      "placar": "3 partidas · 0 vitórias, 3 derrotas",
+      "texto": "Nas três partidas o cavalo de g5 terminou em f7. Duas vezes você ficou com a peça a mais e perdeu por causa do rei exposto. Expulse o cavalo com ...h6 antes que ele tenha apoio, e depois do sacrifício feche as linhas com ...e6.",
+      "exercicios": [
+        "mp-ck-ng5-01",
+        "mp-ck-ng5-02"
+      ]
+    },
+    {
+      "abertura": "caro-kann",
+      "titulo": "2.Bc4: jogo aberto e peças soltas",
+      "placar": "9 partidas · 4 vitórias, 1 empate, 4 derrotas",
+      "texto": "Contra 2.Bc4 você responde quase sempre com 4...e5, que abre o jogo com o rei ainda no centro. Nessas partidas, peças ficaram sem defesa dos dois lados, inclusive um bispo que você não capturou. Desenvolver com ...Nf6 e ...Nc6 primeiro deixa a partida mais calma.",
+      "exercicios": [
+        "mp-ck-bc4-01",
+        "mp-tat-03",
+        "mp-tat-04",
+        "mp-tat-06",
+        "mp-tat-07"
+      ]
+    },
+    {
+      "abertura": "caro-kann",
+      "titulo": "Avanço e Fantasia: o bispo de c8 e as peças agrupadas",
+      "placar": "Avanço com 3...c5: 6 partidas · 3 vitórias, 1 empate, 2 derrotas",
+      "texto": "Na Fantasia (3.f3), ...Bg4 perde o bispo porque o peão de f3 já saiu de lá. No Avanço com 3...c5, a dama em b6 e o bispo em c5 lado a lado são o alvo de um garfo de cavalo.",
+      "exercicios": [
+        "mp-tat-01",
+        "mp-tat-05"
+      ]
+    },
+    {
+      "abertura": "gambito-da-dama",
+      "titulo": "De pretas: 3...a6 e ...dxc4 deixam o rei para trás",
+      "placar": "3...a6: 9 partidas · 3 vitórias, 6 derrotas  |  3...Be7: 13 partidas · 10 vitórias, 3 derrotas",
+      "texto": "O motor aprova os lances de abertura da linha com ...a6, ...dxc4 e ...b5. As derrotas vieram depois: o rei ficou em e8, a casa c6 enfraqueceu e f7 virou alvo (Qxf7+ e Nxe6+). Com 3...Be7 e roque rápido, os seus resultados são bem melhores. Se for jogar ...a6, termine o desenvolvimento antes de ir atrás de peões.",
+      "exercicios": [
+        "mp-gdr-01",
+        "mp-gdr-02",
+        "mp-tat-09",
+        "mp-tat-10",
+        "mp-tat-18",
+        "mp-tat-13",
+        "mp-tat-16",
+        "mp-tat-20"
+      ]
+    },
+    {
+      "abertura": "gambito-da-dama",
+      "titulo": "De brancas: 2...Nf6 (Defesa Marshall) é o seu ponto fraco",
+      "placar": "9 partidas · 1 vitória, 1 empate, 7 derrotas",
+      "texto": "2...Nf6 não defende d5, e 3.cxd5 é o lance que pune isso. Você jogou 3.Nf3 ou 3.Nc3 e deixou as pretas transporem com conforto. Nas outras linhas do Gambito, o problema foram peças e damas sem defesa em posições abertas.",
+      "exercicios": [
+        "mp-gd-01",
+        "mp-gd-02",
+        "mp-gd-03",
+        "mp-tat-11",
+        "mp-tat-12",
+        "mp-tat-23"
+      ]
+    },
+    {
+      "abertura": "eslava-pretas",
+      "titulo": "Estruturas eslavas: mais difíceis para você de brancas",
+      "placar": "De brancas: 26 partidas · 9 vitórias, 2 empates, 15 derrotas  |  De pretas: 11 partidas · 7 vitórias, 4 derrotas",
+      "texto": "Com as pretas a Eslava vai bem. Com as brancas, contra ...c6 e ...d5, você perde mais do que ganha. Dois padrões apareceram: a dama em d3 na mesma coluna da dama preta e a bateria Qc7 + Bb8 contra h2. Do outro lado, ao comer material longe do rei, as pretas deixaram h7 sem defensores.",
+      "exercicios": [
+        "mp-tat-15",
+        "mp-tat-21",
+        "mp-tat-24",
+        "mp-tat-14"
+      ]
+    }
+  ],
+  "decisoes": [
+    {
+      "id": "mp-ck-ng5-01",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 2,
+      "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng5 h6 6. Nxf7 Kxf7 7. Nf3",
+      "pergunta": "Depois de 5.Ng5 h6, o adversário sacrificou em f7 (isso aconteceu em duas partidas suas). Você tem uma peça a mais, mas o rei está exposto. Qual lance protege o rei sem devolver material?",
+      "objetivo": "Fechar as linhas que levam ao seu rei (a diagonal a2–g8 e a casa e5) e só então desenvolver.",
+      "respostas": [
+        {
+          "uci": "e7e6",
+          "tipo": "principal",
+          "explicacao": "e6: fecha a diagonal a2–g8 (Bc4+ deixa de ser xeque perigoso), libera o bispo de f8 e prepara ...Bd6, ...Kg8 e ...Nbd7. Com o rei protegido, a peça a mais decide.",
+          "permite": "As brancas seguem com Bd3/Qe2 procurando abrir o jogo, mas não há mais xeques soltos.",
+          "linha": [
+            "e7e6",
+            "c1e3",
+            "b8d7",
+            "f1d3",
+            "f8d6"
+          ]
+        },
+        {
+          "uci": "c6c5",
+          "tipo": "alternativa",
+          "explicacao": "c5: ataca o centro na hora e responde a Bc4+ com ...e6, também fechando a diagonal.",
+          "permite": "O jogo abre, mas o seu rei já tem e6 como escudo.",
+          "linha": [
+            "c6c5",
+            "f1c4",
+            "e7e6"
+          ]
+        },
+        {
+          "uci": "c8f5",
+          "tipo": "alternativa",
+          "explicacao": "Bf5: desenvolve e vigia g6/h7; depois de Ne5+, ...Ke8 deixa o rei atrás dos peões. Foi o que você jogou numa das partidas — o problema veio depois, com ...Kg8 e ...Kh7, que o deixaram exposto.",
+          "permite": "Bc4 e g4 tentam manter a pressão; ...e6 fecha a diagonal.",
+          "linha": [
+            "c8f5",
+            "f3e5",
+            "f7e8"
+          ]
+        },
+        {
+          "uci": "c8e6",
+          "tipo": "alternativa",
+          "explicacao": "Be6: bloqueia a diagonal a2–g8 com uma peça e prepara ...c5.",
+          "permite": "O bispo em e6 pode virar alvo de Ng5+, mas h6 já vigia g5.",
+          "linha": [
+            "c8e6",
+            "f1d3",
+            "c6c5"
+          ]
+        },
+        {
+          "uci": "f7g8",
+          "tipo": "alternativa",
+          "explicacao": "Kg8: tira o rei da linha f e do xeque de Ne5; depois de Bc4+, ...Nd5 bloqueia.",
+          "permite": "A torre de h8 demora a entrar no jogo; ...e6, ...Kh7 e ...Bd6 resolvem depois.",
+          "linha": [
+            "f7g8",
+            "f1c4",
+            "f6d5"
+          ]
+        }
+      ],
+      "comentarios": {
+        "c8g4": {
+          "tipo": "erro-tatico",
+          "explicacao": "Bg4?? põe o bispo numa casa que o cavalo alcança com xeque. Depois de Ne5+ o rei precisa sair, e Nxg4 leva o bispo: o seu cavalo de f6 recaptura, mas a dama branca toma de volta (Qxg4). O bispo era atacado duas vezes e defendido uma só, e as brancas recuperam a peça sacrificada. Foi o que aconteceu numa das suas partidas.",
+          "permite": "Ne5+ e Nxg4: o xeque ganha o tempo de que as brancas precisavam.",
+          "linha": [
+            "c8g4",
+            "f3e5",
+            "f7e8",
+            "e5g4",
+            "f6g4",
+            "d1g4"
+          ]
+        }
+      },
+      "dicas": [
+        "Por qual diagonal as peças brancas querem dar xeque no seu rei?",
+        "Um peão de e6 fecha a diagonal a2–g8.",
+        "Jogue ...e6."
+      ],
+      "fen": "rnbq1b1r/pp2pkp1/2p2n1p/8/3P4/5N2/PPP2PPP/R1BQKB1R b KQ - 1 7",
+      "ladoAMover": "b",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 2 partida(s) suas (0 vitória(s), 0 empate(s), 2 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://www.chess.com/game/live/ef1096d8-3684-11f0-8a70-4464de01000f"
+      }
+    },
+    {
+      "id": "mp-ck-ng5-02",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 2,
+      "pgn": "1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng5 Bf5 6. N1f3 e6 7. Bd3",
+      "pergunta": "Com 4...Nf6 5.Ng5 o cavalo branco mira f7. Os bispos estão frente a frente em d3 e f5. Qual lance resolve o cavalo de g5 antes que ele vire um sacrifício?",
+      "objetivo": "Tirar o cavalo de g5 de perto de f7 (ou trocar o bispo de d3) antes de o adversário ter tempo para Nxf7.",
+      "respostas": [
+        {
+          "uci": "h7h6",
+          "tipo": "principal",
+          "explicacao": "h6: expulsa o cavalo de g5 agora, com ganho de tempo. Se Bxf5 exf5, a sua estrutura fica um pouco torta, mas sem nenhuma fraqueza em f7.",
+          "permite": "O cavalo volta para f3/h3 e você termina o desenvolvimento com ...Bd6 e ...O-O.",
+          "linha": [
+            "h7h6",
+            "d3f5",
+            "e6f5"
+          ]
+        },
+        {
+          "uci": "f5d3",
+          "tipo": "alternativa",
+          "explicacao": "Bxd3: troca o bispo antes que ele seja trocado em condições piores; depois ...Be7, ...O-O e o rei sai de perto de f7.",
+          "permite": "As brancas ficam com a dama ativa em d3, mas sem alvo direto.",
+          "linha": [
+            "f5d3",
+            "d1d3",
+            "f8e7"
+          ]
+        },
+        {
+          "uci": "f8d6",
+          "tipo": "alternativa",
+          "explicacao": "Bd6 e roque: o rei sai do centro e f7 passa a ser defendido pela torre.",
+          "permite": "Posição normal de Caro-Kann com desenvolvimento completo.",
+          "linha": [
+            "f8d6",
+            "e1g1",
+            "e8g8"
+          ]
+        },
+        {
+          "uci": "f8e7",
+          "tipo": "alternativa",
+          "explicacao": "Be7 e roque: mesmo plano, com o bispo mais defensivo.",
+          "permite": "Desenvolvimento normal; h6 continua disponível depois.",
+          "linha": [
+            "f8e7",
+            "e1g1",
+            "e8g8"
+          ]
+        }
+      ],
+      "comentarios": {
+        "f5g4": {
+          "tipo": "fora-do-objetivo",
+          "explicacao": "Bg4 evita a troca de bispos, mas não resolve o cavalo de g5 e põe o bispo longe da defesa. Numa partida sua veio Nxf7! logo em seguida, e o rei preto ficou exposto o resto da partida.",
+          "permite": "As brancas rocam e seguem mirando f7; h6 ainda era a solução.",
+          "linha": [
+            "f5g4",
+            "e1g1"
+          ]
+        },
+        "f5g6": {
+          "tipo": "erro-tatico",
+          "explicacao": "Bg6? permite Bxg6 hxg6 e os dois cavalos brancos chegam em f7/g6: Ne5 cria ameaças imediatas contra f7 e o roque fica difícil.",
+          "permite": "Ne5 com dois cavalos atacando f7.",
+          "linha": [
+            "f5g6",
+            "d3g6",
+            "h7g6",
+            "f3e5"
+          ]
+        }
+      },
+      "dicas": [
+        "Qual peça branca está mais perto do seu rei?",
+        "Um peão pode atacar o cavalo de g5 com ganho de tempo.",
+        "Jogue ...h6."
+      ],
+      "fen": "rn1qkb1r/pp3ppp/2p1pn2/5bN1/3P4/3B1N2/PPP2PPP/R1BQK2R b KQkq - 1 7",
+      "ladoAMover": "b",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 1 partida(s) suas (0 vitória(s), 0 empate(s), 1 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://lichess.org/game/4gZlO8eP"
+      }
+    },
+    {
+      "id": "mp-ck-nf3-01",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 1,
+      "pgn": "1. e4 c6 2. Nf3 d5 3. e5",
+      "pergunta": "Contra 2.Nf3 (o lance que você mais enfrenta na Caro-Kann: 29 partidas) as brancas avançaram 3.e5 sem ter jogado d4. Quem segura o peão de e5 agora?",
+      "objetivo": "Atacar o defensor do peão de e5 — o cavalo de f3 — e preparar ...c5 contra um centro sem d4.",
+      "respostas": [
+        {
+          "uci": "c8g4",
+          "tipo": "principal",
+          "explicacao": "Bg4: crava o cavalo de f3, o único defensor de e5 enquanto d4 não foi jogado. O bispo sai antes de ...e6 e pode ser trocado em f3, enfraquecendo o controle branco de e5 e d4.",
+          "permite": "As brancas desfazem a cravada com Be2 ou h3; você segue com ...e6, ...c5 e ...Nc6, atacando a base do centro.",
+          "linha": [
+            "c8g4",
+            "f1e2",
+            "e7e6"
+          ]
+        },
+        {
+          "uci": "c8f5",
+          "tipo": "alternativa",
+          "explicacao": "Bf5: o esquema da Variante do Avanço. Depois de d4 e ...e6 a posição vira uma Caro-Kann do Avanço normal, que você já conhece.",
+          "permite": "Transposição para a Variante do Avanço.",
+          "linha": [
+            "c8f5",
+            "d2d4",
+            "e7e6"
+          ]
+        }
+      ],
+      "comentarios": {
+        "e7e6": {
+          "tipo": "fora-do-objetivo",
+          "explicacao": "e6 é sólido, mas fecha o bispo de c8 antes de ele sair — o problema clássico que a Caro-Kann quer evitar.",
+          "permite": "Uma Francesa com o bispo de c8 preso.",
+          "linha": [
+            "e7e6",
+            "d2d4",
+            "c6c5"
+          ]
+        }
+      },
+      "dicas": [
+        "O peão de e5 está defendido por qual peça?",
+        "O seu bispo de c8 pode cravar essa peça.",
+        "Jogue ...Bg4."
+      ],
+      "fen": "rnbqkbnr/pp2pppp/2p5/3pP3/8/5N2/PPPP1PPP/RNBQKB1R b KQkq - 0 3",
+      "ladoAMover": "b",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 8 partida(s) suas (4 vitória(s), 1 empate(s), 3 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://www.chess.com/game/live/b0605af3-40dd-11f0-b08d-535a6d01000f"
+      }
+    },
+    {
+      "id": "mp-ck-nf3-02",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 1,
+      "pgn": "1. e4 c6 2. Nf3 d5 3. Nc3",
+      "pergunta": "2.Nf3 e 3.Nc3: a Variante dos Dois Cavalos. O peão de e4 está atacado por você e defendido pelo cavalo de c3. Qual é o jeito mais simples de jogar?",
+      "objetivo": "Trocar em e4 e desenvolver com tempo, como na Variante Clássica, ou cravar o cavalo de f3.",
+      "respostas": [
+        {
+          "uci": "d5e4",
+          "tipo": "principal",
+          "explicacao": "dxe4 seguido de ...Nf6 (ou ...Bf5): o mesmo método da Clássica — o seu peão de c6 dá a d5 e e4 um apoio sólido e as suas peças saem com tempo contra o cavalo de e4.",
+          "permite": "Nxf6+ com estrutura igual; ou Qe2, preparando roque grande.",
+          "linha": [
+            "d5e4",
+            "c3e4",
+            "g8f6"
+          ]
+        },
+        {
+          "uci": "c8g4",
+          "tipo": "alternativa",
+          "explicacao": "Bg4: a ideia mais ambiciosa — crava o cavalo e, se h3, troca em f3 e joga ...e6, ...Nf6 com um centro sólido.",
+          "permite": "As brancas ficam com o par de bispos, mas sem d4 o centro delas é flexível demais para ser perigoso.",
+          "linha": [
+            "c8g4",
+            "h2h3",
+            "g4f3"
+          ]
+        }
+      ],
+      "comentarios": {
+        "d5d4": {
+          "tipo": "fora-do-objetivo",
+          "explicacao": "d4 fecha o centro cedo: o peão avançado vira alvo de Ne2 e c3, e o seu desenvolvimento atrasa.",
+          "permite": "As brancas atacam d4 com c3 e o jogo abre a favor de quem está mais desenvolvido.",
+          "linha": [
+            "d5d4",
+            "c3e2",
+            "c6c5",
+            "c2c3"
+          ]
+        }
+      },
+      "dicas": [
+        "O seu peão de d5 pode trocar em e4.",
+        "Depois da troca, qual cavalo seu ataca o cavalo de e4?",
+        "Jogue ...dxe4."
+      ],
+      "fen": "rnbqkbnr/pp2pppp/2p5/3p4/4P3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 1 3",
+      "ladoAMover": "b",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 3 partida(s) suas (2 vitória(s), 0 empate(s), 1 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://www.chess.com/game/daily/9149499c-dbfe-11ef-8157-bd8daf01000b"
+      }
+    },
+    {
+      "id": "mp-ck-nf3-03",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 1,
+      "pgn": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4",
+      "pergunta": "Por outra ordem de lances, a partida virou uma Variante das Trocas (foi assim em 7 partidas suas). Qual é o desenvolvimento típico agora?",
+      "objetivo": "Desenvolver os cavalos para c6 e f6, pressionando d4, e só depois decidir onde vai o bispo de c8.",
+      "respostas": [
+        {
+          "uci": "b8c6",
+          "tipo": "principal",
+          "explicacao": "Nc6: pressiona d4 e mantém aberta a escolha do bispo (...Bg4 cravando o cavalo, ou ...Bf5).",
+          "permite": "Bd3/c3 e uma posição simétrica em que o plano preto é ...Bg4, ...e6 e ataque de minoria com ...b5–b4.",
+          "linha": [
+            "b8c6",
+            "c2c3",
+            "g8f6"
+          ]
+        },
+        {
+          "uci": "g8f6",
+          "tipo": "alternativa",
+          "explicacao": "Nf6: a mesma ideia na outra ordem.",
+          "permite": "Mesmo tipo de posição.",
+          "linha": [
+            "g8f6",
+            "c2c3",
+            "b8c6"
+          ]
+        },
+        {
+          "uci": "c8g4",
+          "tipo": "alternativa",
+          "explicacao": "Bg4: crava logo o cavalo que defende d4.",
+          "permite": "Depois de h3 Bxf3 Qxf3 você fica sem o par de bispos, mas com desenvolvimento rápido.",
+          "linha": [
+            "c8g4",
+            "h2h3",
+            "g4f3"
+          ]
+        }
+      ],
+      "comentarios": {},
+      "dicas": [
+        "Que peão branco é o alvo natural nesta estrutura?",
+        "Os dois cavalos pretos podem pressioná-lo.",
+        "Jogue ...Nc6 ou ...Nf6."
+      ],
+      "fen": "rnbqkbnr/pp2pppp/8/3p4/3P4/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 4",
+      "ladoAMover": "b",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 7 partida(s) suas (3 vitória(s), 0 empate(s), 4 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://lichess.org/game/6lhaxpyl"
+      }
+    },
+    {
+      "id": "mp-ck-bc4-01",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 2,
+      "pgn": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb3",
+      "pergunta": "Contra 2.Bc4 (9 partidas suas) você costuma jogar 4...e5. Ela é jogável, mas o motor prefere outro plano. Qual lance desenvolve sem criar alvos?",
+      "objetivo": "Aproveitar o centro de peões (d5) e desenvolver as peças antes de abrir o jogo com o rei ainda em e8.",
+      "respostas": [
+        {
+          "uci": "g8f6",
+          "tipo": "principal",
+          "explicacao": "Nf6: desenvolve, protege d5 e h7, e deixa o bispo de b3 mordendo um peão bem defendido.",
+          "permite": "d4 com uma posição de Variante das Trocas em que o bispo branco de b3 não tem muito o que fazer.",
+          "linha": [
+            "g8f6",
+            "d2d4",
+            "b8c6"
+          ]
+        },
+        {
+          "uci": "b8c6",
+          "tipo": "alternativa",
+          "explicacao": "Nc6: pressiona d4/e5 e prepara ...Bf5.",
+          "permite": "Desenvolvimento normal; ...Nf6 e ...e6 vêm depois.",
+          "linha": [
+            "b8c6",
+            "d2d4",
+            "c8f5"
+          ]
+        },
+        {
+          "uci": "c8f5",
+          "tipo": "alternativa",
+          "explicacao": "Bf5: tira o bispo antes de ...e6, como na Caro-Kann normal.",
+          "permite": "Uma estrutura sólida com todas as peças fora.",
+          "linha": [
+            "c8f5",
+            "d2d4",
+            "e7e6"
+          ]
+        }
+      ],
+      "comentarios": {
+        "e7e5": {
+          "tipo": "fora-do-objetivo",
+          "explicacao": "e5 é jogável (você venceu 4 das 7 partidas com ela), mas abre o jogo com o rei no centro: depois de d4 exd4 Qxd4 a dama branca ataca d5 com ganho de tempo e o seu peão de d5 fica isolado.",
+          "permite": "Qxd4 e pressão em d5, mirado também pelo bispo de b3.",
+          "linha": [
+            "e7e5",
+            "d2d4",
+            "e5d4",
+            "d1d4",
+            "g8f6"
+          ]
+        }
+      },
+      "dicas": [
+        "O bispo de b3 mira d5 e f7.",
+        "Uma peça pode defender d5 e se desenvolver ao mesmo tempo.",
+        "Jogue ...Nf6."
+      ],
+      "fen": "rnbqkbnr/pp2pppp/8/3p4/8/1B6/PPPP1PPP/RNBQK1NR b KQkq - 1 4",
+      "ladoAMover": "b",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 8 partida(s) suas (4 vitória(s), 1 empate(s), 3 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://www.chess.com/game/live/f4574f3c-3ccd-11f0-b29e-68510701000f"
+      }
+    },
+    {
+      "id": "mp-gdr-01",
+      "abertura": "gambito-da-dama",
+      "variante": "gdr-pretas",
+      "dificuldade": 2,
+      "pgn": "1. d4 d5 2. c4 e6 3. Nc3 a6 4. Nf3 dxc4 5. e4 b5 6. a4",
+      "pergunta": "Na sua linha com 3...a6 e 4...dxc4, o 5...b5 segura o peão. Agora as brancas atacam b5 com a4. Como manter o peão a mais sem abrir a coluna a?",
+      "objetivo": "Manter o peão de c4 com ...b4 (ganhando tempo no cavalo) ou com ...Bb7 (contra-atacando e4), sem devolver material.",
+      "respostas": [
+        {
+          "uci": "b5b4",
+          "tipo": "principal",
+          "explicacao": "b4: avança com ganho de tempo no cavalo de c3. O peão de c4 continua protegido indiretamente e a coluna a fica fechada.",
+          "permite": "O cavalo volta para e2/a2/b1; você segue com ...Nc6, ...Bb7 e ...Nf6 contra e4.",
+          "linha": [
+            "b5b4",
+            "c3e2",
+            "b8c6"
+          ]
+        },
+        {
+          "uci": "c8b7",
+          "tipo": "alternativa",
+          "explicacao": "Bb7: contra-ataque — se as brancas trocarem tudo na coluna a e tomarem b5, o seu bispo toma e4 e o material se equilibra com peças ativas.",
+          "permite": "Uma posição aberta e equilibrada.",
+          "linha": [
+            "c8b7",
+            "a4b5",
+            "a6b5",
+            "a1a8",
+            "b7a8",
+            "c3b5",
+            "a8e4"
+          ]
+        }
+      ],
+      "comentarios": {
+        "c7c6": {
+          "tipo": "fora-do-objetivo",
+          "explicacao": "c6 parece defender b5, mas depois de axb5 cxb5 Nxb5! o peão cai, a coluna a abre e a torre de a8 fica atacada. Você devolve o material e fica atrasado.",
+          "permite": "Nxb5 e as brancas recuperam o peão com peças ativas.",
+          "linha": [
+            "c7c6",
+            "a4b5",
+            "c6b5",
+            "c3b5",
+            "a6b5",
+            "a1a8"
+          ]
+        }
+      },
+      "dicas": [
+        "O cavalo de c3 está numa casa que um peão seu pode atacar.",
+        "Avançar o peão de b5 fecha a coluna a.",
+        "Jogue ...b4."
+      ],
+      "fen": "rnbqkbnr/2p2ppp/p3p3/1p6/P1pPP3/2N2N2/1P3PPP/R1BQKB1R b KQkq - 0 6",
+      "ladoAMover": "b",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 4 partida(s) suas (1 vitória(s), 0 empate(s), 3 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://www.chess.com/game/live/e7bdca79-edc1-11ee-b95b-6cfe544c0428"
+      }
+    },
+    {
+      "id": "mp-gdr-02",
+      "abertura": "gambito-da-dama",
+      "variante": "gdr-pretas",
+      "dificuldade": 2,
+      "pgn": "1. d4 d5 2. c4 e6 3. Nc3 a6 4. Nf3 dxc4 5. e4 b5 6. a4 b4 7. Na2",
+      "pergunta": "O cavalo foi para a2 e as brancas querem recuperar c4 com Bxc4. Qual lance faz o peão de e4 pagar por isso?",
+      "objetivo": "Criar contra-ataque em e4 antes que as brancas terminem o desenvolvimento.",
+      "respostas": [
+        {
+          "uci": "c8b7",
+          "tipo": "principal",
+          "explicacao": "Bb7: o bispo ataca e4, que perdeu o defensor (o cavalo foi para a2). Se Bxc4, ...Bxe4 recupera o peão e você sai com o par de bispos ativo.",
+          "permite": "As brancas podem defender com Bd3/Qe2, mas aí c4 continua seu.",
+          "linha": [
+            "c8b7",
+            "f1c4",
+            "b7e4"
+          ]
+        },
+        {
+          "uci": "g8f6",
+          "tipo": "alternativa",
+          "explicacao": "Nf6: também ataca e4; depois de e5 o cavalo se instala em d5.",
+          "permite": "Uma estrutura tipo Francesa em que o seu cavalo de d5 é forte.",
+          "linha": [
+            "g8f6",
+            "e4e5",
+            "f6d5"
+          ]
+        },
+        {
+          "uci": "c7c5",
+          "tipo": "alternativa",
+          "explicacao": "c5: ataca d4 imediatamente.",
+          "permite": "O centro branco é atacado antes que as brancas roquem.",
+          "linha": [
+            "c7c5",
+            "f1c4",
+            "b8c6"
+          ]
+        }
+      ],
+      "comentarios": {},
+      "dicas": [
+        "Qual peão branco ficou sem defesa quando o cavalo foi para a2?",
+        "O seu bispo de c8 pode mirar esse peão pela grande diagonal.",
+        "Jogue ...Bb7."
+      ],
+      "fen": "rnbqkbnr/2p2ppp/p3p3/8/PppPP3/5N2/NP3PPP/R1BQKB1R b KQkq - 1 7",
+      "ladoAMover": "b",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 1 partida(s) suas (0 vitória(s), 0 empate(s), 1 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://www.chess.com/game/live/e7bdca79-edc1-11ee-b95b-6cfe544c0428"
+      }
+    },
+    {
+      "id": "mp-gd-01",
+      "abertura": "gambito-da-dama",
+      "variante": "gd-outras",
+      "dificuldade": 1,
+      "pgn": "1. d4 d5 2. c4 Nf6",
+      "pergunta": "2...Nf6 (Defesa Marshall) apareceu em 9 partidas suas e você venceu só uma. O cavalo não defende d5. Qual lance aproveita isso?",
+      "objetivo": "Trocar em d5: o cavalo preto vai ter de recapturar e será atacado por e4 ou Nc3 com ganho de tempo.",
+      "respostas": [
+        {
+          "uci": "c4d5",
+          "tipo": "principal",
+          "explicacao": "cxd5: as pretas não podem recapturar com peão. Se ...Nxd5, o cavalo fica exposto no centro e você ganha tempo com e4 ou Nf3/Nc3; se ...Qxd5, Nc3 ataca a dama.",
+          "permite": "Um centro de peões só seu (d4 contra nada) e desenvolvimento rápido.",
+          "linha": [
+            "c4d5",
+            "f6d5",
+            "g1f3"
+          ]
+        },
+        {
+          "uci": "g1f3",
+          "tipo": "alternativa",
+          "explicacao": "Nf3: desenvolvimento normal, mas deixa as pretas tomarem c4 e transpor para um Gambito Aceito.",
+          "permite": "Um Gambito Aceito tranquilo; a chance de punir 2...Nf6 passou.",
+          "linha": [
+            "g1f3",
+            "d5c4",
+            "e2e3"
+          ]
+        },
+        {
+          "uci": "b1c3",
+          "tipo": "alternativa",
+          "explicacao": "Nc3: também normal, mas permite ...dxc4 ou ...Bf5 (o que aconteceu em partidas suas) com jogo fácil para as pretas.",
+          "permite": "As pretas desenvolvem o bispo antes de ...e6.",
+          "linha": [
+            "b1c3",
+            "d5c4",
+            "e2e3"
+          ]
+        }
+      ],
+      "comentarios": {},
+      "dicas": [
+        "O peão de d5 está defendido por qual peão?",
+        "Nenhum! Você pode trocá-lo.",
+        "Jogue cxd5."
+      ],
+      "fen": "rnbqkb1r/ppp1pppp/5n2/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 1 3",
+      "ladoAMover": "w",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 9 partida(s) suas (1 vitória(s), 1 empate(s), 7 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://www.chess.com/game/live/0f190611-4a2c-11f0-8c76-8f22aa01000f"
+      }
+    },
+    {
+      "id": "mp-gd-02",
+      "abertura": "gambito-da-dama",
+      "variante": "gd-outras",
+      "dificuldade": 2,
+      "pgn": "1. d4 d5 2. c4 Nf6 3. cxd5 Nxd5",
+      "pergunta": "O cavalo preto recapturou em d5. Qual lance desenvolve e mantém a vantagem do centro?",
+      "objetivo": "Desenvolver com tempo, sem pressa de avançar e4 se ele não ganha nada.",
+      "respostas": [
+        {
+          "uci": "g1f3",
+          "tipo": "principal",
+          "explicacao": "Nf3: desenvolve, controla e5 e prepara e4 no momento certo. O motor prefere este lance calmo.",
+          "permite": "Se ...Bf5, Nbd2 prepara e4 com tempo no bispo e no cavalo.",
+          "linha": [
+            "g1f3",
+            "c8f5",
+            "b1d2"
+          ]
+        },
+        {
+          "uci": "e2e4",
+          "tipo": "alternativa",
+          "explicacao": "e4: ocupa o centro com tempo no cavalo. Também bom, mas o centro avançado precisa ser defendido — numa partida sua, depois de ...Nb6, ele virou alvo.",
+          "permite": "O cavalo vai a f6 ou b6 e as pretas atacam e4/d4 com ...e5 ou ...c5.",
+          "linha": [
+            "e2e4",
+            "d5f6",
+            "f1d3"
+          ]
+        }
+      ],
+      "comentarios": {},
+      "dicas": [
+        "Desenvolva uma peça que ajude a preparar e4.",
+        "O cavalo do rei é a peça mais útil agora.",
+        "Jogue Nf3."
+      ],
+      "fen": "rnbqkb1r/ppp1pppp/8/3n4/3P4/8/PP2PPPP/RNBQKBNR w KQkq - 0 4",
+      "ladoAMover": "w",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 1 partida(s) suas (0 vitória(s), 0 empate(s), 1 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://lichess.org/game/SIaNzNXs"
+      }
+    },
+    {
+      "id": "mp-gd-03",
+      "abertura": "gambito-da-dama",
+      "variante": "gd-outras",
+      "dificuldade": 1,
+      "pgn": "1. d4 d5 2. c4 Nf6 3. cxd5 Qxd5",
+      "pergunta": "As pretas recapturaram com a dama. Qual lance ganha tempo?",
+      "objetivo": "Desenvolver atacando a dama exposta no centro.",
+      "respostas": [
+        {
+          "uci": "b1c3",
+          "tipo": "principal",
+          "explicacao": "Nc3: desenvolve atacando a dama, que precisa gastar outro lance. Você fica com dois lances de desenvolvimento a mais.",
+          "permite": "A dama recua (Qd8/Qa5) e você segue com Nf3, e4 e Bc4.",
+          "linha": [
+            "b1c3",
+            "d5d8",
+            "g1f3"
+          ]
+        }
+      ],
+      "comentarios": {},
+      "dicas": [
+        "A dama preta está no centro do tabuleiro.",
+        "Qual peça sua pode se desenvolver atacando-a?",
+        "Jogue Nc3."
+      ],
+      "fen": "rnb1kb1r/ppp1pppp/5n2/3q4/3P4/8/PP2PPPP/RNBQKBNR w KQkq - 0 4",
+      "ladoAMover": "w",
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Posição que apareceu em 2 partida(s) suas (1 vitória(s), 1 empate(s), 0 derrota(s)). Lances conferidos com o Stockfish 17.1.",
+        "partidaUrl": "https://lichess.org/game/XxPRzAIr"
+      }
+    }
+  ],
+  "taticas": [
+    {
+      "id": "mp-tat-01",
+      "abertura": "caro-kann",
+      "variante": "ck-fantasia",
+      "dificuldade": 1,
+      "pergunta": "Variante Fantasia (3.f3): depois de 3...dxe4 4.fxe4 as pretas jogaram 4...Bg4. O que as brancas ganham?",
+      "pgn": "1. e4 c6 2. d4 d5 3. f3 dxe4 4. fxe4 Bg4",
+      "fen": "rn1qkbnr/pp2pppp/2p5/8/3PP1b1/8/PPP3PP/RNBQKBNR w KQkq - 1 5",
+      "ladoAMover": "w",
+      "solucao": [
+        "d1g4"
+      ],
+      "motivo": "Peça sem defesa",
+      "explicacao": "Qxg4: o bispo de g4 não tem nenhum defensor, e a diagonal d1–h5 da dama branca ficou aberta quando o peão de f3 tomou em e4.",
+      "ligacaoAbertura": "Na Fantasia o peão de f3 sai de f3. Por isso ...Bg4, que funciona contra Nf3 ou f3 (cravando ou atacando algo), aqui só entrega o bispo. Contra 3.f3 os planos seguros são 3...e6, 3...g6 ou a troca em e4 seguida de ...e5 ou ...Nf6.",
+      "dicas": [
+        "Qual peça preta está sem defensor?",
+        "A dama branca tem a diagonal d1–h5 livre."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Lichess (2024.09.21, de pretas, derrota). No lance 5, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 3.8 peões, o segundo 0.7 peões.",
+        "partidaUrl": "https://lichess.org/game/PTZ9o0Eo#8"
+      }
+    },
+    {
+      "id": "mp-tat-02",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 1,
+      "pergunta": "2.Nf3 e 4.c4: as pretas cravaram o cavalo com ...Bg4, as brancas trocaram em d5 e deram xeque com Qa4+. As pretas bloquearam com ...Nc6. E agora?",
+      "pgn": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. c4 Bg4 5. cxd5 Qxd5 6. Qa4+ Nc6",
+      "fen": "r3kbnr/pp2pppp/2n5/3q4/Q5b1/5N2/PP1P1PPP/RNB1KB1R w KQkq - 2 7",
+      "ladoAMover": "w",
+      "solucao": [
+        "a4g4"
+      ],
+      "motivo": "Xeque com ataque duplo",
+      "explicacao": "Qxg4: o xeque Qa4+ fez duas coisas ao mesmo tempo: obrigou um bloqueio e levou a dama para a quarta fileira, de onde ela enxerga o bispo de g4, que não tinha nenhum defensor. O bloqueio com ...Nc6 não resolveu isso.",
+      "ligacaoAbertura": "Quando o seu bispo sai cedo para g4, confira sempre se a dama branca pode dar um xeque (Qa4+ ou Qb3) que também ataque g4. Contra Qa4+, bloquear com ...Qd7 cobre o xeque e defende o bispo ao mesmo tempo.",
+      "dicas": [
+        "Em que fileira está a dama branca?",
+        "Siga a quarta fileira até o lado do rei."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Lichess (2026.05.27, de pretas, vitória). No lance 7, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 4.1 peões, o segundo -0.1 peões.",
+        "partidaUrl": "https://lichess.org/game/sXIMC5yj#12"
+      }
+    },
+    {
+      "id": "mp-tat-03",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 1,
+      "pergunta": "Contra 2.Bc4 a partida abriu cedo. O cavalo preto acabou de comer o peão de b2. Qual é a resposta?",
+      "pgn": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb3 e5 5. d4 Nc6 6. dxe5 Nxe5 7. Bf4 Nc4 8. Qd4 Be6 9. Nd2 Nxb2",
+      "fen": "r2qkbnr/pp3ppp/4b3/3p4/3Q1B2/1B6/PnPN1PPP/R3K1NR w KQkq - 0 10",
+      "ladoAMover": "w",
+      "solucao": [
+        "d4b2"
+      ],
+      "motivo": "Contagem de atacantes e defensores",
+      "explicacao": "Qxb2: o cavalo entrou em b2 sem nenhum apoio, e a dama de d4 vigiava essa casa. Uma peça a mais para as brancas.",
+      "ligacaoAbertura": "Depois de 4...e5 contra 2.Bc4 o jogo abre e as peças ficam soltas dos dois lados. Antes de capturar um peão no flanco, conte: quem ataca a casa de destino e quem a defende?",
+      "dicas": [
+        "Quantas peças brancas atacam b2?",
+        "A dama de d4 tem a grande diagonal livre."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.06.04, de pretas, vitória). No lance 10, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 3.5 peões, o segundo 1.8 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/a90aad01-40db-11f0-a605-cc210b01000f"
+      }
+    },
+    {
+      "id": "mp-tat-04",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 2,
+      "pergunta": "O cavalo branco acabou de sair de c3 para e2, e as pretas rocaram. Qual peça preta ficou sem defesa por causa daquele lance do cavalo?",
+      "pgn": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb3 e5 5. d4 e4 6. Nc3 Be6 7. Nge2 Bb4 8. Bd2 Nf6 9. Nf4 Bg4 10. Nce2 O-O",
+      "fen": "rn1q1rk1/pp3ppp/5n2/3p4/1b1PpNb1/1B6/PPPBNPPP/R2QK2R w KQ - 10 11",
+      "ladoAMover": "w",
+      "solucao": [
+        "d2b4"
+      ],
+      "motivo": "Ataque descoberto",
+      "explicacao": "Bxb4: enquanto o cavalo estava em c3, ele bloqueava a diagonal d2–b4. Quando foi para e2 a diagonal abriu, e o bispo preto de b4, sem defensor, ficou atacado pelo bispo de d2. O roque não resolveu esse problema.",
+      "ligacaoAbertura": "Com ...Bb4 cravando um cavalo em c3, lembre que a cravada some no momento em que o cavalo se mexe. Mantenha o bispo defendido (…a5, …Nc6) ou troque em c3/d2 a tempo.",
+      "dicas": [
+        "O que mudou quando o cavalo saiu de c3?",
+        "Olhe a diagonal entre d2 e b4."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.05.29, de pretas, derrota). No lance 11, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 3.6 peões, o segundo 1.1 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/f4574f3c-3ccd-11f0-b29e-68510701000f"
+      }
+    },
+    {
+      "id": "mp-tat-05",
+      "abertura": "caro-kann",
+      "variante": "ck-avanco",
+      "dificuldade": 2,
+      "pergunta": "Variante do Avanço com 3...c5: as pretas ganharam o peão de d4, e a dama de b6 e o bispo de c5 ficaram lado a lado. Que lance do cavalo branco aproveita?",
+      "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bg4 6. Be2 Bxf3 7. Bxf3 cxd4 8. cxd4 Qb6 9. Bxd5 Nxd4 10. O-O e6 11. Be4 Ne7 12. Nc3 Nec6 13. Be3 Bc5",
+      "fen": "r3k2r/pp3ppp/1qn1p3/2b1P3/3nB3/2N1B3/PP3PPP/R2Q1RK1 w kq - 6 14",
+      "ladoAMover": "w",
+      "solucao": [
+        "c3a4"
+      ],
+      "motivo": "Garfo",
+      "explicacao": "Na4: o cavalo ataca a dama de b6 e o bispo de c5 ao mesmo tempo. A dama precisa fugir e o bispo cai (ou as pretas perdem material para salvá-lo).",
+      "ligacaoAbertura": "No Avanço com 3...c5 as peças pretas vão para b6, c5 e d4, perto umas das outras e perto dos cavalos brancos. Casas como a4 e b5 viram trampolim para garfos; antes de ...Bc5, veja se Na4 incomoda.",
+      "dicas": [
+        "Que duas peças pretas estão a um salto de cavalo de distância da mesma casa?",
+        "A casa é a4."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Lichess (2026.09.23, de pretas, vitória). No lance 14, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 4.5 peões, o segundo 2.7 peões.",
+        "partidaUrl": "https://lichess.org/game/uy89QkIt#26"
+      }
+    },
+    {
+      "id": "mp-tat-06",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 1,
+      "pergunta": "Contra 2.Bc4, a torre preta foi buscar o peão de g2 e as pretas acabaram de rocar grande. O que as brancas tomam?",
+      "pgn": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb3 e5 5. Qf3 Nf6 6. Nc3 Bg4 7. Qg3 Nc6 8. h3 Bh5 9. d3 Bb4 10. Qxg7 Rg8 11. Qh6 Rxg2 12. Bd2 Qe7 13. Nxd5 Bxd2+ 14. Qxd2 Nxd5 15. Bxd5 O-O-O",
+      "fen": "2kr4/pp2qp1p/2n5/3Bp2b/8/3P3P/PPPQ1Pr1/R3K1NR w KQ - 1 16",
+      "ladoAMover": "w",
+      "solucao": [
+        "d5g2"
+      ],
+      "motivo": "Peça sem defesa na grande diagonal",
+      "explicacao": "Bxg2: o bispo de d5 está na grande diagonal a8–h1 e a torre de g2 não tem defensor. Ela caiu porque ninguém a protegia depois do roque.",
+      "ligacaoAbertura": "Nas linhas de 2.Bc4 o bispo branco mira d5/f7 e, depois de trocas no centro, a grande diagonal. Uma torre que vai buscar peões em g2 precisa de proteção ou de uma rota de volta.",
+      "dicas": [
+        "Siga a diagonal do bispo de d5.",
+        "Que peça preta está sozinha no fim dela?"
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Lichess (2026.02.03, de pretas, derrota). No lance 16, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 4.0 peões, o segundo -0.4 peões.",
+        "partidaUrl": "https://lichess.org/game/exPGWjy4#30"
+      }
+    },
+    {
+      "id": "mp-tat-07",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 1,
+      "pergunta": "As damas foram trocadas e o bispo branco ficou em d5. As brancas acabaram de jogar Ne2. Qual é a captura que você não viu na partida?",
+      "pgn": "1. e4 c6 2. Bc4 d5 3. exd5 cxd5 4. Bb3 e5 5. d4 Nc6 6. dxe5 Nxe5 7. Qxd5 Qxd5 8. Bxd5 Nf6 9. Nc3 Bb4 10. Ne2",
+      "fen": "r1b1k2r/pp3ppp/5n2/3Bn3/1b6/2N5/PPP1NPPP/R1B1K2R b KQkq - 4 10",
+      "ladoAMover": "b",
+      "solucao": [
+        "f6d5"
+      ],
+      "motivo": "Peça sem defesa",
+      "explicacao": "Nxd5: depois da troca de damas, o bispo de d5 só era defendido pelo cavalo de c3, e esse cavalo está cravado pelo seu bispo de b4 contra o rei. Na prática, a peça estava sem defesa. Na partida você rocou e deixou o bispo escapar.",
+      "ligacaoAbertura": "Contra 2.Bc4 com 4...e5, a troca de damas em d5 deixa o bispo branco no centro. Depois de cada troca, faça a pergunta: o que ficou sem proteção?",
+      "dicas": [
+        "Que peça branca está mais avançada?",
+        "O cavalo que a defende pode mesmo se mexer?"
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.07.09, de pretas, derrota). No lance 10, você não encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 3.6 peões, o segundo -0.8 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/5b540197-5d0f-11f0-9740-f690a301000f"
+      }
+    },
+    {
+      "id": "mp-tat-08",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 2,
+      "pergunta": "Contra 2.Nf3 a partida virou uma Variante das Trocas. O bispo branco acabou de ir de e3 para g5. O que ele deixou para trás?",
+      "pgn": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Nc6 5. Nc3 Bg4 6. Be3 e6 7. Be2 Nf6 8. h3 Bh5 9. Ne5 Bxe2 10. Qxe2 Bd6 11. Bg5",
+      "fen": "r2qk2r/pp3ppp/2nbpn2/3pN1B1/3P4/2N4P/PPP1QPP1/R3K2R b KQkq - 2 11",
+      "ladoAMover": "b",
+      "solucao": [
+        "c6d4"
+      ],
+      "motivo": "Defensor desviado",
+      "explicacao": "Nxd4: o bispo de e3 era o único defensor de d4. Com ele em g5, o cavalo toma o peão atacando a dama de e2, e o cavalo branco de e5 fica pendurado contra o seu bispo de d6.",
+      "ligacaoAbertura": "Na estrutura das Trocas o peão de d4 é o alvo do seu cavalo de c6. Sempre que uma peça branca que defende d4 se mexe (bispo de e3, cavalo de f3), confira se ...Nxd4 funciona.",
+      "dicas": [
+        "Quem defendia o peão de d4 antes do último lance?",
+        "O seu cavalo de c6 ataca d4."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Lichess (2026.01.28, de pretas, vitória). No lance 11, você não encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 2.9 peões, o segundo 0.2 peões.",
+        "partidaUrl": "https://lichess.org/game/c0A3zoH6#21"
+      }
+    },
+    {
+      "id": "mp-tat-09",
+      "abertura": "gambito-da-dama",
+      "variante": "gdr-pretas",
+      "dificuldade": 2,
+      "pergunta": "Na sua linha com 3...a6, as pretas jogaram 9...Nbd7. Qual lance do cavalo de e5 ganha material?",
+      "pgn": "1. d4 d5 2. c4 e6 3. Nc3 a6 4. e4 dxc4 5. Bxc4 b5 6. Bb3 Bb4 7. Nf3 h6 8. Ne5 Nf6 9. Qf3 Nbd7",
+      "fen": "r1bqk2r/2pn1pp1/p3pn1p/1p2N3/1b1PP3/1BN2Q2/PP3PPP/R1B1K2R w KQkq - 4 10",
+      "ladoAMover": "w",
+      "solucao": [
+        "e5c6",
+        "c8b7",
+        "c6d8"
+      ],
+      "motivo": "Garfo",
+      "explicacao": "Nc6: o cavalo ataca a dama de d8 e o bispo de b4 ao mesmo tempo. A casa c6 ficou sem controle quando o cavalo de b8 foi para d7.",
+      "ligacaoAbertura": "Com ...a6 e ...b5 a casa c6 fica fraca (o peão de b7 já não a defende). Um cavalo branco em e5 olha justamente para c6. Antes de tirar o cavalo de b8, jogue ...Bb7 ou ...c6.",
+      "dicas": [
+        "Que casa ficou fraca com ...a6, ...b5 e ...Nbd7?",
+        "O cavalo de e5 chega lá com dois ataques."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Lichess (2025.05.01, de pretas, derrota). No lance 10, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 4.3 peões, o segundo 1.3 peões.",
+        "partidaUrl": "https://lichess.org/game/yFYms3bF#18"
+      }
+    },
+    {
+      "id": "mp-tat-10",
+      "abertura": "gambito-da-dama",
+      "variante": "gdr-pretas",
+      "dificuldade": 3,
+      "pergunta": "Linha de 3...a6 e 4...dxc4: as pretas têm peões a mais, mas o rei ficou em e8 e o bispo foi para b4. Como as brancas ganham a dama?",
+      "pgn": "1. d4 d5 2. c4 e6 3. Nc3 a6 4. Nf3 dxc4 5. e4 b5 6. a4 b4 7. Nb1 Bb7 8. Nbd2 c3 9. bxc3 bxc3 10. Nb3 Bxe4 11. Qe2 Qd5 12. Ng5 Qxb3 13. Qxe4 Qd5 14. Qf3 Bb4",
+      "fen": "rn2k1nr/2p2ppp/p3p3/3q2N1/Pb1P4/2p2Q2/5PPP/R1B1KB1R w KQkq - 3 15",
+      "ladoAMover": "w",
+      "solucao": [
+        "f3f7",
+        "e8d8",
+        "g5e6",
+        "d5e6",
+        "f7e6"
+      ],
+      "motivo": "Xeque e garfo",
+      "explicacao": "Qxf7+! Kd8 Nxe6+: o cavalo toma e6 com xeque, atacando a dama de d5. Depois de ...Qxe6, Qxe6 e as brancas ganharam a dama preta.",
+      "ligacaoAbertura": "Ao segurar o peão de c4 com ...b5, as pretas atrasam o desenvolvimento do lado do rei. Com o rei em e8, f7 só é defendido pelo rei: um cavalo em g5 e a dama em f3 viram um ataque decisivo. Termine o desenvolvimento (…Nf6, …Be7 e roque) antes de comer mais peões.",
+      "dicas": [
+        "Qual é o ponto mais fraco perto do rei preto?",
+        "Comece com um xeque em f7.",
+        "Depois, o cavalo de g5 dá xeque em e6."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2024.03.29, de pretas, derrota). No lance 15, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 4.9 peões, o segundo 0.4 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/795fb7f0-edba-11ee-b95b-6cfe544c0428"
+      }
+    },
+    {
+      "id": "mp-tat-11",
+      "abertura": "gambito-da-dama",
+      "variante": "gda",
+      "dificuldade": 1,
+      "pergunta": "Gambito da Dama Aceito com 3.e3 e5: as pretas acabaram de tomar em e3. Você viu o lance na partida — consegue achar de novo?",
+      "pgn": "1. d4 d5 2. c4 dxc4 3. e3 e5 4. Nf3 Bg4 5. h3 Bxf3 6. Qxf3 exd4 7. Bxc4 Bb4+ 8. Bd2 Bxd2+ 9. Nxd2 dxe3",
+      "fen": "rn1qk1nr/ppp2ppp/8/8/2B5/4pQ1P/PP1N1PP1/R3K2R w KQkq - 0 10",
+      "ladoAMover": "w",
+      "solucao": [
+        "f3f7"
+      ],
+      "motivo": "Mate em 1",
+      "explicacao": "Qxf7#: a dama, apoiada pelo bispo de c4, toma f7. O rei não tem fuga: d7 e e7 são cobertos pela dama, e as pretas não podem capturá-la.",
+      "ligacaoAbertura": "No Aceito com 3.e3 o bispo vai para c4 mirando f7, e a dama de f3 (depois da troca em f3) aponta para o mesmo ponto. Com o rei preto ainda em e8, f7 é o alvo.",
+      "dicas": [
+        "Que peças brancas miram f7?",
+        "Tome em f7 com a peça mais forte."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.07.11, de brancas, vitória). No lance 10, você encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale mate em 1, o segundo 3.5 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/c1a7b2e9-5e9b-11f0-91b1-f23cba01000f"
+      }
+    },
+    {
+      "id": "mp-tat-12",
+      "abertura": "gambito-da-dama",
+      "variante": "gd-outras",
+      "dificuldade": 2,
+      "pergunta": "As pretas acabaram de tomar em b2 com o bispo. Na partida você retomou com o cavalo dando xeque, mas havia algo muito melhor. O quê?",
+      "pgn": "1. d4 d5 2. c4 c5 3. Nc3 Nc6 4. Nf3 e6 5. cxd5 exd5 6. dxc5 Bxc5 7. e3 Nf6 8. Bb5 O-O 9. O-O a6 10. Be2 Be6 11. Qc2 Nb4 12. Qd2 Qe7 13. a3 Nc6 14. b4 Ba7 15. Bb2 Rad8 16. Qc2 d4 17. exd4 Nxd4 18. Nxd4 Bxd4 19. Rad1 Qc7 20. Rd2 g6 21. Ne4 Bxb2",
+      "fen": "3r1rk1/1pq2p1p/p3bnp1/8/1P2N3/P7/1bQRBPPP/5RK1 w - - 0 22",
+      "ladoAMover": "w",
+      "solucao": [
+        "c2c7",
+        "d8d2",
+        "e4d2"
+      ],
+      "motivo": "Peça sem defesa",
+      "explicacao": "Qxc7!: a dama preta de c7 estava frente a frente com a sua e sem nenhum defensor, e ...Bxb2 não mudou isso. As pretas só conseguem levar uma torre em troca (…Rxd2 Nxd2). Na partida você deu o xeque Nxf6+ e o adversário teve tempo de salvar a dama.",
+      "ligacaoAbertura": "Com 2...c5 a partida virou uma posição de peão isolado e depois aberta, com peças soltas dos dois lados. Em posições abertas, antes do xeque mais chamativo, procure a troca que deixa uma peça adversária solta.",
+      "dicas": [
+        "Olhe para as duas damas.",
+        "A dama preta tem algum defensor?"
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.07.14, de brancas, vitória). No lance 22, você não encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 4.6 peões, o segundo 0.8 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/49238fce-60f0-11f0-b766-a9eec501000f"
+      }
+    },
+    {
+      "id": "mp-tat-13",
+      "abertura": "gambito-da-dama",
+      "variante": "gdr-pretas",
+      "dificuldade": 2,
+      "pergunta": "Gambito da Dama com 3...a6: as brancas acabaram de jogar Qh3. O que ficou sem defesa?",
+      "pgn": "1. d4 d5 2. c4 e6 3. a3 a6 4. Nc3 dxc4 5. a4 Bd7 6. e3 Nf6 7. Bxc4 c5 8. dxc5 Bxc5 9. Nf3 O-O 10. b3 Bb4 11. Bb2 Nc6 12. O-O Na5 13. Ne5 Qc7 14. Nxd7 Nxd7 15. Ne4 Nxc4 16. bxc4 Qc6 17. Qg4 f6 18. Rad1 Ne5 19. Bxe5 fxe5 20. Qh3",
+      "fen": "r4rk1/1p4pp/p1q1p3/4p3/PbP1N3/4P2Q/5PPP/3R1RK1 b - - 1 20",
+      "ladoAMover": "b",
+      "solucao": [
+        "c6e4"
+      ],
+      "motivo": "Peça sem defesa",
+      "explicacao": "Qxe4: a dama branca saiu de g4, que defendia o cavalo de e4. A sua dama de c6 toma o cavalo pela diagonal. Na partida você tomou o peão de c4 e deixou a peça escapar.",
+      "ligacaoAbertura": "Nessas posições com ...a6 e ...dxc4 o jogo abre e as peças ficam no centro. Sempre que uma peça adversária muda de casa, veja o que ela deixou de defender.",
+      "dicas": [
+        "Que peça a dama branca defendia antes de ir para h3?",
+        "A sua dama de c6 olha para e4."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2024.04.02, de pretas, vitória). No lance 20, você não encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 3.4 peões, o segundo -0.7 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/b40d9ecd-f116-11ee-b95b-6cfe544c0428"
+      }
+    },
+    {
+      "id": "mp-tat-14",
+      "abertura": "eslava-pretas",
+      "variante": "esl-desvios",
+      "dificuldade": 2,
+      "pergunta": "As pretas ganharam a torre de a1, mas o rei rocado ficou sem defensores. As brancas têm o cavalo em g5 e o bispo em d3. Qual é o lance clássico?",
+      "pgn": "1. d4 d5 2. c4 e6 3. cxd5 exd5 4. Nc3 c6 5. e4 dxe4 6. Nxe4 Nf6 7. Bd3 Qxd4 8. Nf3 Qb6 9. O-O Be7 10. Nxf6+ Bxf6 11. b3 Bxa1 12. Re1+ Be6 13. Be3 Qc7 14. Qxa1 O-O 15. Ng5 Bd5",
+      "fen": "rn3rk1/ppq2ppp/2p5/3b2N1/8/1P1BB3/P4PPP/Q3R1K1 w - - 3 16",
+      "ladoAMover": "w",
+      "solucao": [
+        "d3h7"
+      ],
+      "motivo": "Sacrifício em h7",
+      "explicacao": "Bxh7+! O bispo toma h7 com xeque. Depois de ...Kh8, a dama de a1 vem para d4/h4 e, com o cavalo em g5, o ataque ao rei sem defensores vale muito mais que a torre.",
+      "ligacaoAbertura": "Na estrutura com ...c6 e ...d5 (Eslava/Semi-Eslava e Trocas) o roque preto costuma ficar só com peões. Comer material com a dama ou com um bispo longe do rei (...Qxd4, ...Bxa1) deixa h7 sem o cavalo de f6, o defensor clássico.",
+      "dicas": [
+        "Quais peças brancas apontam para h7?",
+        "O rei preto não tem o cavalo de f6 por perto.",
+        "Sacrifique o bispo com xeque."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.07.18, de pretas, vitória). No lance 16, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 5.5 peões, o segundo 0.9 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/9da278ac-6405-11f0-9493-59c71301000f"
+      }
+    },
+    {
+      "id": "mp-tat-15",
+      "abertura": "eslava-pretas",
+      "variante": "esl-desvios",
+      "dificuldade": 2,
+      "pergunta": "Você jogou 15.Ne5 com o peão de d4 apoiando o cavalo. Como as pretas aproveitaram a dama de d3 na coluna d?",
+      "pgn": "1. d4 d5 2. c4 Nf6 3. Nc3 c6 4. e3 Bf5 5. cxd5 Nxd5 6. Bd3 Nxc3 7. bxc3 Bxd3 8. Qxd3 g6 9. Nf3 Bg7 10. O-O O-O 11. c4 e6 12. Rb1 b6 13. Ba3 Re8 14. c5 b5 15. Ne5",
+      "fen": "rn1qr1k1/p4pbp/2p1p1p1/1pP1N3/3P4/B2QP3/P4PPP/1R3RK1 b - - 1 15",
+      "ladoAMover": "b",
+      "solucao": [
+        "g7e5"
+      ],
+      "motivo": "Defensor desviado (coluna d)",
+      "explicacao": "Bxe5!: se dxe5, a coluna d abre e a dama de d8 toma a dama de d3. Como as brancas não podem recapturar com o peão, ficam simplesmente sem o cavalo.",
+      "ligacaoAbertura": "Contra estruturas eslavas a dama branca vai muitas vezes a d3 atrás do peão de d4. Isso funciona enquanto o peão está em d4; se ele for desviado (capturando algo), a dama fica cara a cara com a dama preta.",
+      "dicas": [
+        "O que acontece com a coluna d se o peão de d4 capturar?",
+        "Troque no lugar onde o peão vai querer recapturar."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.06.15, de brancas, derrota). No lance 15, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 3.7 peões, o segundo 1.1 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/0f190611-4a2c-11f0-8c76-8f22aa01000f"
+      }
+    },
+    {
+      "id": "mp-tat-16",
+      "abertura": "gambito-da-dama",
+      "variante": "gdr-pretas",
+      "dificuldade": 2,
+      "pergunta": "Linha de 3...a6: as pretas recuperaram o peão de e4, mas o rei continua em e8 e a dama foi para g5. Como as brancas ganham uma peça?",
+      "pgn": "1. d4 d5 2. c4 e6 3. Nc3 a6 4. Nf3 dxc4 5. e4 b5 6. a4 c6 7. axb5 cxb5 8. Nxb5 Bb7 9. Nc3 Bb4 10. Bxc4 Bxc3+ 11. bxc3 Bxe4 12. O-O Nf6 13. Bg5 h6 14. Bxf6 Qxf6 15. Ne5 Bb7 16. Re1 Qg5",
+      "fen": "rn2k2r/1b3pp1/p3p2p/4N1q1/2BP4/2P5/5PPP/R2QR1K1 w kq - 4 17",
+      "ladoAMover": "w",
+      "solucao": [
+        "d1a4",
+        "b7c6",
+        "e5c6"
+      ],
+      "motivo": "Cravada",
+      "explicacao": "Qa4+! obriga ...Bc6 (ou o rei a se mexer), e Nxc6 ganha o bispo: ele está cravado contra o rei, e se ...Nxc6, Qxc6+. O adversário não viu, mas o seu 16...Qg5 deixou a diagonal a4–e8 aberta.",
+      "ligacaoAbertura": "Na linha de ...a6, ...dxc4 e ...b5, o seu rei costuma ficar em e8 e a diagonal a4–e8 se abre quando o peão de b5 sai. Um xeque de dama em a4 é o golpe típico: role antes de ir atrás de peões.",
+      "dicas": [
+        "Que diagonal leva ao rei preto?",
+        "Dê xeque em a4 e veja o que bloqueia."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2024.02.19, de pretas, vitória). No lance 17, o seu adversário não encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 5.3 peões, o segundo 3.6 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/6f93c303-cf72-11ee-be9f-6cfe544c0428"
+      }
+    },
+    {
+      "id": "mp-tat-17",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 2,
+      "pergunta": "Contra 2.Nf3 e 3.d3 as damas foram trocadas cedo e você rocou grande. Depois de 17...Rhd8, qual é o lance das brancas?",
+      "pgn": "1. e4 c6 2. Nf3 d5 3. d3 dxe4 4. dxe4 Qxd1+ 5. Kxd1 Bg4 6. Nc3 Bxf3+ 7. gxf3 e5 8. Bc4 Nf6 9. Bg5 Be7 10. a3 Nbd7 11. h3 O-O-O 12. Rg1 Nb6+ 13. Bd3 c5 14. Kc1 Rd7 15. f4 exf4 16. Bxf4 g6 17. Nb5 Rhd8",
+      "fen": "2kr4/pp1rbp1p/1n3np1/1Np5/4PB2/P2B3P/1PP2P2/R1K3R1 w - - 2 18",
+      "ladoAMover": "w",
+      "solucao": [
+        "b5a7"
+      ],
+      "motivo": "Mate de cavalo",
+      "explicacao": "Nxa7#: o cavalo toma a7 dando xeque. O bispo de f4 cobre b8 e c7, e as suas torres em d7 e d8 ocupam as outras casas do rei. Um lance que parecia natural (dobrar as torres) fechou a última saída.",
+      "ligacaoAbertura": "Sem damas o roque grande parece seguro, mas o rei em c8 com um cavalo branco em b5 e um bispo na diagonal h2–b8 está a um passo do mate. Antes de ocupar d8, confira se o rei ainda tem para onde ir (…Kb8 ou …a6 primeiro).",
+      "dicas": [
+        "Que peça branca está perto do rei preto?",
+        "Com que captura ela dá xeque?"
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.07.09, de pretas, derrota). No lance 18, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale mate em 1, o segundo 3.6 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/29400f52-5d0c-11f0-a476-56b54b01000f"
+      }
+    },
+    {
+      "id": "mp-tat-18",
+      "abertura": "gambito-da-dama",
+      "variante": "gdr-pretas",
+      "dificuldade": 1,
+      "pergunta": "A mesma partida do ataque em f7: o rei preto fugiu para c8. Qual é o lance final?",
+      "pgn": "1. d4 d5 2. c4 e6 3. Nc3 a6 4. Nf3 dxc4 5. e4 b5 6. a4 b4 7. Nb1 Bb7 8. Nbd2 c3 9. bxc3 bxc3 10. Nb3 Bxe4 11. Qe2 Qd5 12. Ng5 Qxb3 13. Qxe4 Qd5 14. Qf3 Bb4 15. Qxf7+ Kd8 16. Nxe6+ Kc8 17. Bf4 c2+ 18. Ke2 Qe4+ 19. Be3 Nc6",
+      "fen": "r1k3nr/2p2Qpp/p1n1N3/8/Pb1Pq3/4B3/2p1KPPP/R4B1R w - - 4 20",
+      "ladoAMover": "w",
+      "solucao": [
+        "f7c7"
+      ],
+      "motivo": "Mate em 1",
+      "explicacao": "Qxc7#: a dama toma c7 apoiada pelo cavalo de e6. O rei em c8 não tem casa livre: b7, b8, d7 e d8 estão todas no raio da dama.",
+      "ligacaoAbertura": "Esta é a continuação do golpe Qxf7+ e Nxe6+ na linha de 3...a6. Com o rei preso no centro e o cavalo branco em e6, a casa c7 vira o ponto de mate.",
+      "dicas": [
+        "Que peça branca apoia uma captura em c7?",
+        "A dama toma em c7."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2024.03.29, de pretas, derrota). No lance 20, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale mate em 1, o segundo 5.0 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/795fb7f0-edba-11ee-b95b-6cfe544c0428"
+      }
+    },
+    {
+      "id": "mp-tat-19",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 1,
+      "pergunta": "Contra 2.Nf3 e 3.e5 as brancas rocaram grande e abriram as colunas g e h. Qual é o lance que encerra a partida?",
+      "pgn": "1. e4 c6 2. Nf3 d5 3. e5 Bf5 4. d4 e6 5. Bg5 Be7 6. Bxe7 Nxe7 7. Nc3 Bg6 8. Nh4 O-O 9. Nxg6 Nxg6 10. Qd3 Nd7 11. O-O-O Rc8 12. h4 Ne7 13. h5 h6 14. g4 c5 15. g5 Nf5 16. gxh6 Nxh6 17. Be2 cxd4 18. Qxd4 Qg5+ 19. Kb1 Qxe5 20. f4 Qd6 21. Nb5 Qb6 22. Rdg1 Qc6",
+      "fen": "2r2rk1/pp1n1pp1/2q1p2n/1N1p3P/3Q1P2/8/PPP1B3/1K4RR w - - 5 23",
+      "ladoAMover": "w",
+      "solucao": [
+        "d4g7"
+      ],
+      "motivo": "Mate em 1",
+      "explicacao": "Qxg7#: a dama de d4 toma g7 apoiada pela torre de g1. O rei em g8 não tem fuga: f8 está ocupada pela sua torre e h7/h8 são cobertas pela dama.",
+      "ligacaoAbertura": "Quando as brancas rocam grande e empurram os peões g e h contra o seu roque pequeno, cada coluna que se abre aponta para o seu rei. Aqui a grande diagonal a1–h8 também ficou aberta depois de ...cxd4 e Qxd4: era hora de bloquear com ...e5 ou ...Nf5.",
+      "dicas": [
+        "Que coluna está aberta até o seu roque?",
+        "A dama tem a grande diagonal livre até g7."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.06.04, de pretas, derrota). No lance 23, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale mate em 1, o segundo 5.7 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/b0605af3-40dd-11f0-b08d-535a6d01000f"
+      }
+    },
+    {
+      "id": "mp-tat-20",
+      "abertura": "gambito-da-dama",
+      "variante": "gdr-pretas",
+      "dificuldade": 1,
+      "pergunta": "Gambito da Dama Recusado com as brancas atacando pela coluna h. As pretas tomaram em g6 com a dama. Qual é o mate?",
+      "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Be7 4. cxd5 exd5 5. Nf3 c6 6. a3 Nf6 7. e3 Bg4 8. b4 a6 9. Bb2 O-O 10. Bd3 Bd6 11. h3 Bh5 12. g4 Bg6 13. Bxg6 hxg6 14. g5 Ne4 15. h4 Re8 16. Nd2 Nd7 17. Ndxe4 dxe4 18. Qg4 Nf8 19. O-O-O Qe7 20. h5 Qe6 21. Qh4 a5 22. hxg6 Qxg6",
+      "fen": "r3rnk1/1p3pp1/2pb2q1/p5P1/1P1Pp2Q/P1N1P3/1B3P2/2KR3R w - - 0 23",
+      "ladoAMover": "w",
+      "solucao": [
+        "h4h8"
+      ],
+      "motivo": "Mate em 1",
+      "explicacao": "Qh8#: a coluna h está totalmente aberta e a torre de h1 apoia a dama. O rei em g8 não tem fuga: f7 e f8 estão ocupadas pelas próprias peças pretas.",
+      "ligacaoAbertura": "Na Variante das Trocas, quando as brancas rocam grande e trocam o bispo em g6, o peão de h preto some e a coluna h abre direto para o rei. A peça que faltava era a defesa de h8: ...Nh7 ou ...f6 deixariam uma casa de fuga.",
+      "dicas": [
+        "Qual coluna está aberta até o rei?",
+        "A dama de h4 tem apoio da torre de h1."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Lichess (2026.01.27, de pretas, derrota). No lance 23, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale mate em 1, o segundo 4.8 peões.",
+        "partidaUrl": "https://lichess.org/game/CDQns6UZ#44"
+      }
+    },
+    {
+      "id": "mp-tat-21",
+      "abertura": "eslava-pretas",
+      "variante": "esl-desvios",
+      "dificuldade": 1,
+      "pergunta": "Você está de brancas contra uma estrutura com ...c6, ...d5 e ...e4. As pretas montaram a dama em c7 e o bispo em b8. Você acabou de jogar 13.Bb2. Qual era a ameaça que passou despercebida?",
+      "pgn": "1. d4 d5 2. c4 f6 3. Nc3 e5 4. e3 c6 5. Nf3 Bb4 6. Be2 Ne7 7. O-O O-O 8. Qc2 e4 9. Nd2 Nd7 10. a3 Bd6 11. b4 Bb8 12. Nb3 Qc7 13. Bb2",
+      "fen": "rbb2rk1/ppqnn1pp/2p2p2/3p4/1PPPp3/PNN1P3/1BQ1BPPP/R4RK1 b - - 4 13",
+      "ladoAMover": "b",
+      "solucao": [
+        "c7h2"
+      ],
+      "motivo": "Mate na diagonal b8–h2",
+      "explicacao": "Qxh2#: a bateria dama + bispo na diagonal b8–h2 toma h2. O rei branco não pode recapturar (o bispo de b8 defende a dama) e não tem fuga: f1 está ocupada pela torre e f2 pelo peão.",
+      "ligacaoAbertura": "Quando as pretas avançam ...e4 nas estruturas eslavas, o cavalo branco perde a casa f3 e h2 fica defendido só pelo rei. Contra a bateria Qc7 + Bd6/Bb8, a defesa é g3, h3 com Nf3 de volta, ou f4 bloqueando a diagonal.",
+      "dicas": [
+        "Quais peças pretas estão alinhadas numa diagonal?",
+        "Para onde aponta essa diagonal?"
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.06.04, de brancas, derrota). No lance 13, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale mate em 1, o segundo 1.5 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/ac829b20-418d-11f0-b97b-af4c0201000f"
+      }
+    },
+    {
+      "id": "mp-tat-22",
+      "abertura": "caro-kann",
+      "variante": "ck-desvios",
+      "dificuldade": 1,
+      "pergunta": "Contra 2.Nf3 e 3.d3 você jogou ...Bg4, e as brancas caçaram o bispo com h3, g4 e agora 7.Nh4. Na partida você tomou em e4. O que havia de melhor?",
+      "pgn": "1. e4 c6 2. Nf3 d5 3. d3 Bg4 4. Be2 e6 5. h3 Bh5 6. g4 Bg6 7. Nh4",
+      "fen": "rn1qkbnr/pp3ppp/2p1p1b1/3p4/4P1PN/3P3P/PPP1BP2/RNBQK2R b KQkq - 2 7",
+      "ladoAMover": "b",
+      "solucao": [
+        "d8h4"
+      ],
+      "motivo": "Peça sem defesa",
+      "explicacao": "Qxh4: o cavalo de h4 não tem defensor, e a diagonal d8–h4 da sua dama está livre. As brancas avançaram g4 para expulsar o bispo e deixaram o cavalo pendurado.",
+      "ligacaoAbertura": "Quando as brancas atacam o seu bispo com h3 e g4, elas enfraquecem a diagonal d8–h4. Olhe sempre o que a sua dama alcança nessa diagonal antes de recuar ou trocar.",
+      "dicas": [
+        "Que peça branca acabou de se mexer?",
+        "Ela está defendida? Siga a diagonal da sua dama."
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2025.08.06, de pretas, derrota). No lance 7, você não encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 3.8 peões, o segundo 1.0 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/c970982a-7307-11f0-a782-67c26501000f"
+      }
+    },
+    {
+      "id": "mp-tat-23",
+      "abertura": "gambito-da-dama",
+      "variante": "gd-outras",
+      "dificuldade": 1,
+      "pergunta": "Gambito da Dama com 2...Bf5: as pretas tomaram em c4 e colocaram o bispo em b4 antes de rocar. Na partida você rocou. Qual lance ganha uma peça?",
+      "pgn": "1. d4 d5 2. c4 Bf5 3. Nc3 e6 4. Nf3 dxc4 5. e4 Bg6 6. Bxc4 Bb4",
+      "fen": "rn1qk1nr/ppp2ppp/4p1b1/8/1bBPP3/2N2N2/PP3PPP/R1BQK2R w KQkq - 1 7",
+      "ladoAMover": "w",
+      "solucao": [
+        "d1a4"
+      ],
+      "motivo": "Garfo de dama (xeque + peça solta)",
+      "explicacao": "Qa4+: a dama dá xeque no rei de e8 pela diagonal a4–e8 e ao mesmo tempo ataca o bispo de b4, que não tem defensor. As pretas cobrem o xeque e o bispo cai.",
+      "ligacaoAbertura": "Quando as pretas tiram o bispo de c8 cedo (...Bf5) e jogam ...Bb4 antes de rocar, a diagonal a4–e8 fica aberta e b4 fica solto. Qa4+ é o golpe típico do Gambito da Dama: procure-o sempre que o rei preto estiver em e8 com um bispo em b4.",
+      "dicas": [
+        "O rei preto ainda está em e8.",
+        "Qual xeque também ataca o bispo de b4?"
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Chess.com (2026.01.08, de brancas, vitória). No lance 7, você não encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 3.4 peões, o segundo 1.1 peões.",
+        "partidaUrl": "https://www.chess.com/game/live/4647f60e-eccc-11f0-8af9-54b7ba01000f"
+      }
+    },
+    {
+      "id": "mp-tat-24",
+      "abertura": "eslava-pretas",
+      "variante": "esl-desvios",
+      "dificuldade": 2,
+      "pergunta": "De brancas contra a estrutura eslava, você acabou de retomar em e4 com a dama. O que as pretas ganham?",
+      "pgn": "1. d4 c6 2. c4 Nf6 3. Nc3 d5 4. Bg5 Bf5 5. e3 e6 6. cxd5 cxd5 7. Bd3 Bxd3 8. Qxd3 Be7 9. Nf3 Nc6 10. O-O O-O 11. Rac1 a6 12. Rfe1 Nb4 13. Qe2 Rc8 14. a3 Nc6 15. e4 dxe4 16. Nxe4 Nxe4 17. Qxe4",
+      "fen": "2rq1rk1/1p2bppp/p1n1p3/6B1/3PQ3/P4N2/1P3PPP/2R1R1K1 b - - 0 17",
+      "ladoAMover": "b",
+      "solucao": [
+        "e7g5"
+      ],
+      "motivo": "Dois atacantes contra um defensor",
+      "explicacao": "Bxg5: o bispo de g5 era defendido só pelo cavalo de f3. Quando o bispo de e7 toma g5, a diagonal da dama de d8 se abre e, se Nxg5, Qxg5. As pretas ganham uma peça.",
+      "ligacaoAbertura": "Com Bg5 contra a Eslava/Semi-Eslava, o bispo branco fica em frente ao bispo de e7 com a dama preta atrás. Antes de mexer a dama (aqui, Qxe4), troque em e7 ou garanta um segundo defensor para g5.",
+      "dicas": [
+        "Conte atacantes e defensores da casa g5.",
+        "O que se abre quando o bispo de e7 sai?"
+      ],
+      "fonte": {
+        "tipo": "minha-partida",
+        "descricao": "Sua partida no Lichess (2026.03.03, de brancas, derrota). No lance 17, o seu adversário encontrou esta solução. Conferida com o Stockfish 17.1: o melhor lance vale 4.4 peões, o segundo 0.3 peões.",
+        "partidaUrl": "https://lichess.org/game/eecTaAT9#33"
+      }
+    }
+  ]
+}

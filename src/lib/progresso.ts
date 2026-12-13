@@ -17,6 +17,8 @@ export interface RegistroExercicio {
 export interface Progresso {
   versao: 1;
   exercicios: Record<string, RegistroExercicio>;
+  /** Melhor nota (1 a 3 estrelas) no modo Memorizar, por variante. */
+  linhas?: Record<string, number>;
 }
 
 const vazio = (): Progresso => ({ versao: 1, exercicios: {} });
@@ -66,8 +68,29 @@ export function registrarResultado(id: string, resultado: Resultado, emRevisao: 
   salvar({ ...estado, exercicios: { ...estado.exercicios, [id]: novo } });
 }
 
-export function redefinirProgresso() {
-  salvar(vazio());
+export function registrarLinha(varianteId: string, estrelas: number) {
+  const atual = estado.linhas?.[varianteId] ?? 0;
+  if (estrelas <= atual) return;
+  salvar({ ...estado, linhas: { ...estado.linhas, [varianteId]: estrelas } });
+}
+
+/**
+ * Apaga todo o progresso guardado neste aparelho: remove do localStorage todas as
+ * chaves do app (prefixo "mestrexadrez:"), inclusive versões antigas, e zera o estado em memória.
+ */
+export function apagarTodoProgresso() {
+  try {
+    const chaves: string[] = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith('mestrexadrez:')) chaves.push(k);
+    }
+    chaves.forEach((k) => localStorage.removeItem(k));
+  } catch {
+    /* armazenamento indisponível: só zera em memória */
+  }
+  estado = vazio();
+  ouvintes.forEach((f) => f());
 }
 
 /** Texto JSON com todo o progresso, para guardar como cópia de segurança. */
@@ -81,7 +104,7 @@ export function importarProgresso(texto: string) {
   if (!p || p.versao !== 1 || typeof p.exercicios !== 'object' || p.exercicios === null) {
     throw new Error('Arquivo não é uma cópia de progresso do Mestre Xadrez.');
   }
-  salvar({ versao: 1, exercicios: p.exercicios });
+  salvar({ versao: 1, exercicios: p.exercicios, linhas: p.linhas ?? {} });
 }
 
 export function useProgresso(): Progresso {

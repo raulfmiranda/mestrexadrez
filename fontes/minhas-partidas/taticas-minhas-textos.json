@@ -1,0 +1,364 @@
+[
+ {
+  "id": "mp-tat-01",
+  "variante": "ck-fantasia",
+  "dificuldade": 1,
+  "pergunta": "Variante Fantasia (3.f3): depois de 3...dxe4 4.fxe4 as pretas jogaram 4...Bg4. O que as brancas ganham?",
+  "motivo": "Peça sem defesa",
+  "explicacao": "Qxg4: o bispo de g4 não tem nenhum defensor, e a diagonal d1–h5 da dama branca ficou aberta quando o peão de f3 tomou em e4.",
+  "ligacaoAbertura": "Na Fantasia o peão de f3 sai de f3. Por isso ...Bg4, que funciona contra Nf3 ou f3 (cravando ou atacando algo), aqui só entrega o bispo. Contra 3.f3 os planos seguros são 3...e6, 3...g6 ou a troca em e4 seguida de ...e5 ou ...Nf6.",
+  "dicas": [
+   "Qual peça preta está sem defensor?",
+   "A dama branca tem a diagonal d1–h5 livre."
+  ],
+  "url": "https://lichess.org/game/PTZ9o0Eo",
+  "ply": 8
+ },
+ {
+  "id": "mp-tat-02",
+  "variante": "ck-desvios",
+  "dificuldade": 1,
+  "pergunta": "2.Nf3 e 4.c4: as pretas cravaram o cavalo com ...Bg4, as brancas trocaram em d5 e deram xeque com Qa4+. As pretas bloquearam com ...Nc6. E agora?",
+  "motivo": "Xeque com ataque duplo",
+  "explicacao": "Qxg4: o xeque Qa4+ fez duas coisas ao mesmo tempo: obrigou um bloqueio e levou a dama para a quarta fileira, de onde ela enxerga o bispo de g4, que não tinha nenhum defensor. O bloqueio com ...Nc6 não resolveu isso.",
+  "ligacaoAbertura": "Quando o seu bispo sai cedo para g4, confira sempre se a dama branca pode dar um xeque (Qa4+ ou Qb3) que também ataque g4. Contra Qa4+, bloquear com ...Qd7 cobre o xeque e defende o bispo ao mesmo tempo.",
+  "dicas": [
+   "Em que fileira está a dama branca?",
+   "Siga a quarta fileira até o lado do rei."
+  ],
+  "url": "https://lichess.org/game/sXIMC5yj",
+  "ply": 12
+ },
+ {
+  "id": "mp-tat-03",
+  "variante": "ck-desvios",
+  "dificuldade": 1,
+  "pergunta": "Contra 2.Bc4 a partida abriu cedo. O cavalo preto acabou de comer o peão de b2. Qual é a resposta?",
+  "motivo": "Contagem de atacantes e defensores",
+  "explicacao": "Qxb2: o cavalo entrou em b2 sem nenhum apoio, e a dama de d4 vigiava essa casa. Uma peça a mais para as brancas.",
+  "ligacaoAbertura": "Depois de 4...e5 contra 2.Bc4 o jogo abre e as peças ficam soltas dos dois lados. Antes de capturar um peão no flanco, conte: quem ataca a casa de destino e quem a defende?",
+  "dicas": [
+   "Quantas peças brancas atacam b2?",
+   "A dama de d4 tem a grande diagonal livre."
+  ],
+  "url": "https://www.chess.com/game/live/a90aad01-40db-11f0-a605-cc210b01000f",
+  "ply": 18
+ },
+ {
+  "id": "mp-tat-04",
+  "variante": "ck-desvios",
+  "dificuldade": 2,
+  "pergunta": "O cavalo branco acabou de sair de c3 para e2, e as pretas rocaram. Qual peça preta ficou sem defesa por causa daquele lance do cavalo?",
+  "motivo": "Ataque descoberto",
+  "explicacao": "Bxb4: enquanto o cavalo estava em c3, ele bloqueava a diagonal d2–b4. Quando foi para e2 a diagonal abriu, e o bispo preto de b4, sem defensor, ficou atacado pelo bispo de d2. O roque não resolveu esse problema.",
+  "ligacaoAbertura": "Com ...Bb4 cravando um cavalo em c3, lembre que a cravada some no momento em que o cavalo se mexe. Mantenha o bispo defendido (…a5, …Nc6) ou troque em c3/d2 a tempo.",
+  "dicas": [
+   "O que mudou quando o cavalo saiu de c3?",
+   "Olhe a diagonal entre d2 e b4."
+  ],
+  "url": "https://www.chess.com/game/live/f4574f3c-3ccd-11f0-b29e-68510701000f",
+  "ply": 20
+ },
+ {
+  "id": "mp-tat-05",
+  "variante": "ck-avanco",
+  "dificuldade": 2,
+  "pergunta": "Variante do Avanço com 3...c5: as pretas ganharam o peão de d4, e a dama de b6 e o bispo de c5 ficaram lado a lado. Que lance do cavalo branco aproveita?",
+  "motivo": "Garfo",
+  "explicacao": "Na4: o cavalo ataca a dama de b6 e o bispo de c5 ao mesmo tempo. A dama precisa fugir e o bispo cai (ou as pretas perdem material para salvá-lo).",
+  "ligacaoAbertura": "No Avanço com 3...c5 as peças pretas vão para b6, c5 e d4, perto umas das outras e perto dos cavalos brancos. Casas como a4 e b5 viram trampolim para garfos; antes de ...Bc5, veja se Na4 incomoda.",
+  "dicas": [
+   "Que duas peças pretas estão a um salto de cavalo de distância da mesma casa?",
+   "A casa é a4."
+  ],
+  "url": "https://lichess.org/game/uy89QkIt",
+  "ply": 26
+ },
+ {
+  "id": "mp-tat-06",
+  "variante": "ck-desvios",
+  "dificuldade": 1,
+  "pergunta": "Contra 2.Bc4, a torre preta foi buscar o peão de g2 e as pretas acabaram de rocar grande. O que as brancas tomam?",
+  "motivo": "Peça sem defesa na grande diagonal",
+  "explicacao": "Bxg2: o bispo de d5 está na grande diagonal a8–h1 e a torre de g2 não tem defensor. Ela caiu porque ninguém a protegia depois do roque.",
+  "ligacaoAbertura": "Nas linhas de 2.Bc4 o bispo branco mira d5/f7 e, depois de trocas no centro, a grande diagonal. Uma torre que vai buscar peões em g2 precisa de proteção ou de uma rota de volta.",
+  "dicas": [
+   "Siga a diagonal do bispo de d5.",
+   "Que peça preta está sozinha no fim dela?"
+  ],
+  "url": "https://lichess.org/game/exPGWjy4",
+  "ply": 30
+ },
+ {
+  "id": "mp-tat-07",
+  "variante": "ck-desvios",
+  "dificuldade": 1,
+  "pergunta": "As damas foram trocadas e o bispo branco ficou em d5. As brancas acabaram de jogar Ne2. Qual é a captura que você não viu na partida?",
+  "motivo": "Peça sem defesa",
+  "explicacao": "Nxd5: depois da troca de damas, o bispo de d5 só era defendido pelo cavalo de c3, e esse cavalo está cravado pelo seu bispo de b4 contra o rei. Na prática, a peça estava sem defesa. Na partida você rocou e deixou o bispo escapar.",
+  "ligacaoAbertura": "Contra 2.Bc4 com 4...e5, a troca de damas em d5 deixa o bispo branco no centro. Depois de cada troca, faça a pergunta: o que ficou sem proteção?",
+  "dicas": [
+   "Que peça branca está mais avançada?",
+   "O cavalo que a defende pode mesmo se mexer?"
+  ],
+  "url": "https://www.chess.com/game/live/5b540197-5d0f-11f0-9740-f690a301000f",
+  "ply": 19
+ },
+ {
+  "id": "mp-tat-08",
+  "variante": "ck-desvios",
+  "dificuldade": 2,
+  "pergunta": "Contra 2.Nf3 a partida virou uma Variante das Trocas. O bispo branco acabou de ir de e3 para g5. O que ele deixou para trás?",
+  "motivo": "Defensor desviado",
+  "explicacao": "Nxd4: o bispo de e3 era o único defensor de d4. Com ele em g5, o cavalo toma o peão atacando a dama de e2, e o cavalo branco de e5 fica pendurado contra o seu bispo de d6.",
+  "ligacaoAbertura": "Na estrutura das Trocas o peão de d4 é o alvo do seu cavalo de c6. Sempre que uma peça branca que defende d4 se mexe (bispo de e3, cavalo de f3), confira se ...Nxd4 funciona.",
+  "dicas": [
+   "Quem defendia o peão de d4 antes do último lance?",
+   "O seu cavalo de c6 ataca d4."
+  ],
+  "url": "https://lichess.org/game/c0A3zoH6",
+  "ply": 21
+ },
+ {
+  "id": "mp-tat-09",
+  "variante": "gdr-pretas",
+  "dificuldade": 2,
+  "pergunta": "Na sua linha com 3...a6, as pretas jogaram 9...Nbd7. Qual lance do cavalo de e5 ganha material?",
+  "motivo": "Garfo",
+  "explicacao": "Nc6: o cavalo ataca a dama de d8 e o bispo de b4 ao mesmo tempo. A casa c6 ficou sem controle quando o cavalo de b8 foi para d7.",
+  "ligacaoAbertura": "Com ...a6 e ...b5 a casa c6 fica fraca (o peão de b7 já não a defende). Um cavalo branco em e5 olha justamente para c6. Antes de tirar o cavalo de b8, jogue ...Bb7 ou ...c6.",
+  "dicas": [
+   "Que casa ficou fraca com ...a6, ...b5 e ...Nbd7?",
+   "O cavalo de e5 chega lá com dois ataques."
+  ],
+  "url": "https://lichess.org/game/yFYms3bF",
+  "ply": 18
+ },
+ {
+  "id": "mp-tat-10",
+  "variante": "gdr-pretas",
+  "dificuldade": 3,
+  "pergunta": "Linha de 3...a6 e 4...dxc4: as pretas têm peões a mais, mas o rei ficou em e8 e o bispo foi para b4. Como as brancas ganham a dama?",
+  "motivo": "Xeque e garfo",
+  "explicacao": "Qxf7+! Kd8 Nxe6+: o cavalo toma e6 com xeque, atacando a dama de d5. Depois de ...Qxe6, Qxe6 e as brancas ganharam a dama preta.",
+  "ligacaoAbertura": "Ao segurar o peão de c4 com ...b5, as pretas atrasam o desenvolvimento do lado do rei. Com o rei em e8, f7 só é defendido pelo rei: um cavalo em g5 e a dama em f3 viram um ataque decisivo. Termine o desenvolvimento (…Nf6, …Be7 e roque) antes de comer mais peões.",
+  "dicas": [
+   "Qual é o ponto mais fraco perto do rei preto?",
+   "Comece com um xeque em f7.",
+   "Depois, o cavalo de g5 dá xeque em e6."
+  ],
+  "url": "https://www.chess.com/game/live/795fb7f0-edba-11ee-b95b-6cfe544c0428",
+  "ply": 28
+ },
+ {
+  "id": "mp-tat-11",
+  "variante": "gda",
+  "dificuldade": 1,
+  "pergunta": "Gambito da Dama Aceito com 3.e3 e5: as pretas acabaram de tomar em e3. Você viu o lance na partida — consegue achar de novo?",
+  "motivo": "Mate em 1",
+  "explicacao": "Qxf7#: a dama, apoiada pelo bispo de c4, toma f7. O rei não tem fuga: d7 e e7 são cobertos pela dama, e as pretas não podem capturá-la.",
+  "ligacaoAbertura": "No Aceito com 3.e3 o bispo vai para c4 mirando f7, e a dama de f3 (depois da troca em f3) aponta para o mesmo ponto. Com o rei preto ainda em e8, f7 é o alvo.",
+  "dicas": [
+   "Que peças brancas miram f7?",
+   "Tome em f7 com a peça mais forte."
+  ],
+  "url": "https://www.chess.com/game/live/c1a7b2e9-5e9b-11f0-91b1-f23cba01000f",
+  "ply": 18
+ },
+ {
+  "id": "mp-tat-12",
+  "variante": "gd-outras",
+  "dificuldade": 2,
+  "pergunta": "As pretas acabaram de tomar em b2 com o bispo. Na partida você retomou com o cavalo dando xeque, mas havia algo muito melhor. O quê?",
+  "motivo": "Peça sem defesa",
+  "explicacao": "Qxc7!: a dama preta de c7 estava frente a frente com a sua e sem nenhum defensor, e ...Bxb2 não mudou isso. As pretas só conseguem levar uma torre em troca (…Rxd2 Nxd2). Na partida você deu o xeque Nxf6+ e o adversário teve tempo de salvar a dama.",
+  "ligacaoAbertura": "Com 2...c5 a partida virou uma posição de peão isolado e depois aberta, com peças soltas dos dois lados. Em posições abertas, antes do xeque mais chamativo, procure a troca que deixa uma peça adversária solta.",
+  "dicas": [
+   "Olhe para as duas damas.",
+   "A dama preta tem algum defensor?"
+  ],
+  "url": "https://www.chess.com/game/live/49238fce-60f0-11f0-b766-a9eec501000f",
+  "ply": 42
+ },
+ {
+  "id": "mp-tat-13",
+  "variante": "gdr-pretas",
+  "dificuldade": 2,
+  "pergunta": "Gambito da Dama com 3...a6: as brancas acabaram de jogar Qh3. O que ficou sem defesa?",
+  "motivo": "Peça sem defesa",
+  "explicacao": "Qxe4: a dama branca saiu de g4, que defendia o cavalo de e4. A sua dama de c6 toma o cavalo pela diagonal. Na partida você tomou o peão de c4 e deixou a peça escapar.",
+  "ligacaoAbertura": "Nessas posições com ...a6 e ...dxc4 o jogo abre e as peças ficam no centro. Sempre que uma peça adversária muda de casa, veja o que ela deixou de defender.",
+  "dicas": [
+   "Que peça a dama branca defendia antes de ir para h3?",
+   "A sua dama de c6 olha para e4."
+  ],
+  "url": "https://www.chess.com/game/live/b40d9ecd-f116-11ee-b95b-6cfe544c0428",
+  "ply": 39
+ },
+ {
+  "id": "mp-tat-14",
+  "variante": "esl-desvios",
+  "dificuldade": 2,
+  "pergunta": "As pretas ganharam a torre de a1, mas o rei rocado ficou sem defensores. As brancas têm o cavalo em g5 e o bispo em d3. Qual é o lance clássico?",
+  "motivo": "Sacrifício em h7",
+  "explicacao": "Bxh7+! O bispo toma h7 com xeque. Depois de ...Kh8, a dama de a1 vem para d4/h4 e, com o cavalo em g5, o ataque ao rei sem defensores vale muito mais que a torre.",
+  "ligacaoAbertura": "Na estrutura com ...c6 e ...d5 (Eslava/Semi-Eslava e Trocas) o roque preto costuma ficar só com peões. Comer material com a dama ou com um bispo longe do rei (...Qxd4, ...Bxa1) deixa h7 sem o cavalo de f6, o defensor clássico.",
+  "dicas": [
+   "Quais peças brancas apontam para h7?",
+   "O rei preto não tem o cavalo de f6 por perto.",
+   "Sacrifique o bispo com xeque."
+  ],
+  "url": "https://www.chess.com/game/live/9da278ac-6405-11f0-9493-59c71301000f",
+  "ply": 30
+ },
+ {
+  "id": "mp-tat-15",
+  "variante": "esl-desvios",
+  "dificuldade": 2,
+  "pergunta": "Você jogou 15.Ne5 com o peão de d4 apoiando o cavalo. Como as pretas aproveitaram a dama de d3 na coluna d?",
+  "motivo": "Defensor desviado (coluna d)",
+  "explicacao": "Bxe5!: se dxe5, a coluna d abre e a dama de d8 toma a dama de d3. Como as brancas não podem recapturar com o peão, ficam simplesmente sem o cavalo.",
+  "ligacaoAbertura": "Contra estruturas eslavas a dama branca vai muitas vezes a d3 atrás do peão de d4. Isso funciona enquanto o peão está em d4; se ele for desviado (capturando algo), a dama fica cara a cara com a dama preta.",
+  "dicas": [
+   "O que acontece com a coluna d se o peão de d4 capturar?",
+   "Troque no lugar onde o peão vai querer recapturar."
+  ],
+  "url": "https://www.chess.com/game/live/0f190611-4a2c-11f0-8c76-8f22aa01000f",
+  "ply": 29
+ },
+ {
+  "id": "mp-tat-16",
+  "variante": "gdr-pretas",
+  "dificuldade": 2,
+  "pergunta": "Linha de 3...a6: as pretas recuperaram o peão de e4, mas o rei continua em e8 e a dama foi para g5. Como as brancas ganham uma peça?",
+  "motivo": "Cravada",
+  "explicacao": "Qa4+! obriga ...Bc6 (ou o rei a se mexer), e Nxc6 ganha o bispo: ele está cravado contra o rei, e se ...Nxc6, Qxc6+. O adversário não viu, mas o seu 16...Qg5 deixou a diagonal a4–e8 aberta.",
+  "ligacaoAbertura": "Na linha de ...a6, ...dxc4 e ...b5, o seu rei costuma ficar em e8 e a diagonal a4–e8 se abre quando o peão de b5 sai. Um xeque de dama em a4 é o golpe típico: role antes de ir atrás de peões.",
+  "dicas": [
+   "Que diagonal leva ao rei preto?",
+   "Dê xeque em a4 e veja o que bloqueia."
+  ],
+  "url": "https://www.chess.com/game/live/6f93c303-cf72-11ee-be9f-6cfe544c0428",
+  "ply": 32
+ },
+ {
+  "id": "mp-tat-17",
+  "variante": "ck-desvios",
+  "dificuldade": 2,
+  "pergunta": "Contra 2.Nf3 e 3.d3 as damas foram trocadas cedo e você rocou grande. Depois de 17...Rhd8, qual é o lance das brancas?",
+  "motivo": "Mate de cavalo",
+  "explicacao": "Nxa7#: o cavalo toma a7 dando xeque. O bispo de f4 cobre b8 e c7, e as suas torres em d7 e d8 ocupam as outras casas do rei. Um lance que parecia natural (dobrar as torres) fechou a última saída.",
+  "ligacaoAbertura": "Sem damas o roque grande parece seguro, mas o rei em c8 com um cavalo branco em b5 e um bispo na diagonal h2–b8 está a um passo do mate. Antes de ocupar d8, confira se o rei ainda tem para onde ir (…Kb8 ou …a6 primeiro).",
+  "dicas": [
+   "Que peça branca está perto do rei preto?",
+   "Com que captura ela dá xeque?"
+  ],
+  "url": "https://www.chess.com/game/live/29400f52-5d0c-11f0-a476-56b54b01000f",
+  "ply": 34
+ },
+ {
+  "id": "mp-tat-18",
+  "variante": "gdr-pretas",
+  "dificuldade": 1,
+  "pergunta": "A mesma partida do ataque em f7: o rei preto fugiu para c8. Qual é o lance final?",
+  "motivo": "Mate em 1",
+  "explicacao": "Qxc7#: a dama toma c7 apoiada pelo cavalo de e6. O rei em c8 não tem casa livre: b7, b8, d7 e d8 estão todas no raio da dama.",
+  "ligacaoAbertura": "Esta é a continuação do golpe Qxf7+ e Nxe6+ na linha de 3...a6. Com o rei preso no centro e o cavalo branco em e6, a casa c7 vira o ponto de mate.",
+  "dicas": [
+   "Que peça branca apoia uma captura em c7?",
+   "A dama toma em c7."
+  ],
+  "url": "https://www.chess.com/game/live/795fb7f0-edba-11ee-b95b-6cfe544c0428",
+  "ply": 38
+ },
+ {
+  "id": "mp-tat-19",
+  "variante": "ck-desvios",
+  "dificuldade": 1,
+  "pergunta": "Contra 2.Nf3 e 3.e5 as brancas rocaram grande e abriram as colunas g e h. Qual é o lance que encerra a partida?",
+  "motivo": "Mate em 1",
+  "explicacao": "Qxg7#: a dama de d4 toma g7 apoiada pela torre de g1. O rei em g8 não tem fuga: f8 está ocupada pela sua torre e h7/h8 são cobertas pela dama.",
+  "ligacaoAbertura": "Quando as brancas rocam grande e empurram os peões g e h contra o seu roque pequeno, cada coluna que se abre aponta para o seu rei. Aqui a grande diagonal a1–h8 também ficou aberta depois de ...cxd4 e Qxd4: era hora de bloquear com ...e5 ou ...Nf5.",
+  "dicas": [
+   "Que coluna está aberta até o seu roque?",
+   "A dama tem a grande diagonal livre até g7."
+  ],
+  "url": "https://www.chess.com/game/live/b0605af3-40dd-11f0-b08d-535a6d01000f",
+  "ply": 44
+ },
+ {
+  "id": "mp-tat-20",
+  "variante": "gdr-pretas",
+  "dificuldade": 1,
+  "pergunta": "Gambito da Dama Recusado com as brancas atacando pela coluna h. As pretas tomaram em g6 com a dama. Qual é o mate?",
+  "motivo": "Mate em 1",
+  "explicacao": "Qh8#: a coluna h está totalmente aberta e a torre de h1 apoia a dama. O rei em g8 não tem fuga: f7 e f8 estão ocupadas pelas próprias peças pretas.",
+  "ligacaoAbertura": "Na Variante das Trocas, quando as brancas rocam grande e trocam o bispo em g6, o peão de h preto some e a coluna h abre direto para o rei. A peça que faltava era a defesa de h8: ...Nh7 ou ...f6 deixariam uma casa de fuga.",
+  "dicas": [
+   "Qual coluna está aberta até o rei?",
+   "A dama de h4 tem apoio da torre de h1."
+  ],
+  "url": "https://lichess.org/game/CDQns6UZ",
+  "ply": 44
+ },
+ {
+  "id": "mp-tat-21",
+  "variante": "esl-desvios",
+  "dificuldade": 1,
+  "url": "https://www.chess.com/game/live/ac829b20-418d-11f0-b97b-af4c0201000f",
+  "ply": 25,
+  "pergunta": "Você está de brancas contra uma estrutura com ...c6, ...d5 e ...e4. As pretas montaram a dama em c7 e o bispo em b8. Você acabou de jogar 13.Bb2. Qual era a ameaça que passou despercebida?",
+  "motivo": "Mate na diagonal b8–h2",
+  "explicacao": "Qxh2#: a bateria dama + bispo na diagonal b8–h2 toma h2. O rei branco não pode recapturar (o bispo de b8 defende a dama) e não tem fuga: f1 está ocupada pela torre e f2 pelo peão.",
+  "ligacaoAbertura": "Quando as pretas avançam ...e4 nas estruturas eslavas, o cavalo branco perde a casa f3 e h2 fica defendido só pelo rei. Contra a bateria Qc7 + Bd6/Bb8, a defesa é g3, h3 com Nf3 de volta, ou f4 bloqueando a diagonal.",
+  "dicas": [
+   "Quais peças pretas estão alinhadas numa diagonal?",
+   "Para onde aponta essa diagonal?"
+  ]
+ },
+ {
+  "id": "mp-tat-22",
+  "variante": "ck-desvios",
+  "dificuldade": 1,
+  "pergunta": "Contra 2.Nf3 e 3.d3 você jogou ...Bg4, e as brancas caçaram o bispo com h3, g4 e agora 7.Nh4. Na partida você tomou em e4. O que havia de melhor?",
+  "motivo": "Peça sem defesa",
+  "explicacao": "Qxh4: o cavalo de h4 não tem defensor, e a diagonal d8–h4 da sua dama está livre. As brancas avançaram g4 para expulsar o bispo e deixaram o cavalo pendurado.",
+  "ligacaoAbertura": "Quando as brancas atacam o seu bispo com h3 e g4, elas enfraquecem a diagonal d8–h4. Olhe sempre o que a sua dama alcança nessa diagonal antes de recuar ou trocar.",
+  "dicas": [
+   "Que peça branca acabou de se mexer?",
+   "Ela está defendida? Siga a diagonal da sua dama."
+  ],
+  "url": "https://www.chess.com/game/live/c970982a-7307-11f0-a782-67c26501000f",
+  "ply": 13
+ },
+ {
+  "id": "mp-tat-23",
+  "variante": "gd-outras",
+  "dificuldade": 1,
+  "pergunta": "Gambito da Dama com 2...Bf5: as pretas tomaram em c4 e colocaram o bispo em b4 antes de rocar. Na partida você rocou. Qual lance ganha uma peça?",
+  "motivo": "Garfo de dama (xeque + peça solta)",
+  "explicacao": "Qa4+: a dama dá xeque no rei de e8 pela diagonal a4–e8 e ao mesmo tempo ataca o bispo de b4, que não tem defensor. As pretas cobrem o xeque e o bispo cai.",
+  "ligacaoAbertura": "Quando as pretas tiram o bispo de c8 cedo (...Bf5) e jogam ...Bb4 antes de rocar, a diagonal a4–e8 fica aberta e b4 fica solto. Qa4+ é o golpe típico do Gambito da Dama: procure-o sempre que o rei preto estiver em e8 com um bispo em b4.",
+  "dicas": [
+   "O rei preto ainda está em e8.",
+   "Qual xeque também ataca o bispo de b4?"
+  ],
+  "url": "https://www.chess.com/game/live/4647f60e-eccc-11f0-8af9-54b7ba01000f",
+  "ply": 12
+ },
+ {
+  "id": "mp-tat-24",
+  "variante": "esl-desvios",
+  "dificuldade": 2,
+  "pergunta": "De brancas contra a estrutura eslava, você acabou de retomar em e4 com a dama. O que as pretas ganham?",
+  "motivo": "Dois atacantes contra um defensor",
+  "explicacao": "Bxg5: o bispo de g5 era defendido só pelo cavalo de f3. Quando o bispo de e7 toma g5, a diagonal da dama de d8 se abre e, se Nxg5, Qxg5. As pretas ganham uma peça.",
+  "ligacaoAbertura": "Com Bg5 contra a Eslava/Semi-Eslava, o bispo branco fica em frente ao bispo de e7 com a dama preta atrás. Antes de mexer a dama (aqui, Qxe4), troque em e7 ou garanta um segundo defensor para g5.",
+  "dicas": [
+   "Conte atacantes e defensores da casa g5.",
+   "O que se abre quando o bispo de e7 sai?"
+  ],
+  "url": "https://lichess.org/game/eecTaAT9",
+  "ply": 33
+ }
+]
