@@ -1,0 +1,576 @@
+[
+  {
+    "id": "tatica-HtcRJ",
+    "abertura": "gambito-da-dama",
+    "variante": "gda",
+    "dificuldade": 1,
+    "pergunta": "A dama preta comeu em d4. Como as brancas a atacam ganhando tempo?",
+    "pgn": "1. d4 d5 2. c4 dxc4 3. Nc3 Nf6 4. e4 Nc6 5. Bxc4 Qxd4 6. Qb3 Ne5 7. Qa4+ Bd7",
+    "fen": "r3kb1r/pppbpppp/5n2/4n3/Q1BqP3/2N5/PP3PPP/R1B1K1NR w KQkq - 4 8",
+    "ladoAMover": "w",
+    "solucao": [
+      "c4f7",
+      "e5f7",
+      "a4d4"
+    ],
+    "motivo": "Ataque descoberto com xeque",
+    "explicacao": "O bispo de c4 bloqueava a quarta fileira entre a dama de a4 e a dama preta de d4. Bxf7+ sai dessa linha com xeque: as pretas precisam responder ao xeque e a dama de d4 cai em seguida.",
+    "ligacaoAbertura": "No Gambito Aceito com 3.Nc3 e 4.e4, as pretas usaram a dama cedo para ganhar o peão de d4. Uma dama no centro, cercada de peças inimigas em desenvolvimento, vira alvo — e f7 continua sendo o ponto mais fraco antes do roque.",
+    "dicas": [
+      "Qual peça branca está entre as duas damas?",
+      "Mova o bispo de c4 com xeque."
+    ],
+    "temasLichess": [
+      "short",
+      "advantage",
+      "opening",
+      "discoveredAttack",
+      "attackingF2F7"
+    ],
+    "ratingLichess": 1162,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle HtcRJ do Lichess, extraído de uma partida blitz classificada pelo Lichess em \"Queens Gambit Accepted\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/HtcRJ",
+      "partidaUrl": "https://lichess.org/O1M8xJG1#14",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-czIor",
+    "abertura": "gambito-da-dama",
+    "variante": "gda",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam. O roque branco ainda não aconteceu e g2 está sem defensor. Como aproveitar?",
+    "pgn": "1. d4 d5 2. c4 dxc4 3. e3 Nc6 4. Bxc4 e5 5. d5 Na5 6. Bd2 Nxc4 7. Qa4+ Bd7 8. Qxc4 Qg5 9. Nf3",
+    "fen": "r3kbnr/pppb1ppp/8/3Pp1q1/2Q5/4PN2/PP1B1PPP/RN2K2R b KQkq - 2 9",
+    "ladoAMover": "b",
+    "solucao": [
+      "g5g2",
+      "h1g1",
+      "g2f3"
+    ],
+    "motivo": "Ataque duplo (garfo de dama)",
+    "explicacao": "Qxg2 ataca ao mesmo tempo a torre de h1 e o cavalo de f3. Depois de Rg1, a dama come o cavalo em f3, que ficou sem defesa.",
+    "ligacaoAbertura": "No Aceito, as brancas trocaram o bispo de casas claras em c4 e usaram a dama (Qa4+, Qxc4) para recuperar material. Com o bispo de f1 fora e o rei ainda em e1, g2 ficou desprotegido diante de ...Qg5.",
+    "dicas": [
+      "Procure um peão branco sem defensor perto do rei.",
+      "Capture em g2 e veja o que a dama passa a atacar."
+    ],
+    "temasLichess": [
+      "opening",
+      "fork",
+      "crushing",
+      "short"
+    ],
+    "ratingLichess": 1160,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle czIor do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Queens Gambit Accepted\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/czIor",
+      "partidaUrl": "https://lichess.org/pHfSpNPV#17",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-bpkLq",
+    "abertura": "gambito-da-dama",
+    "variante": "gdr",
+    "dificuldade": 1,
+    "pergunta": "Coluna d aberta e o rei preto ainda em e8. Qual sequência ganha material?",
+    "pgn": "1. d4 d5 2. c4 e6 3. Bf4 Bb4+ 4. Nc3 dxc4 5. a3 Ba5 6. e4 Nc6 7. Nf3 Nf6 8. Qc2 Nxd4 9. Nxd4 Qxd4 10. Rd1 Bxc3+ 11. bxc3 Qxe4+ 12. Qxe4 Nxe4 13. Bxc7 Nxc3",
+    "fen": "r1b1k2r/ppB2ppp/4p3/8/2p5/P1n5/5PPP/3RKB1R w Kkq - 0 14",
+    "ladoAMover": "w",
+    "solucao": [
+      "d1d8",
+      "e8e7",
+      "d8h8"
+    ],
+    "motivo": "Raio X (espeto) na oitava fileira",
+    "explicacao": "Rd8+ dá xeque; o rei não pode capturar porque o bispo de c7 protege d8. O rei sai da fileira e a torre come a torre de h8, que estava atrás dele.",
+    "ligacaoAbertura": "Depois de 3.Bf4 no Recusado, as pretas abriram o jogo com trocas de damas e deixaram o rei no centro. O bispo que nasceu em f4 chegou a c7 e controla d8 — a diagonal h2–b8 aberta no início da partida fez a diferença.",
+    "dicas": [
+      "A torre de d1 tem uma coluna aberta até d8.",
+      "Depois do xeque, o que fica atrás do rei na oitava fileira?"
+    ],
+    "temasLichess": [
+      "middlegame",
+      "short",
+      "advantage",
+      "skewer"
+    ],
+    "ratingLichess": 1113,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle bpkLq do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Queens Gambit Declined\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/bpkLq",
+      "partidaUrl": "https://lichess.org/B2jyITgz#26",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-ZvKAJ",
+    "abertura": "gambito-da-dama",
+    "variante": "gdr",
+    "dificuldade": 2,
+    "pergunta": "As pretas atacaram o cavalo de d5 com ...c6. Existe algo melhor do que recuar?",
+    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Bd7 4. Bf4 dxc4 5. e4 b5 6. d5 exd5 7. Nxd5 c6",
+    "fen": "rn1qkbnr/p2b1ppp/2p5/1p1N4/2p1PB2/8/PP3PPP/R2QKBNR w KQkq - 0 8",
+    "ladoAMover": "w",
+    "solucao": [
+      "d5c7",
+      "d8c7",
+      "f4c7",
+      "f8b4",
+      "e1e2"
+    ],
+    "motivo": "Garfo de cavalo + desvio",
+    "explicacao": "Nc7+ ataca rei e torre de a8. Se a dama captura em c7, o bispo de f4 a recaptura: as brancas trocam um cavalo pela dama preta. O xeque ...Bb4+ seguinte não muda o resultado.",
+    "ligacaoAbertura": "O bispo branco saiu cedo para f4, apontando para c7. As pretas gastaram lances com ...dxc4 e ...b5 para manter o peão do gambito, deixaram o centro abrir com d5 e o ponto c7 ficou sem proteção suficiente.",
+    "dicas": [
+      "Procure um xeque de cavalo.",
+      "c7 é atacado por duas peças brancas."
+    ],
+    "temasLichess": [
+      "advantage",
+      "fork",
+      "long",
+      "opening"
+    ],
+    "ratingLichess": 1236,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle ZvKAJ do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Queens Gambit Declined\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/ZvKAJ",
+      "partidaUrl": "https://lichess.org/Aazh9XN7#14",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-qgIgJ",
+    "abertura": "gambito-da-dama",
+    "variante": "eslava",
+    "dificuldade": 1,
+    "pergunta": "Brancas jogam e dão mate em um lance.",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Bf5 4. cxd5 cxd5 5. Qb3 b6 6. e4 dxe4 7. Bb5+ Bd7 8. Ne5 Bxb5",
+    "fen": "rn1qkbnr/p3pppp/1p6/1b2N3/3Pp3/1Q6/PP3PPP/RNB1K2R w KQkq - 0 9",
+    "ladoAMover": "w",
+    "solucao": [
+      "b3f7"
+    ],
+    "motivo": "Mate em f7",
+    "explicacao": "Qxf7# — a dama chega a f7 pela diagonal b3–f7, protegida pelo cavalo de e5. O rei não pode capturar, e a casa d7 também está controlada pelo cavalo.",
+    "ligacaoAbertura": "Na Eslava, ...Bf5 tira o bispo de c8 e as brancas respondem com Qb3. Aqui as pretas usaram o bispo para trocar em b5 e deixaram a diagonal b3–f7 aberta, com o cavalo branco já instalado em e5.",
+    "dicas": [
+      "A dama de b3 tem uma diagonal aberta até o roque preto.",
+      "f7 é atacado duas vezes."
+    ],
+    "temasLichess": [
+      "oneMove",
+      "opening",
+      "mateIn1",
+      "attackingF2F7"
+    ],
+    "ratingLichess": 1321,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle qgIgJ do Lichess, extraído de uma partida bullet classificada pelo Lichess em \"Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/qgIgJ",
+      "partidaUrl": "https://lichess.org/OBwux7wx#16",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-FLJAF",
+    "abertura": "gambito-da-dama",
+    "variante": "eslava",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam. A dama branca entrou em d5. Como explorá-la?",
+    "pgn": "1. Nf3 d5 2. d4 Nf6 3. c4 c6 4. Nc3 Bf5 5. cxd5 cxd5 6. e3 e6 7. Bd3 Bxd3 8. Qxd3 Bd6 9. O-O a6 10. e4 dxe4 11. Nxe4 Nxe4 12. Qxe4 Qc7 13. Be3 O-O 14. Rac1 Qd7 15. a3 Nc6 16. d5 exd5 17. Qxd5",
+    "fen": "r4rk1/1p1q1ppp/p1nb4/3Q4/8/P3BN2/1P3PPP/2R2RK1 b - - 0 17",
+    "ladoAMover": "b",
+    "solucao": [
+      "d6h2",
+      "f3h2",
+      "d7d5"
+    ],
+    "motivo": "Ataque descoberto com xeque",
+    "explicacao": "O bispo de d6 está entre as duas damas na coluna d. Bxh2+ sai com xeque; depois de Nxh2, a dama de d7 captura a dama branca em d5, que não tem defensor.",
+    "ligacaoAbertura": "A estrutura de Eslava das Trocas levou a um centro aberto. As brancas romperam com d5 e recapturaram com a dama, colocando-a na mesma coluna da dama preta, com apenas o bispo de d6 no meio.",
+    "dicas": [
+      "Uma peça preta está entre as damas.",
+      "Saia com essa peça dando xeque."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "short",
+      "crushing",
+      "kingsideAttack",
+      "discoveredAttack"
+    ],
+    "ratingLichess": 954,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle FLJAF do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Slav Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/FLJAF",
+      "partidaUrl": "https://lichess.org/KtPjAbYS#33",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-FzaLC",
+    "abertura": "gambito-da-dama",
+    "variante": "gdr-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. As damas se enfrentam na sexta fileira. Quem ganha a disputa?",
+    "pgn": "1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 c6 6. Qc2 Bd6 7. e3 Bd7 8. Bd3 h6 9. Bh4 Na6 10. Bxa6 bxa6 11. Nf3 Qe7 12. O-O O-O 13. Na4 a5 14. Rac1 Bg4 15. Qxc6 Qe6 16. Nc5",
+    "fen": "r4rk1/p4pp1/2Qbqn1p/p1Np4/3P2bB/4PN2/PP3PPP/2R2RK1 b - - 2 16",
+    "ladoAMover": "b",
+    "solucao": [
+      "d6h2",
+      "f3h2",
+      "e6c6"
+    ],
+    "motivo": "Ataque descoberto com xeque",
+    "explicacao": "O bispo de d6 está entre as damas. Bxh2+ dá xeque; após Nxh2 (ou o rei se mexer), a dama de e6 captura a dama branca de c6.",
+    "ligacaoAbertura": "Na Variante das Trocas, o alvo branco clássico é c6. As brancas capturaram nesse ponto com a dama (como prevê o ataque minoritário), mas a dama em c6 ficou alinhada com a dama preta — e o bispo de d6, apontado para h2, tinha uma saída com xeque.",
+    "dicas": [
+      "Qual peça preta bloqueia o ataque entre as damas?",
+      "Mova-a com xeque."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "short",
+      "advantage",
+      "discoveredAttack"
+    ],
+    "ratingLichess": 1598,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle FzaLC do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Queens Gambit Declined Exchange Variation\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/FzaLC",
+      "partidaUrl": "https://lichess.org/MYT3txAm#31",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-y7cfs",
+    "abertura": "caro-kann",
+    "variante": "ck-trocas",
+    "dificuldade": 2,
+    "pergunta": "As pretas jogaram ...f6 com o rei ainda em e8. Como as brancas punem esse lance?",
+    "pgn": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Bf5 5. Bb5+ Bd7 6. Qe2 a6 7. Bxd7+ Qxd7 8. Ne5 Qe6 9. O-O f6",
+    "fen": "rn2kbnr/1p2p1pp/p3qp2/3pN3/3P4/8/PPP1QPPP/RNB2RK1 w kq - 0 10",
+    "ladoAMover": "w",
+    "solucao": [
+      "e2h5",
+      "g7g6",
+      "e5g6",
+      "h7g6",
+      "h5h8"
+    ],
+    "motivo": "Desvio e diagonal e8–h5 aberta",
+    "explicacao": "Qh5+ explora a diagonal aberta por ...f6. Depois de ...g6, Nxg6 desvia o peão de h7 e abre a coluna h: a dama captura a torre de h8.",
+    "ligacaoAbertura": "Estrutura da Variante das Trocas (via 2.Nf3). As pretas trocaram o bispo de casas claras e jogaram ...f6 para expulsar o cavalo de e5 sem rocar. Esse avanço abriu a diagonal e8–h5, o ponto fraco tradicional de um rei no centro.",
+    "dicas": [
+      "...f6 abriu uma diagonal até o rei.",
+      "Dê xeque com a dama e veja o que acontece com g6 e h7."
+    ],
+    "temasLichess": [
+      "crushing",
+      "opening",
+      "trappedPiece",
+      "long"
+    ],
+    "ratingLichess": 1289,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle y7cfs do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Caro-Kann Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/y7cfs",
+      "partidaUrl": "https://lichess.org/YdRuiU7b#18",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-5DrO1",
+    "abertura": "caro-kann",
+    "variante": "ck-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam e dão mate em dois lances.",
+    "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nf6 5. c3 Qc7 6. Ne2 e6 7. Bf4 Bd6 8. Bxd6 Qxd6 9. O-O Nc6 10. Nd2 e5 11. dxe5 Nxe5 12. Bb5+ Kd8 13. Nd4 Neg4 14. N2f3 Ne4 15. h3 h5 16. Qe2 Ng5 17. Rad1 Bf5 18. hxg4 hxg4 19. Nxf5",
+    "fen": "r2k3r/pp3pp1/3q4/1B1p1Nn1/6p1/2P2N2/PP2QPP1/3R1RK1 b - - 0 19",
+    "ladoAMover": "b",
+    "solucao": [
+      "g5f3",
+      "g2f3",
+      "d6h2"
+    ],
+    "motivo": "Eliminação do defensor + coluna h",
+    "explicacao": "Nxf3+ remove o cavalo que defendia h2. Depois de gxf3, Qh2# — a dama é protegida pela torre de h8 na coluna h aberta.",
+    "ligacaoAbertura": "Na Variante das Trocas, as pretas deixaram o rei em d8 e usaram os peões da ala do rei. A troca ...hxg4 abriu a coluna h para a torre de h8, e a dama em d6 já apontava para h2 pela diagonal.",
+    "dicas": [
+      "Quem defende h2?",
+      "Remova esse defensor com xeque."
+    ],
+    "temasLichess": [
+      "mateIn2",
+      "middlegame",
+      "short",
+      "kingsideAttack"
+    ],
+    "ratingLichess": 1354,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle 5DrO1 do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Caro-Kann Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/5DrO1",
+      "partidaUrl": "https://lichess.org/bwTcCObM#37",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-j6IaN",
+    "abertura": "caro-kann",
+    "variante": "ck-trocas",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam e dão mate em um lance.",
+    "pgn": "1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Nf6 5. c3 Bg4 6. Be2 Nc6 7. O-O e6 8. Bg5 Be7 9. Bf4 Nh5 10. Bg3 Nxg3 11. fxg3 O-O 12. Bd3 e5 13. dxe5 Nxe5 14. Bc2 Nxf3+ 15. gxf3 Bh3 16. Re1 Qb6+ 17. Kh1 Qf2 18. Qe2",
+    "fen": "r4rk1/pp2bppp/8/3p4/8/2P2PPb/PPB1Qq1P/RN2R2K b - - 6 18",
+    "ladoAMover": "b",
+    "solucao": [
+      "h3g2"
+    ],
+    "motivo": "Mate com dama e bispo",
+    "explicacao": "Bg2# — o bispo dá xeque e é protegido pela dama de f2, que também controla g1. O rei em h1 não tem casas.",
+    "ligacaoAbertura": "Estrutura das Trocas. As brancas recapturaram duas vezes em direção ao centro (fxg3 e gxf3), abrindo o próprio rei. Isso deu às pretas a entrada ...Qb6+–f2 e a diagonal do bispo em h3.",
+    "dicas": [
+      "Rei em h1, dama preta em f2.",
+      "O bispo de h3 tem uma casa decisiva."
+    ],
+    "temasLichess": [
+      "oneMove",
+      "mateIn1",
+      "middlegame"
+    ],
+    "ratingLichess": 1244,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle j6IaN do Lichess, extraído de uma partida blitz classificada pelo Lichess em \"Caro-Kann Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/j6IaN",
+      "partidaUrl": "https://lichess.org/D6NK5PR6#35",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-NsrXJ",
+    "abertura": "caro-kann",
+    "variante": "ck-outras",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam. O bispo de b5 crava o cavalo, mas está sem defesa. Como ganhá-lo?",
+    "pgn": "1. e4 c6 2. Nc3 d5 3. Nf3 Bg4 4. h3 Bxf3 5. Qxf3 e6 6. d4 Nf6 7. exd5 Nxd5 8. Nxd5 cxd5 9. Bf4 Nc6 10. Bb5",
+    "fen": "r2qkb1r/pp3ppp/2n1p3/1B1p4/3P1B2/5Q1P/PPP2PP1/R3K2R b KQkq - 3 10",
+    "ladoAMover": "b",
+    "solucao": [
+      "d8a5",
+      "c2c3",
+      "a5b5"
+    ],
+    "motivo": "Garfo de dama (xeque duplo-alvo)",
+    "explicacao": "Qa5+ dá xeque e ataca o bispo de b5 ao mesmo tempo. Depois de c3, a dama captura o bispo.",
+    "ligacaoAbertura": "Na linha dos Dois Cavalos, as brancas trocaram o cavalo de f3 e jogaram Bb5 para cravar o cavalo de c6. Uma peça que crava mas não tem defensor é alvo clássico para um xeque com ataque duplo.",
+    "dicas": [
+      "Procure um xeque que também ataque uma peça.",
+      "O bispo de b5 não tem defensor."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "short",
+      "advantage",
+      "fork"
+    ],
+    "ratingLichess": 1238,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle NsrXJ do Lichess, extraído de uma partida classical classificada pelo Lichess em \"Caro-Kann Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/NsrXJ",
+      "partidaUrl": "https://lichess.org/jtTAD3jY#19",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-gQtlg",
+    "abertura": "caro-kann",
+    "variante": "ck-outras",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam e dão mate em um lance.",
+    "pgn": "1. e4 c6 2. d4 d5 3. Nd2 e6 4. e5 f5 5. exf6 Nxf6 6. Bd3 Bd6 7. Ngf3 O-O 8. O-O c5 9. dxc5 Bxc5 10. Nb3 Bd6 11. c4 Nc6 12. Bg5 Qe8 13. Qc2 Qh5 14. Be2 a5 15. cxd5 exd5 16. Rad1 Bg4 17. Bxf6 Bxf3 18. Bxf3",
+    "fen": "r4rk1/1p4pp/2nb1B2/p2p3q/8/1N3B2/PPQ2PPP/3R1RK1 b - - 0 18",
+    "ladoAMover": "b",
+    "solucao": [
+      "h5h2"
+    ],
+    "motivo": "Mate em h2 com dama e bispo",
+    "explicacao": "Qxh2# — a dama é protegida pelo bispo de d6 pela diagonal b8–h2, e o rei não tem casa de fuga.",
+    "ligacaoAbertura": "Partida da Caro-Kann com 3.Nd2 em que as pretas jogaram ...e6, ...f5 e abriram a coluna f. O bispo em d6 aponta para h2 desde a abertura, e a troca do cavalo de f3 (…Bxf3) retirou o último defensor de h2.",
+    "dicas": [
+      "Bispo de d6 e dama de h5 miram a mesma casa.",
+      "Capture em h2."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "oneMove",
+      "mateIn1",
+      "kingsideAttack"
+    ],
+    "ratingLichess": 1214,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle gQtlg do Lichess, extraído de uma partida blitz classificada pelo Lichess em \"Caro-Kann Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/gQtlg",
+      "partidaUrl": "https://lichess.org/wKdJ7Hxm#35",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-57kc6",
+    "abertura": "caro-kann",
+    "variante": "ck-panov",
+    "dificuldade": 2,
+    "pergunta": "As brancas sacrificaram em f7. Como continuar o ataque?",
+    "pgn": "1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. cxd5 Nxd5 6. Nc3 a6 7. Bc4 Nxc3 8. bxc3 b5 9. Bb3 Bb7 10. Nf3 Nd7 11. Ng5 e6 12. Qe2 Be7 13. Nxf7 Kxf7",
+    "fen": "r2q3r/1b1nbkpp/p3p3/1p6/3P4/1BP5/P3QPPP/R1B1K2R w KQ - 0 14",
+    "ladoAMover": "w",
+    "solucao": [
+      "e2e6",
+      "f7f8",
+      "e6f7"
+    ],
+    "motivo": "Mate com dama e bispo na diagonal a2–g8",
+    "explicacao": "Qxe6+ deixa ao rei só as casas e8 e f8 (g6 é controlada pela dama e e6 está protegida pelo bispo). Nos dois casos, Qf7# — a dama é protegida pelo bispo de b3. Na partida, o rei foi para f8.",
+    "ligacaoAbertura": "No Panov, as brancas desenvolvem rápido e miram o roque preto. Aqui as pretas atrasaram o roque com ...a6 e ...b5; o bispo branco em b3 e o sacrifício em f7 abriram a diagonal a2–g8 até o rei.",
+    "dicas": [
+      "O peão de e6 está defendido?",
+      "A dama e o bispo de b3 trabalham juntos na diagonal."
+    ],
+    "temasLichess": [
+      "mateIn2",
+      "middlegame",
+      "short"
+    ],
+    "ratingLichess": 1254,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle 57kc6 do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Caro-Kann Defense\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/57kc6",
+      "partidaUrl": "https://lichess.org/gAf0v3K9#26",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-dLi1F",
+    "abertura": "caro-kann",
+    "variante": "ck-avanco",
+    "dificuldade": 1,
+    "pergunta": "O rei preto está em e7, com a dama logo atrás. Qual lance aproveita esse alinhamento?",
+    "pgn": "1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4 h5 5. Bd3 Bg4 6. Be2 Bxe2 7. Nxe2 e6 8. Qd3 g6 9. Nf4 c5 10. Nxg6 fxg6 11. Qxg6+ Ke7",
+    "fen": "rn1q1bnr/pp2k3/4p1Q1/2ppP2p/3P3P/8/PPP2PP1/RNB1K2R w KQ - 1 12",
+    "ladoAMover": "w",
+    "solucao": [
+      "c1g5",
+      "e7d7",
+      "g5d8"
+    ],
+    "motivo": "Espeto (raio X) na diagonal",
+    "explicacao": "Bg5+ dá xeque ao rei em e7 pela diagonal; atrás dele está a dama de d8. O rei sai e o bispo captura a dama. O bispo em g5 é protegido pelo peão de h4.",
+    "ligacaoAbertura": "No Avanço com h4, as pretas responderam ...h5. Esse avanço deixou a casa g5 sem controle de peão — e o peão branco de h4 sustenta o bispo exatamente ali.",
+    "dicas": [
+      "Rei e dama pretos estão na mesma diagonal.",
+      "Ataque o rei por g5."
+    ],
+    "temasLichess": [
+      "short",
+      "advantage",
+      "skewer",
+      "opening"
+    ],
+    "ratingLichess": 1373,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle dLi1F do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Caro-Kann Defense Advance Variation\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/dLi1F",
+      "partidaUrl": "https://lichess.org/JzGeYfDa#22",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-5MDrG",
+    "abertura": "caro-kann",
+    "variante": "ck-avanco",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam. A pressão sobre d4 deu resultado. Como ganhar material?",
+    "pgn": "1. e4 c6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. f4 Bf5 6. Nf3 e6 7. Be2 Qb6 8. O-O h5 9. a3 h4 10. b4 cxb4 11. axb4 Nh6 12. Nbd2 Bxb4 13. cxb4 Nxd4 14. Nxd4",
+    "fen": "r3k2r/pp3pp1/1q2p2n/3pPb2/1P1N1P1p/8/3NB1PP/R1BQ1RK1 b kq - 0 14",
+    "ladoAMover": "b",
+    "solucao": [
+      "b6d4",
+      "g1h1",
+      "d4a1"
+    ],
+    "motivo": "Garfo de dama",
+    "explicacao": "Qxd4+ captura o cavalo com xeque ao rei em g1 e ataca a torre de a1 pela diagonal longa. Depois de Kh1, a dama come a torre.",
+    "ligacaoAbertura": "É o plano típico do Avanço: ...c5, ...Nc6 e ...Qb6 contra d4. As brancas cederam o peão de c3 (cxb4) e, sem ele, a diagonal a1–g1 e a casa d4 ficaram desprotegidas.",
+    "dicas": [
+      "Capture em d4 com xeque.",
+      "A diagonal longa leva até a1."
+    ],
+    "temasLichess": [
+      "middlegame",
+      "short",
+      "advantage",
+      "fork"
+    ],
+    "ratingLichess": 945,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle 5MDrG do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Caro-Kann Defense Advance Variation\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/5MDrG",
+      "partidaUrl": "https://lichess.org/tOw3XgqM#27",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  },
+  {
+    "id": "tatica-b3G5b",
+    "abertura": "caro-kann",
+    "variante": "ck-classica",
+    "dificuldade": 1,
+    "pergunta": "A dama branca invadiu g7. Qual é a maneira mais limpa de ganhar material?",
+    "pgn": "1. e4 c6 2. Nc3 d5 3. d4 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nh3 e6 8. Nf4 Bh7 9. Bd3 Bxd3 10. Qxd3 Na6 11. Bd2 Nc7 12. O-O-O Bd6 13. Ng6 fxg6 14. Qxg6+ Kd7 15. Qxg7+ Qe7",
+    "fen": "r5nr/ppnkq1Q1/2pbp2p/8/3P3P/6N1/PPPB1PP1/2KR3R w - - 1 16",
+    "ladoAMover": "w",
+    "solucao": [
+      "g7h8",
+      "g8f6",
+      "h8h6"
+    ],
+    "motivo": "Peça pendurada",
+    "explicacao": "Qxh8 come a torre sem defesa. As pretas tentam prender a dama com ...Nf6, mas Qxh6 sai com mais um peão.",
+    "ligacaoAbertura": "Na Clássica com h4, as pretas jogaram ...h6 e recuaram o bispo para h7, e depois o trocaram. O sacrifício Ng6 abriu a coluna g, e a ala do rei preta, sem o bispo e com peões avançados, ficou sem defensores.",
+    "dicas": [
+      "Alguma peça preta está sem defesa?",
+      "A torre de h8."
+    ],
+    "temasLichess": [
+      "short",
+      "crushing",
+      "hangingPiece",
+      "middlegame"
+    ],
+    "ratingLichess": 1415,
+    "fonte": {
+      "tipo": "puzzle-de-partida",
+      "descricao": "Puzzle b3G5b do Lichess, extraído de uma partida rapid classificada pelo Lichess em \"Caro-Kann Defense Classical Variation\". Abertura conferida pelo histórico de lances da partida.",
+      "puzzleUrl": "https://lichess.org/training/b3G5b",
+      "partidaUrl": "https://lichess.org/zFym9oe4#30",
+      "licenca": "CC0 1.0 (banco de puzzles e partidas do Lichess, database.lichess.org)"
+    }
+  }
+]

@@ -1,0 +1,210 @@
+{
+  "HtcRJ": {
+    "abertura": "gambito-da-dama",
+    "variante": "gda",
+    "dificuldade": 1,
+    "pergunta": "A dama preta comeu em d4. Como as brancas a atacam ganhando tempo?",
+    "motivo": "Ataque descoberto com xeque",
+    "explicacao": "O bispo de c4 bloqueava a quarta fileira entre a dama de a4 e a dama preta de d4. Bxf7+ sai dessa linha com xeque: as pretas precisam responder ao xeque e a dama de d4 cai em seguida.",
+    "ligacaoAbertura": "No Gambito Aceito com 3.Nc3 e 4.e4, as pretas usaram a dama cedo para ganhar o peão de d4. Uma dama no centro, cercada de peças inimigas em desenvolvimento, vira alvo — e f7 continua sendo o ponto mais fraco antes do roque.",
+    "dicas": [
+      "Qual peça branca está entre as duas damas?",
+      "Mova o bispo de c4 com xeque."
+    ]
+  },
+  "czIor": {
+    "abertura": "gambito-da-dama",
+    "variante": "gda",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam. O roque branco ainda não aconteceu e g2 está sem defensor. Como aproveitar?",
+    "motivo": "Ataque duplo (garfo de dama)",
+    "explicacao": "Qxg2 ataca ao mesmo tempo a torre de h1 e o cavalo de f3. Depois de Rg1, a dama come o cavalo em f3, que ficou sem defesa.",
+    "ligacaoAbertura": "No Aceito, as brancas trocaram o bispo de casas claras em c4 e usaram a dama (Qa4+, Qxc4) para recuperar material. Com o bispo de f1 fora e o rei ainda em e1, g2 ficou desprotegido diante de ...Qg5.",
+    "dicas": [
+      "Procure um peão branco sem defensor perto do rei.",
+      "Capture em g2 e veja o que a dama passa a atacar."
+    ]
+  },
+  "bpkLq": {
+    "abertura": "gambito-da-dama",
+    "variante": "gdr",
+    "dificuldade": 1,
+    "pergunta": "Coluna d aberta e o rei preto ainda em e8. Qual sequência ganha material?",
+    "motivo": "Raio X (espeto) na oitava fileira",
+    "explicacao": "Rd8+ dá xeque; o rei não pode capturar porque o bispo de c7 protege d8. O rei sai da fileira e a torre come a torre de h8, que estava atrás dele.",
+    "ligacaoAbertura": "Depois de 3.Bf4 no Recusado, as pretas abriram o jogo com trocas de damas e deixaram o rei no centro. O bispo que nasceu em f4 chegou a c7 e controla d8 — a diagonal h2–b8 aberta no início da partida fez a diferença.",
+    "dicas": [
+      "A torre de d1 tem uma coluna aberta até d8.",
+      "Depois do xeque, o que fica atrás do rei na oitava fileira?"
+    ]
+  },
+  "ZvKAJ": {
+    "abertura": "gambito-da-dama",
+    "variante": "gdr",
+    "dificuldade": 2,
+    "pergunta": "As pretas atacaram o cavalo de d5 com ...c6. Existe algo melhor do que recuar?",
+    "motivo": "Garfo de cavalo + desvio",
+    "explicacao": "Nc7+ ataca rei e torre de a8. Se a dama captura em c7, o bispo de f4 a recaptura: as brancas trocam um cavalo pela dama preta. O xeque ...Bb4+ seguinte não muda o resultado.",
+    "ligacaoAbertura": "O bispo branco saiu cedo para f4, apontando para c7. As pretas gastaram lances com ...dxc4 e ...b5 para manter o peão do gambito, deixaram o centro abrir com d5 e o ponto c7 ficou sem proteção suficiente.",
+    "dicas": [
+      "Procure um xeque de cavalo.",
+      "c7 é atacado por duas peças brancas."
+    ]
+  },
+  "qgIgJ": {
+    "abertura": "gambito-da-dama",
+    "variante": "eslava",
+    "dificuldade": 1,
+    "pergunta": "Brancas jogam e dão mate em um lance.",
+    "motivo": "Mate em f7",
+    "explicacao": "Qxf7# — a dama chega a f7 pela diagonal b3–f7, protegida pelo cavalo de e5. O rei não pode capturar, e a casa d7 também está controlada pelo cavalo.",
+    "ligacaoAbertura": "Na Eslava, ...Bf5 tira o bispo de c8 e as brancas respondem com Qb3. Aqui as pretas usaram o bispo para trocar em b5 e deixaram a diagonal b3–f7 aberta, com o cavalo branco já instalado em e5.",
+    "dicas": [
+      "A dama de b3 tem uma diagonal aberta até o roque preto.",
+      "f7 é atacado duas vezes."
+    ]
+  },
+  "FLJAF": {
+    "abertura": "gambito-da-dama",
+    "variante": "eslava",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam. A dama branca entrou em d5. Como explorá-la?",
+    "motivo": "Ataque descoberto com xeque",
+    "explicacao": "O bispo de d6 está entre as duas damas na coluna d. Bxh2+ sai com xeque; depois de Nxh2, a dama de d7 captura a dama branca em d5, que não tem defensor.",
+    "ligacaoAbertura": "A estrutura de Eslava das Trocas levou a um centro aberto. As brancas romperam com d5 e recapturaram com a dama, colocando-a na mesma coluna da dama preta, com apenas o bispo de d6 no meio.",
+    "dicas": [
+      "Uma peça preta está entre as damas.",
+      "Saia com essa peça dando xeque."
+    ]
+  },
+  "FzaLC": {
+    "abertura": "gambito-da-dama",
+    "variante": "gdr-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam. As damas se enfrentam na sexta fileira. Quem ganha a disputa?",
+    "motivo": "Ataque descoberto com xeque",
+    "explicacao": "O bispo de d6 está entre as damas. Bxh2+ dá xeque; após Nxh2 (ou o rei se mexer), a dama de e6 captura a dama branca de c6.",
+    "ligacaoAbertura": "Na Variante das Trocas, o alvo branco clássico é c6. As brancas capturaram nesse ponto com a dama (como prevê o ataque minoritário), mas a dama em c6 ficou alinhada com a dama preta — e o bispo de d6, apontado para h2, tinha uma saída com xeque.",
+    "dicas": [
+      "Qual peça preta bloqueia o ataque entre as damas?",
+      "Mova-a com xeque."
+    ]
+  },
+  "y7cfs": {
+    "abertura": "caro-kann",
+    "variante": "ck-trocas",
+    "dificuldade": 2,
+    "pergunta": "As pretas jogaram ...f6 com o rei ainda em e8. Como as brancas punem esse lance?",
+    "motivo": "Desvio e diagonal e8–h5 aberta",
+    "explicacao": "Qh5+ explora a diagonal aberta por ...f6. Depois de ...g6, Nxg6 desvia o peão de h7 e abre a coluna h: a dama captura a torre de h8.",
+    "ligacaoAbertura": "Estrutura da Variante das Trocas (via 2.Nf3). As pretas trocaram o bispo de casas claras e jogaram ...f6 para expulsar o cavalo de e5 sem rocar. Esse avanço abriu a diagonal e8–h5, o ponto fraco tradicional de um rei no centro.",
+    "dicas": [
+      "...f6 abriu uma diagonal até o rei.",
+      "Dê xeque com a dama e veja o que acontece com g6 e h7."
+    ]
+  },
+  "5DrO1": {
+    "abertura": "caro-kann",
+    "variante": "ck-trocas",
+    "dificuldade": 2,
+    "pergunta": "Pretas jogam e dão mate em dois lances.",
+    "motivo": "Eliminação do defensor + coluna h",
+    "explicacao": "Nxf3+ remove o cavalo que defendia h2. Depois de gxf3, Qh2# — a dama é protegida pela torre de h8 na coluna h aberta.",
+    "ligacaoAbertura": "Na Variante das Trocas, as pretas deixaram o rei em d8 e usaram os peões da ala do rei. A troca ...hxg4 abriu a coluna h para a torre de h8, e a dama em d6 já apontava para h2 pela diagonal.",
+    "dicas": [
+      "Quem defende h2?",
+      "Remova esse defensor com xeque."
+    ]
+  },
+  "j6IaN": {
+    "abertura": "caro-kann",
+    "variante": "ck-trocas",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam e dão mate em um lance.",
+    "motivo": "Mate com dama e bispo",
+    "explicacao": "Bg2# — o bispo dá xeque e é protegido pela dama de f2, que também controla g1. O rei em h1 não tem casas.",
+    "ligacaoAbertura": "Estrutura das Trocas. As brancas recapturaram duas vezes em direção ao centro (fxg3 e gxf3), abrindo o próprio rei. Isso deu às pretas a entrada ...Qb6+–f2 e a diagonal do bispo em h3.",
+    "dicas": [
+      "Rei em h1, dama preta em f2.",
+      "O bispo de h3 tem uma casa decisiva."
+    ]
+  },
+  "NsrXJ": {
+    "abertura": "caro-kann",
+    "variante": "ck-outras",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam. O bispo de b5 crava o cavalo, mas está sem defesa. Como ganhá-lo?",
+    "motivo": "Garfo de dama (xeque duplo-alvo)",
+    "explicacao": "Qa5+ dá xeque e ataca o bispo de b5 ao mesmo tempo. Depois de c3, a dama captura o bispo.",
+    "ligacaoAbertura": "Na linha dos Dois Cavalos, as brancas trocaram o cavalo de f3 e jogaram Bb5 para cravar o cavalo de c6. Uma peça que crava mas não tem defensor é alvo clássico para um xeque com ataque duplo.",
+    "dicas": [
+      "Procure um xeque que também ataque uma peça.",
+      "O bispo de b5 não tem defensor."
+    ]
+  },
+  "gQtlg": {
+    "abertura": "caro-kann",
+    "variante": "ck-outras",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam e dão mate em um lance.",
+    "motivo": "Mate em h2 com dama e bispo",
+    "explicacao": "Qxh2# — a dama é protegida pelo bispo de d6 pela diagonal b8–h2, e o rei não tem casa de fuga.",
+    "ligacaoAbertura": "Partida da Caro-Kann com 3.Nd2 em que as pretas jogaram ...e6, ...f5 e abriram a coluna f. O bispo em d6 aponta para h2 desde a abertura, e a troca do cavalo de f3 (…Bxf3) retirou o último defensor de h2.",
+    "dicas": [
+      "Bispo de d6 e dama de h5 miram a mesma casa.",
+      "Capture em h2."
+    ]
+  },
+  "57kc6": {
+    "abertura": "caro-kann",
+    "variante": "ck-panov",
+    "dificuldade": 2,
+    "pergunta": "As brancas sacrificaram em f7. Como continuar o ataque?",
+    "motivo": "Mate com dama e bispo na diagonal a2–g8",
+    "explicacao": "Qxe6+ deixa ao rei só as casas e8 e f8 (g6 é controlada pela dama e e6 está protegida pelo bispo). Nos dois casos, Qf7# — a dama é protegida pelo bispo de b3. Na partida, o rei foi para f8.",
+    "ligacaoAbertura": "No Panov, as brancas desenvolvem rápido e miram o roque preto. Aqui as pretas atrasaram o roque com ...a6 e ...b5; o bispo branco em b3 e o sacrifício em f7 abriram a diagonal a2–g8 até o rei.",
+    "dicas": [
+      "O peão de e6 está defendido?",
+      "A dama e o bispo de b3 trabalham juntos na diagonal."
+    ]
+  },
+  "dLi1F": {
+    "abertura": "caro-kann",
+    "variante": "ck-avanco",
+    "dificuldade": 1,
+    "pergunta": "O rei preto está em e7, com a dama logo atrás. Qual lance aproveita esse alinhamento?",
+    "motivo": "Espeto (raio X) na diagonal",
+    "explicacao": "Bg5+ dá xeque ao rei em e7 pela diagonal; atrás dele está a dama de d8. O rei sai e o bispo captura a dama. O bispo em g5 é protegido pelo peão de h4.",
+    "ligacaoAbertura": "No Avanço com h4, as pretas responderam ...h5. Esse avanço deixou a casa g5 sem controle de peão — e o peão branco de h4 sustenta o bispo exatamente ali.",
+    "dicas": [
+      "Rei e dama pretos estão na mesma diagonal.",
+      "Ataque o rei por g5."
+    ]
+  },
+  "5MDrG": {
+    "abertura": "caro-kann",
+    "variante": "ck-avanco",
+    "dificuldade": 1,
+    "pergunta": "Pretas jogam. A pressão sobre d4 deu resultado. Como ganhar material?",
+    "motivo": "Garfo de dama",
+    "explicacao": "Qxd4+ captura o cavalo com xeque ao rei em g1 e ataca a torre de a1 pela diagonal longa. Depois de Kh1, a dama come a torre.",
+    "ligacaoAbertura": "É o plano típico do Avanço: ...c5, ...Nc6 e ...Qb6 contra d4. As brancas cederam o peão de c3 (cxb4) e, sem ele, a diagonal a1–g1 e a casa d4 ficaram desprotegidas.",
+    "dicas": [
+      "Capture em d4 com xeque.",
+      "A diagonal longa leva até a1."
+    ]
+  },
+  "b3G5b": {
+    "abertura": "caro-kann",
+    "variante": "ck-classica",
+    "dificuldade": 1,
+    "pergunta": "A dama branca invadiu g7. Qual é a maneira mais limpa de ganhar material?",
+    "motivo": "Peça pendurada",
+    "explicacao": "Qxh8 come a torre sem defesa. As pretas tentam prender a dama com ...Nf6, mas Qxh6 sai com mais um peão.",
+    "ligacaoAbertura": "Na Clássica com h4, as pretas jogaram ...h6 e recuaram o bispo para h7, e depois o trocaram. O sacrifício Ng6 abriu a coluna g, e a ala do rei preta, sem o bispo e com peões avançados, ficou sem defensores.",
+    "dicas": [
+      "Alguma peça preta está sem defesa?",
+      "A torre de h8."
+    ]
+  }
+}
