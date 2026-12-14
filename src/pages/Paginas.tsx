@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState, type ReactNode } from 'react';
 import { posicoesDoPgn } from '../lib/xadrez';
 import type { AberturaId, Comparacao, Exercicio } from '../lib/tipos';
 import { ABERTURA_IDS, ABERTURAS, comparacoes, daMinhaPartida, decisoes, exercicios, idsDeVariantes, minhasPartidas, nomeVariante, taticas, variantes } from '../lib/dados';
@@ -119,6 +119,7 @@ export function Trilhas({ rota }: { rota: Rota }) {
 }
 
 function Trilha({ id }: { id: string }) {
+  const prog = useProgresso();
   const v = variantes.find((x) => x.id === id);
   if (!v) return <NaoEncontrado />;
   const orient = v.lado === 'brancas' ? 'white' : 'black';
@@ -189,9 +190,15 @@ function Trilha({ id }: { id: string }) {
           <ul>
             {exs.map((e) => (
               <li key={e.id}>
-                <a href={href('treino', { variante: v.id, inicio: e.id })}>
-                  {e.tipo === 'decisao' ? 'Decisão' : 'Tática'}: {e.pergunta}
-                </a>
+                {prog.exercicios[e.id] ? (
+                  <span className="resolvido">
+                    ✓ {e.tipo === 'decisao' ? 'Decisão' : 'Tática'}: {e.pergunta} <em>(resolvido)</em>
+                  </span>
+                ) : (
+                  <a href={href('treino', { variante: v.id, inicio: e.id })}>
+                    {e.tipo === 'decisao' ? 'Decisão' : 'Tática'}: {e.pergunta}
+                  </a>
+                )}
               </li>
             ))}
           </ul>
@@ -215,7 +222,7 @@ export function MemorizarPagina({ rota }: { rota: Rota }) {
   const v = variantes.find((x) => x.id === rota.caminho[1]);
   if (!v) return <NaoEncontrado />;
   return (
-    <div className="pagina">
+    <div className="pagina pagina-memorizar">
       <a className="voltar" href={href(`trilhas/${v.id}`)}>
         ← {v.nome}
       </a>
@@ -377,19 +384,58 @@ function QuizComparacao({ c }: { c: Comparacao }) {
 }
 
 /* ---------------- Sessão de treino genérica ---------------- */
+/**
+ * Fora da Revisão, a sessão só mostra exercícios que ainda não foram resolvidos (sem registro no progresso).
+ * O exercício em tela continua visível depois de resolvido; "Próximo" e "Anterior" pulam os já resolvidos.
+ * Na Revisão, a lista (congelada ao abrir) é percorrida inteira, em ciclo.
+ */
 function Sessao({ lista, modoMisto, emRevisao, inicio, vazio }: { lista: Exercicio[]; modoMisto?: boolean; emRevisao?: boolean; inicio?: string; vazio: string }) {
-  const [i, setI] = useState(() => Math.max(0, lista.findIndex((e) => e.id === inicio)));
+  const prog = useProgresso();
+  const resolvido = (id: string) => !emRevisao && !!prog.exercicios[id];
+  const [atual, setAtual] = useState<string | null>(
+    () => (lista.find((e) => e.id === inicio && !resolvido(e.id)) ?? lista.find((e) => !resolvido(e.id)))?.id ?? null,
+  );
   if (!lista.length) return <p className="vazio">{vazio}</p>;
-  const idx = Math.min(i, lista.length - 1);
+  const nResolvidos = lista.filter((e) => prog.exercicios[e.id]).length;
+  const idx = lista.findIndex((e) => e.id === atual);
+  if (idx < 0) {
+    return (
+      <div className="vazio concluido" role="status">
+        <p className="feedback-titulo">
+          {lista.length === 1 ? 'Este exercício já foi resolvido.' : `Todos os ${lista.length} exercícios deste treino já foram resolvidos.`}
+        </p>
+        <p>
+          Os que você errou, resolveu com dica ou teve a solução revelada voltam na <a href={href('revisao')}>Revisão</a>. Para
+          refazer tudo do zero, <a href={href('progresso')}>apague o progresso</a>.
+        </p>
+      </div>
+    );
+  }
+  const depois = [...lista.slice(idx + 1), ...lista.slice(0, idx)].find((e) => !resolvido(e.id));
+  const antes = [...lista.slice(0, idx)].reverse().find((e) => !resolvido(e.id));
   return (
     <Treinador
       exercicio={lista[idx]}
       modoMisto={modoMisto}
       emRevisao={emRevisao}
-      contador={`${idx + 1} de ${lista.length}`}
-      onAnterior={idx > 0 ? () => setI(idx - 1) : undefined}
-      onProximo={() => setI((idx + 1) % lista.length)}
+      contador={emRevisao ? `${idx + 1} de ${lista.length}` : `${nResolvidos}/${lista.length} resolvidos`}
+      onAnterior={antes ? () => setAtual(antes.id) : undefined}
+      onProximo={depois ? () => setAtual(depois.id) : resolvido(lista[idx].id) ? () => setAtual(null) : undefined}
+      rotuloProximo={depois ? 'Próximo →' : 'Concluir treino'}
     />
+  );
+}
+
+/** Filtros que começam recolhidos no celular (para o tabuleiro caber na tela) e abertos no computador. */
+function FiltrosRecolhiveis({ resumo, children }: { resumo: string; children: ReactNode }) {
+  const [aberto, setAberto] = useState(() => !window.matchMedia('(max-width: 600px)').matches);
+  return (
+    <details className="filtros-caixa" open={aberto} onToggle={(e) => setAberto(e.currentTarget.open)}>
+      <summary>
+        Filtros <span className="filtros-resumo">{resumo}</span>
+      </summary>
+      {children}
+    </details>
   );
 }
 
@@ -421,9 +467,19 @@ export function Treino({ rota }: { rota: Rota }) {
   const definir = (p: Record<string, string | undefined>) =>
     navegar('treino', { abertura, variante, modo: misto ? 'misto' : undefined, origem: meus ? 'minhas' : undefined, ...p });
 
+  const resumo = [
+    abertura ? ABERTURAS[abertura as AberturaId].curto : 'Todas as aberturas',
+    variante ? nomeVariante(variante) : '',
+    misto ? 'misto' : '',
+    meus ? 'minhas partidas' : '',
+  ]
+    .filter(Boolean)
+    .join(' · ');
+
   return (
-    <div className="pagina">
+    <div className="pagina pagina-treino">
       <h1 className="titulo-pagina">Treino de decisões</h1>
+      <FiltrosRecolhiveis resumo={resumo}>
       <div className="filtros" role="group" aria-label="Filtros do treino">
         <label>
           Abertura
@@ -458,6 +514,7 @@ export function Treino({ rota }: { rota: Rota }) {
           Só posições das minhas partidas
         </label>
       </div>
+      </FiltrosRecolhiveis>
       <Sessao key={chave} lista={lista} modoMisto={misto} inicio={inicio} vazio="Nenhum exercício para este filtro." />
     </div>
   );
@@ -472,14 +529,9 @@ export function Taticas({ rota }: { rota: Rota }) {
     [abertura, meus],
   );
   return (
-    <div className="pagina">
+    <div className="pagina pagina-treino">
       <h1 className="titulo-pagina">Táticas das aberturas</h1>
-      <p className="lead lead-opcional">
-        As táticas vêm de partidas reais: do banco de puzzles do Lichess (licença CC0) e das suas próprias partidas no Lichess e no
-        Chess.com (momentos em que você ou o adversário erraram, conferidos com o Stockfish). Em táticas com vários lances, a resposta do
-        adversário é jogada automaticamente.
-      </p>
-      <div className="filtros" role="group" aria-label="Filtro de abertura">
+      <div className="filtros filtros-chips" role="group" aria-label="Filtro de abertura">
         {[['', 'Todas'], ...ABERTURA_IDS.map((a) => [a, ABERTURAS[a].nome])].map(([v, n]) => (
           <a
             key={v}
@@ -499,6 +551,11 @@ export function Taticas({ rota }: { rota: Rota }) {
         </a>
       </div>
       <Sessao key={`${abertura}|${meus}`} lista={lista} vazio="Nenhuma tática para este filtro." />
+      <p className="nota nota-pagina">
+        As táticas vêm de partidas reais: do banco de puzzles do Lichess (licença CC0) e das suas próprias partidas no Lichess e no
+        Chess.com (momentos em que você ou o adversário erraram, conferidos com o Stockfish). Em táticas com vários lances, a resposta do
+        adversário é jogada automaticamente.
+      </p>
     </div>
   );
 }
@@ -514,8 +571,18 @@ export function MinhasPartidas({ rota }: { rota: Rota }) {
   );
   const nDec = meus.filter((e) => e.tipo === 'decisao').length;
   return (
-    <div className="pagina">
+    <div className="pagina pagina-treino">
       <h1 className="titulo-pagina">Minhas partidas</h1>
+      <h2 id="treino-minhas" className="subtitulo-treino">
+        {achado ? `Treino: ${achado.titulo}` : 'Treino com todas as posições das suas partidas'}
+      </h2>
+      {achado && (
+        <p className="voltar-achado">
+          <a href={href('minhas')}>← Ver todas as posições</a>
+        </p>
+      )}
+      <Sessao key={achadoIdx ?? 'todos'} lista={lista} vazio="Nenhum exercício." />
+      <h2 className="secao-minhas">Sobre as suas partidas</h2>
       <p className="lead">{minhasPartidas.descricao}</p>
       <div className="numeros">
         {minhasPartidas.analisadas.map((a) => (
@@ -549,13 +616,6 @@ export function MinhasPartidas({ rota }: { rota: Rota }) {
           </article>
         ))}
       </div>
-      <h2 id="treino-minhas">{achado ? `Treino: ${achado.titulo}` : 'Treino com todas as posições das suas partidas'}</h2>
-      {achado && (
-        <p>
-          <a href={href('minhas')}>← Ver todas as posições</a>
-        </p>
-      )}
-      <Sessao key={achadoIdx ?? 'todos'} lista={lista} vazio="Nenhum exercício." />
     </div>
   );
 }
@@ -566,13 +626,13 @@ export function Revisao() {
   // a lista é congelada ao abrir a página para não sumir exercícios no meio da sessão
   const [lista] = useState(() => exercicios.filter((e) => precisaRevisar(prog.exercicios[e.id])));
   return (
-    <div className="pagina">
+    <div className="pagina pagina-treino">
       <h1 className="titulo-pagina">Revisão</h1>
-      <p className="lead lead-opcional">
-        Exercícios cujo último resultado foi com ajuda (erro ou dica) ou com a solução revelada. Cada conclusão aqui conta como
-        “revisado” no progresso.
-      </p>
       <Sessao lista={lista} emRevisao vazio="Nada para revisar agora. Exercícios resolvidos com ajuda ou revelados aparecem aqui." />
+      <p className="nota nota-pagina">
+        Exercícios cujo último resultado foi com ajuda (erro ou dica) ou com a solução revelada. Aqui eles podem ser refeitos; cada
+        conclusão conta como “revisado” no progresso.
+      </p>
     </div>
   );
 }

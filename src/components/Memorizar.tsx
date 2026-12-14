@@ -4,6 +4,7 @@ import type { Variante } from '../lib/tipos';
 import { Tabuleiro, type LanceProposto } from './Tabuleiro';
 import { moverUci, moveParaUci } from '../lib/xadrez';
 import { registrarLinha, useProgresso } from '../lib/progresso';
+import { useLimiteTabuleiro } from '../lib/layout';
 
 interface Lance {
   uci: string;
@@ -57,6 +58,8 @@ export function Memorizar({ v }: { v: Variante }) {
   const [aviso, setAviso] = useState<{ tipo: 'ok' | 'erro'; texto: string } | null>(null);
   const [rodada, setRodada] = useState(0);
   const registrado = useRef(false);
+  const caixaTabuleiro = useRef<HTMLDivElement>(null);
+  useLimiteTabuleiro(caixaTabuleiro, 70);
 
   const fim = idx >= lances.length;
   const fen = idx === 0 ? inicial : lances[idx - 1].fen;
@@ -119,7 +122,7 @@ export function Memorizar({ v }: { v: Variante }) {
 
   return (
     <section className="memorizar treino" aria-label={`Memorizar ${v.nome}`}>
-      <div className="treino-tabuleiro">
+      <div className="treino-tabuleiro" ref={caixaTabuleiro}>
         <Tabuleiro
           id={`mem-${v.id}-${rodada}`}
           fen={fen}

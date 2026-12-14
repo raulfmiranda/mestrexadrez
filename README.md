@@ -58,9 +58,23 @@ O `base` do Vite vem da variável `BASE_PATH`, que o workflow define como `/<nom
 - **Comparação Eslava × Semi-Eslava** — as duas linhas lado a lado no tabuleiro, tabela de critérios, quando jogar cada uma e um quiz de situações.
 - **Treino** — decisões comentadas, com filtros por abertura/variante e **modo misto** (ordem aleatória e variante oculta até a resposta).
 - **Táticas** — puzzles de partidas reais; a resposta adversária é jogada automaticamente.
-- **Minhas partidas** — diagnóstico das partidas do dono do app no Lichess e no Chess.com (só Gambito da Dama, Caro-Kann e Eslava), com os padrões encontrados e exercícios tirados das próprias partidas: decisões de abertura nas posições que mais se repetem e táticas nos momentos em que alguém errou. Também aparecem no Treino (filtro "Só posições das minhas partidas") e nas Táticas (chip "Das minhas partidas").
-- **Revisão** — exercícios cujo último resultado foi com ajuda ou com solução revelada.
+- **Minhas partidas** — o treino com o tabuleiro vem primeiro na página; abaixo dele ficam o diagnóstico das partidas do dono do app no Lichess e no Chess.com (só Gambito da Dama, Caro-Kann e Eslava), com os padrões encontrados e exercícios tirados das próprias partidas: decisões de abertura nas posições que mais se repetem e táticas nos momentos em que alguém errou. Também aparecem no Treino (filtro "Só posições das minhas partidas") e nas Táticas (chip "Das minhas partidas").
+- **Revisão** — exercícios cujo último resultado foi com ajuda ou com solução revelada. É o único lugar onde um exercício já resolvido pode ser refeito (botão **Refazer**).
 - **Progresso** — acertos de primeira, acertos com ajuda, soluções reveladas, exercícios revisados e linhas dominadas (3 estrelas), por variante; cópia de segurança e o botão **Apagar todo o progresso** (também no rodapé de todas as páginas), que pede confirmação e remove do aparelho tudo o que o app guardou.
+
+### Exercícios já resolvidos não se repetem
+
+No Treino, nas Táticas e em Minhas partidas, a sessão mostra só os exercícios que ainda não têm registro no progresso: se os dois primeiros de um treino já foram resolvidos, ao abrir a página de novo ela começa no terceiro. O contador mostra quantos já foram resolvidos (ex.: `2/35 resolvidos`). O exercício em tela continua visível depois de resolvido, e **Próximo**/**Anterior** pulam os já resolvidos; quando não sobra nenhum, a página avisa que o treino foi concluído. Exercícios resolvidos com erro, dica ou solução revelada voltam na **Revisão**; para refazer tudo, use **Apagar todo o progresso**. Na trilha de cada variante, os exercícios já resolvidos aparecem marcados com ✓. A regra fica em `Sessao` (`src/pages/Paginas.tsx`).
+
+### Uso no celular
+
+O layout foi pensado para telas pequenas (testado em 360 × 640):
+
+- o topo ocupa uma linha só (o menu rola na horizontal); nas páginas de exercícios o título fica só para leitores de tela, os filtros do Treino começam recolhidos e os da Táticas viram uma faixa que rola na horizontal;
+- o tamanho do tabuleiro é limitado à altura que sobra na tela (`useLimiteTabuleiro` em `src/lib/layout.ts`), então pergunta e tabuleiro aparecem inteiros sem rolar a página — também no Memorizar e, no computador, em telas baixas;
+- o campo de digitar o lance fica atrás do botão **⌨ Digitar o lance**;
+- depois de um lance, de uma dica ou da solução revelada, a página rola só o necessário para mostrar o retorno e os botões (**Tentar de novo**, **Próximo**);
+- os textos explicativos das Táticas e da Revisão ficam abaixo do exercício.
 
 Lances: clique/toque na peça e no destino, arraste, ou digite (SAN inglês `Nf3`, português `Cf3` ou UCI `g1f3`). Lances ilegais apenas geram aviso e **não contam como tentativa**. A promoção abre um seletor de peça.
 

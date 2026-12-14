@@ -950,14 +950,6 @@ select {
     font-size: 1.8rem;
   }
 
-  .lead-opcional {
-    font-size: 0.92rem;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-  }
-
   .filtros {
     gap: 8px;
     margin-bottom: 14px;
@@ -1249,4 +1241,324 @@ button.quiz-errada {
 
 .achado .etiqueta {
   align-self: flex-start;
+}
+
+/* ---------- tabuleiro do treino cabe na tela ---------- */
+.treino-tabuleiro .tabuleiro-caixa {
+  max-width: var(--limite-tabuleiro, 100%);
+}
+
+@media (max-width: 900px) {
+  .treino-tabuleiro .tabuleiro-caixa {
+    margin-inline: auto;
+  }
+}
+
+.abrir-digitar {
+  display: none !important;
+}
+
+/* ---------- filtros recolhíveis ---------- */
+.filtros-caixa {
+  margin: 0 0 20px;
+}
+
+.filtros-caixa summary {
+  color: var(--papel);
+  margin-bottom: 10px;
+}
+
+.filtros-resumo {
+  font-weight: 400;
+  color: var(--papel-2);
+  font-size: 0.88rem;
+  margin-left: 6px;
+}
+
+.filtros-caixa .filtros {
+  margin-bottom: 4px;
+}
+
+/* ---------- sessões ---------- */
+.nota-pagina {
+  margin-top: 32px;
+  max-width: 70ch;
+}
+
+.concluido .feedback-titulo {
+  color: var(--papel);
+  margin-top: 0;
+}
+
+.resolvido {
+  color: var(--papel-2);
+}
+
+.resolvido em {
+  color: var(--ok);
+  font-style: normal;
+  font-weight: 600;
+}
+
+.subtitulo-treino {
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  margin: 0 0 14px;
+}
+
+.voltar-achado {
+  margin: -6px 0 12px;
+}
+
+.secao-minhas {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  margin: 48px 0 8px;
+  padding-top: 24px;
+  border-top: 1px solid var(--tinta-3);
+}
+
+/* ---------- celular: tabuleiro e respostas sem rolagem ---------- */
+@media (max-width: 900px) {
+  .abrir-digitar {
+    display: inline-block !important;
+    margin-top: 8px;
+  }
+
+  .lance-digitado {
+    display: none;
+  }
+
+  .lance-digitado.aberto {
+    display: flex;
+    margin-top: 6px;
+  }
+
+  .aviso-ilegal.sem-aviso {
+    min-height: 0;
+    margin: 0;
+  }
+
+  .treino-painel .feedback {
+    margin: 10px 0;
+  }
+
+  .treino-painel .acoes {
+    margin: 10px 0;
+  }
+}
+
+@media (max-width: 600px) {
+  /* topo em uma linha: marca + menu com rolagem horizontal */
+  .topo {
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding: 8px 10px;
+  }
+
+  .marca {
+    font-size: 1.15rem;
+    flex: none;
+  }
+
+  .topo nav {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .topo nav ul {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .topo nav ul::-webkit-scrollbar {
+    display: none;
+  }
+
+  .topo nav a {
+    white-space: nowrap;
+    padding: 5px 9px;
+    font-size: 0.88rem;
+  }
+
+  .instalar {
+    margin: 8px 10px 0;
+    padding: 8px 12px;
+    font-size: 0.88rem;
+  }
+
+  .instalar button {
+    min-height: 36px;
+    padding: 4px 14px;
+  }
+
+  .pagina-treino {
+    padding-top: 8px;
+  }
+
+  /* nas páginas de exercícios o menu já indica a seção: o título fica só para leitores de tela */
+  .pagina-treino > .titulo-pagina {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .subtitulo-treino {
+    font-size: 1.02rem;
+    margin-bottom: 6px;
+  }
+
+  .voltar-achado {
+    margin: 0 0 6px;
+    font-size: 0.9rem;
+  }
+
+  .filtros-caixa {
+    margin-bottom: 8px;
+  }
+
+  .filtros-caixa summary {
+    margin-bottom: 6px;
+    font-size: 0.92rem;
+  }
+
+  .filtros-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 6px;
+    margin: 0 -10px 8px;
+    padding: 0 10px 2px;
+    scrollbar-width: none;
+  }
+
+  .filtros-chips::-webkit-scrollbar {
+    display: none;
+  }
+
+  .chip {
+    white-space: nowrap;
+    padding: 5px 12px;
+    font-size: 0.88rem;
+  }
+
+  .treino-cabecalho {
+    margin-bottom: 6px;
+  }
+
+  .treino .etiqueta {
+    font-size: 0.7rem;
+    padding: 2px 8px;
+  }
+
+  .treino-cabecalho .vez {
+    margin: 6px 0 2px;
+    font-size: 0.74rem;
+  }
+
+  .treino-cabecalho .pergunta {
+    font-size: 1.1rem;
+    line-height: 1.22;
+    margin-bottom: 4px;
+  }
+
+  .treino-cabecalho .progresso-linha {
+    margin: 8px 0 2px;
+  }
+
+  .feedback {
+    padding: 12px 14px;
+  }
+
+  .feedback-titulo {
+    font-size: 1.15rem;
+  }
+
+  .treino-painel .acoes button {
+    padding: 8px 12px;
+  }
+
+  .secao-minhas {
+    font-size: 1.4rem;
+    margin-top: 32px;
+  }
+}
+
+/* botões pequenos logo abaixo do tabuleiro (reproduzir histórico, digitar lance) */
+.reproduzir-historico {
+  margin: 10px 16px 0 0;
+}
+
+@media (max-width: 600px) {
+  .reproduzir-historico {
+    margin: 8px 14px 0 0;
+  }
+
+  .treino-meta {
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+
+  .treino-meta .etiqueta {
+    white-space: nowrap;
+    flex: none;
+  }
+
+  .treino-meta .etiqueta-variante {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .treino-meta .contador {
+    white-space: nowrap;
+    font-size: 0.76rem;
+    flex: none;
+  }
+
+  .treino-cabecalho .pergunta {
+    font-size: 1rem;
+  }
+
+  .subtitulo-treino {
+    font-family: var(--sans);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.74rem;
+    color: var(--rosa);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 600px) {
+  .pagina-memorizar {
+    padding-top: 8px;
+  }
+
+  .pagina-memorizar .voltar {
+    margin-bottom: 4px;
+    font-size: 0.9rem;
+  }
+
+  .pagina-memorizar .sobretitulo {
+    font-size: 0.68rem;
+    margin-bottom: 2px;
+  }
+
+  .pagina-memorizar .titulo-pagina {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+
+  .memorizar .vez {
+    margin: 6px 0 2px;
+    font-size: 0.74rem;
+  }
 }

@@ -34,6 +34,7 @@ export function Tabuleiro({ id, fen, orientacao, interativo, ultimoLance, destaq
   const [promocao, setPromocao] = useState<{ from: string; to: string } | null>(null);
   const [texto, setTexto] = useState('');
   const [aviso, setAviso] = useState('');
+  const [digitar, setDigitar] = useState(false);
   const caixa = useRef<HTMLDivElement>(null);
   const [largura, setLargura] = useState(480);
 
@@ -172,7 +173,12 @@ export function Tabuleiro({ id, fen, orientacao, interativo, ultimoLance, destaq
         )}
       </div>
       {interativo && (
-        <form className="lance-digitado" onSubmit={aoDigitar}>
+        <button type="button" className="link pequeno abrir-digitar" aria-expanded={digitar} onClick={() => setDigitar((d) => !d)}>
+          ⌨ {digitar ? 'Fechar campo de lance' : 'Digitar o lance'}
+        </button>
+      )}
+      {interativo && (
+        <form className={`lance-digitado ${digitar ? 'aberto' : ''}`} onSubmit={aoDigitar}>
           <label htmlFor={`${id}-lance`}>Ou digite o lance</label>
           <input
             id={`${id}-lance`}
@@ -185,7 +191,7 @@ export function Tabuleiro({ id, fen, orientacao, interativo, ultimoLance, destaq
           <button type="submit">Jogar</button>
         </form>
       )}
-      <p className="aviso-ilegal" role="status" aria-live="polite">
+      <p className={`aviso-ilegal ${aviso ? '' : 'sem-aviso'}`} role="status" aria-live="polite">
         {aviso}
       </p>
     </div>

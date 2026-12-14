@@ -5,6 +5,7 @@ import { Tabuleiro, type LanceProposto } from './Tabuleiro';
 import { formatarLinha, linhaEmSan, moverUci, moveParaUci, nomeCor, posicoesDaLinha, posicoesDoPgn } from '../lib/xadrez';
 import { ABERTURAS, nomeVariante } from '../lib/dados';
 import { registrarResultado } from '../lib/progresso';
+import { mostrarNoCelular, useLimiteTabuleiro } from '../lib/layout';
 
 type Fase = 'jogando' | 'errou' | 'acertou' | 'revelado';
 
@@ -51,6 +52,7 @@ interface Props {
   contador?: string;
   onProximo?: () => void;
   onAnterior?: () => void;
+  rotuloProximo?: string;
 }
 
 export function Treinador(props: Props) {
@@ -58,7 +60,7 @@ export function Treinador(props: Props) {
   return <TreinadorInterno key={props.exercicio.id} {...props} />;
 }
 
-function TreinadorInterno({ exercicio: ex, modoMisto, emRevisao, contador, onProximo, onAnterior }: Props) {
+function TreinadorInterno({ exercicio: ex, modoMisto, emRevisao, contador, onProximo, onAnterior, rotuloProximo = 'Próximo →' }: Props) {
   const [fen, setFen] = useState(ex.fen);
   const [passo, setPasso] = useState(0);
   const [fase, setFase] = useState<Fase>('jogando');
@@ -70,8 +72,17 @@ function TreinadorInterno({ exercicio: ex, modoMisto, emRevisao, contador, onPro
   const [aguardandoResposta, setAguardandoResposta] = useState(false);
   const registrado = useRef(false);
   const timer = useRef<number>();
+  const caixaTabuleiro = useRef<HTMLDivElement>(null);
+  const painel = useRef<HTMLDivElement>(null);
+  useLimiteTabuleiro(caixaTabuleiro);
 
   useEffect(() => () => window.clearTimeout(timer.current), []);
+
+  // no celular o painel fica abaixo do tabuleiro: rola só o necessário para o retorno aparecer
+  useEffect(() => {
+    if (fase === 'jogando' && !dicas) return;
+    mostrarNoCelular(painel.current);
+  }, [fase, dicas]);
 
   const fenPasso = useMemo(() => {
     if (ex.tipo !== 'tatica') return ex.fen;
@@ -248,7 +259,7 @@ function TreinadorInterno({ exercicio: ex, modoMisto, emRevisao, contador, onPro
 
   return (
     <section className="treino" aria-labelledby={`titulo-${ex.id}`}>
-      <div className="treino-tabuleiro">
+      <div className="treino-tabuleiro" ref={caixaTabuleiro}>
         <Tabuleiro
           id={`tab-${ex.id}`}
           fen={fenTabuleiro}
@@ -258,6 +269,11 @@ function TreinadorInterno({ exercicio: ex, modoMisto, emRevisao, contador, onPro
           onLance={aoLance}
           rotulo={`Tabuleiro: ${nomeCor(new Chess(fenTabuleiro).turn())} a mover`}
         />
+        {!replay && (
+          <button type="button" className="link pequeno reproduzir-historico" onClick={abrirReplayHistorico}>
+            ↺ Reproduzir os lances até aqui
+          </button>
+        )}
         {replay && (
           <div className="replay" aria-label={replay.titulo}>
             <div className="replay-topo">
@@ -307,7 +323,7 @@ function TreinadorInterno({ exercicio: ex, modoMisto, emRevisao, contador, onPro
         <div className="treino-meta">
           <span className={`etiqueta etiqueta-${ex.tipo}`}>{etiquetaTipo}</span>
           <span className="etiqueta">{ABERTURAS[ex.abertura].curto}</span>
-          <span className="etiqueta">{varianteVisivel ? nomeVariante(ex.variante) : 'Variante oculta'}</span>
+          <span className="etiqueta etiqueta-variante">{varianteVisivel ? nomeVariante(ex.variante) : 'Variante oculta'}</span>
           <span className="etiqueta" aria-label={`Dificuldade ${ex.dificuldade} de 3`}>
             {'●'.repeat(ex.dificuldade)}
             {'○'.repeat(3 - ex.dificuldade)}
@@ -321,13 +337,9 @@ function TreinadorInterno({ exercicio: ex, modoMisto, emRevisao, contador, onPro
         <h2 id={`titulo-${ex.id}`} className="pergunta">
           {ex.pergunta}
         </h2>
-
-        <button type="button" className="link pequeno" onClick={abrirReplayHistorico}>
-          Reproduzir os lances até aqui
-        </button>
       </div>
 
-      <div className="treino-painel">
+      <div className="treino-painel" ref={painel}>
 
         {dicas > 0 && (
           <div className="dicas">
@@ -358,7 +370,7 @@ function TreinadorInterno({ exercicio: ex, modoMisto, emRevisao, contador, onPro
               </button>
             </>
           )}
-          {concluido && (
+          {concluido && emRevisao && (
             <button type="button" onClick={() => { setFen(ex.fen); setUltimo(ultimoDoPgn(ex.pgn)); setFase('jogando'); setPasso(0); setFeedback(null); setReplay(null); setDicas(0); setUsouAjuda(true); }}>
               Refazer (não altera o registro)
             </button>
@@ -370,7 +382,7 @@ function TreinadorInterno({ exercicio: ex, modoMisto, emRevisao, contador, onPro
           )}
           {onProximo && (
             <button type="button" className={concluido ? 'primario' : ''} onClick={onProximo}>
-              Próximo →
+              {rotuloProximo}
             </button>
           )}
         </div>
